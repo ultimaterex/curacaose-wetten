@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="nl" class="h-full dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curaçaose Wetten</title>
+  <meta name="description" content="Doorzoek geconsolideerde teksten uit het Publicatieblad van Curaçao en bekijk de officiële PDF.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2371717a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><path d='m4.93 4.93 4.24 4.24'/><path d='m14.83 9.17 4.24-4.24'/><path d='m14.83 14.83 4.24 4.24'/><path d='m9.17 14.83-4.24 4.24'/><circle cx='12' cy='12' r='4'/></svg>">
+  
+  <!-- Precompiled AOT Tailwind CSS + Custom Typography (Instant FCP, Zero Runtime Tax) -->
+  <link rel="stylesheet" href="style.css?v=5.1">
+
+  <!-- Lucide Icons (Static UI icons) -->
+  <script src="lucide.js"></script>
+
+  <!-- MiniSearch Full-Text Search Engine -->
+  <script src="minisearch.js"></script>
+  <script>
+    if (localStorage.getItem('theme') === 'light' || (!localStorage.getItem('theme') && window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches)) {
+      document.documentElement.classList.remove('dark');
+    } else {
+      document.documentElement.classList.add('dark');
+    }
+  </script>
+  <!-- SEO & OpenGraph Metadata -->
+  <link rel="canonical" href="https://ultimaterex.github.io/curacaose-wetten/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Curaçaose Wetten">
+  <meta property="og:title" content="Curaçaose Wetten">
+  <meta property="og:description" content="Doorzoek geconsolideerde teksten uit het Publicatieblad van Curaçao en bekijk de officiële PDF.">
+  <meta property="og:url" content="https://ultimaterex.github.io/curacaose-wetten/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Curaçaose Wetten">
+  <meta name="twitter:description" content="Doorzoek geconsolideerde teksten uit het Publicatieblad van Curaçao en bekijk de officiële PDF.">
+</head>
+<body class="h-full bg-[#f8f9fa] dark:bg-[#09090b] text-zinc-900 dark:text-zinc-100 flex flex-col font-sans selection:bg-zinc-200 selection:text-zinc-900 dark:selection:bg-zinc-800 dark:selection:text-zinc-100">
+
+  <!-- Top Navigation Header -->
+  <header class="sticky top-0 z-40 w-full border-b border-zinc-200 dark:border-zinc-800 bg-white/95 dark:bg-[#101013]/90 backdrop-blur supports-[backdrop-filter]:bg-white/80 dark:supports-[backdrop-filter]:bg-[#101013]/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      
+      <!-- Brand & Mobile Toggle -->
+      <div class="flex items-center gap-3">
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 rounded-lg focus:outline-none" aria-label="Toggle menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+        <a href="#/" class="flex items-center gap-2.5 group">
+          <div class="w-8 h-8 rounded-lg bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 flex items-center justify-center shadow-xs transition-transform group-hover:scale-105">
+            <i data-lucide="scale" class="w-4 h-4"></i>
+          </div>
+          <span class="text-base font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
+            Curaçaose Wetten
+          </span>
+        </a>
+      </div>
+
+      <!-- Center Search Bar -->
+      <div class="flex-1 max-w-xl mx-2">
+        <div class="relative w-full">
+          <i data-lucide="search" class="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-zinc-400 pointer-events-none"></i>
+          <input 
+            type="text" 
+            id="global-search-input" 
+            placeholder="Zoek in alle teksten…" 
+            class="w-full pl-10 pr-12 py-2 text-sm bg-zinc-100 dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 rounded-full focus:outline-none focus:ring-2 focus:ring-zinc-400 dark:focus:ring-zinc-600 focus:bg-white dark:focus:bg-[#18181b] text-zinc-900 dark:text-zinc-100 placeholder-zinc-400 dark:placeholder-zinc-500 transition-all shadow-inner"
+          >
+          <kbd class="hidden sm:inline-flex absolute right-3 top-1/2 -translate-y-1/2 px-1.5 py-0.5 text-[10px] font-mono text-zinc-400 dark:text-zinc-500 bg-white dark:bg-zinc-800 rounded border border-zinc-200 dark:border-zinc-700/60 shadow-xs">
+            /
+          </kbd>
+        </div>
+      </div>
+
+            <!-- Right Controls -->
+      <div class="flex items-center gap-2">
+        <!-- Bulletproof SVG Theme Toggle -->
+        <button id="theme-toggle" type="button" class="p-2 text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800/80 transition-colors" title="Toggle theme">
+          <!-- Sun Icon (Shown in Dark Mode) -->
+          <svg class="w-5 h-5 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <!-- Moon Icon (Shown in Light Mode) -->
+          <svg class="w-5 h-5 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+
+        <!-- GitHub Repo Link -->
+        <a href="https://github.com/ultimaterex/curacaose-wetten" target="_blank" rel="noopener noreferrer" class="p-2 text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800/60 transition-colors" title="GitHub Repository">
+          <i data-lucide="github" class="w-5 h-5"></i>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <div class="flex-1 flex max-w-7xl w-full mx-auto overflow-hidden">
+    
+    <!-- Left Sidebar (Laws Navigation) -->
+    <aside id="sidebar" class="fixed inset-y-0 left-0 z-30 w-80 bg-white dark:bg-[#101013] border-r border-zinc-200 dark:border-zinc-800 pt-16 md:pt-0 transform -translate-x-full md:translate-x-0 md:static md:flex flex-col transition-transform duration-200 ease-in-out shrink-0">
+      
+      <!-- Sidebar Search Filter -->
+      <div class="p-4 border-b border-zinc-200 dark:border-zinc-800">
+        <div class="relative">
+          <i data-lucide="filter" class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-zinc-400"></i>
+          <input 
+            type="text" 
+            id="law-filter-input" 
+            placeholder="Filter op titel…" 
+            class="w-full pl-9 pr-3 py-1.5 text-xs bg-zinc-100 dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 rounded-lg focus:outline-none focus:ring-1 focus:ring-zinc-400 dark:focus:ring-zinc-600 text-zinc-900 dark:text-zinc-100 placeholder-zinc-400 dark:placeholder-zinc-500 transition-colors"
+          >
+        </div>
+      </div>
+
+      <!-- Laws List -->
+      <div id="laws-list" class="flex-1 overflow-y-auto p-3 space-y-1">
+        <div class="p-4 text-center text-xs text-zinc-400">Laden…</div>
+      </div>
+
+      <!-- Sidebar Footer -->
+      <div class="p-3 border-t border-zinc-200 dark:border-zinc-800 text-xs text-zinc-500 dark:text-zinc-400 flex items-center justify-between">
+        <span id="laws-count-badge" class="font-medium text-zinc-700 dark:text-zinc-300"></span>
+        <a href="#/about" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors flex items-center gap-1">
+          <i data-lucide="info" class="w-3.5 h-3.5"></i> Over
+        </a>
+      </div>
+    </aside>
+
+    <!-- Sidebar Overlay for Mobile -->
+    <div id="sidebar-overlay" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-20 hidden md:hidden"></div>
+
+    <!-- Main Content Area -->
+    <main id="main-content" class="flex-1 overflow-y-auto bg-[#f8f9fa] dark:bg-[#09090b] p-4 sm:p-6 lg:p-8">
+      
+      <!-- Polished Skeleton Loader -->
+      <div id="loading-spinner" class="hidden max-w-4xl mx-auto space-y-5 animate-view-fade">
+        <!-- Law Header Skeleton -->
+        <div class="bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 rounded-2xl p-6 sm:p-8 space-y-3">
+          <div class="h-3 w-28 bg-zinc-200 dark:bg-zinc-800 rounded skeleton-shimmer"></div>
+          <div class="h-7 w-3/5 bg-zinc-200 dark:bg-zinc-800 rounded skeleton-shimmer"></div>
+          <div class="h-4 w-36 bg-zinc-100 dark:bg-zinc-800/60 rounded skeleton-shimmer"></div>
+        </div>
+        <!-- Article Card Skeletons -->
+        <div class="bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 rounded-xl p-6 space-y-4 shadow-xs">
+          <div class="flex items-center justify-between pb-3 border-b border-zinc-100 dark:border-zinc-800">
+            <div class="h-4 w-24 bg-zinc-200 dark:bg-zinc-800 rounded skeleton-shimmer"></div>
+            <div class="h-4 w-12 bg-zinc-100 dark:bg-zinc-800 rounded skeleton-shimmer"></div>
+          </div>
+          <div class="space-y-2.5 pt-1">
+            <div class="h-3.5 w-full bg-zinc-100 dark:bg-zinc-800/80 rounded skeleton-shimmer"></div>
+            <div class="h-3.5 w-5/6 bg-zinc-100 dark:bg-zinc-800/80 rounded skeleton-shimmer"></div>
+            <div class="h-3.5 w-4/6 bg-zinc-100 dark:bg-zinc-800/80 rounded skeleton-shimmer"></div>
+          </div>
+        </div>
+        <div class="bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 rounded-xl p-6 space-y-4 shadow-xs">
+          <div class="flex items-center justify-between pb-3 border-b border-zinc-100 dark:border-zinc-800">
+            <div class="h-4 w-28 bg-zinc-200 dark:bg-zinc-800 rounded skeleton-shimmer"></div>
+            <div class="h-4 w-12 bg-zinc-100 dark:bg-zinc-800 rounded skeleton-shimmer"></div>
+          </div>
+          <div class="space-y-2.5 pt-1">
+            <div class="h-3.5 w-full bg-zinc-100 dark:bg-zinc-800/80 rounded skeleton-shimmer"></div>
+            <div class="h-3.5 w-3/4 bg-zinc-100 dark:bg-zinc-800/80 rounded skeleton-shimmer"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIEW 1: HOME CATALOG VIEW -->
+      <section id="home-view" class="max-w-4xl mx-auto space-y-8 animate-view-fade">
+        
+        <!-- Hero Header (Dual-mode clean white card in light mode / dark zinc card in dark mode) -->
+        <div class="bg-white dark:bg-[#141417] text-zinc-900 dark:text-zinc-100 rounded-2xl p-7 sm:p-9 shadow-xs border border-zinc-200 dark:border-zinc-800 relative overflow-hidden transition-all">
+          <div class="relative z-10 space-y-2.5 max-w-2xl">
+            <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900 dark:text-white">
+              Curaçaose wet- en regelgeving
+            </h1>
+            <p class="text-zinc-600 dark:text-zinc-400 text-xs sm:text-sm leading-relaxed max-w-xl">
+              Doorzoek geconsolideerde teksten uit het Publicatieblad van Curaçao. De collectie is onvolledig en latere wijzigingen kunnen ontbreken. Controleer altijd de officiële PDF.
+            </p>
+          </div>
+          <div class="absolute -right-8 -bottom-8 opacity-[0.04] text-zinc-900 dark:text-white pointer-events-none">
+            <i data-lucide="scale" class="w-56 h-56"></i>
+          </div>
+        </div>
+
+        <!-- Quick Stats & Search Suggestions -->
+        <div class="space-y-3">
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
+            Veelgezochte onderwerpen
+          </h2>
+          <div class="flex flex-wrap gap-2" id="quick-search-tags">
+            <button class="px-3 py-1.5 text-xs bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 rounded-full transition-all duration-150 flex items-center gap-1.5 text-zinc-700 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white shadow-xs active:scale-95" data-search="arbeidsovereenkomst">
+              <i data-lucide="search" class="w-3 h-3 text-zinc-400 dark:text-zinc-500"></i> Arbeidsovereenkomst
+            </button>
+            <button class="px-3 py-1.5 text-xs bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 rounded-full transition-all duration-150 flex items-center gap-1.5 text-zinc-700 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white shadow-xs active:scale-95" data-search="vergunning">
+              <i data-lucide="search" class="w-3 h-3 text-zinc-400 dark:text-zinc-500"></i> Vergunning
+            </button>
+            <button class="px-3 py-1.5 text-xs bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 rounded-full transition-all duration-150 flex items-center gap-1.5 text-zinc-700 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white shadow-xs active:scale-95" data-search="onderwijs">
+              <i data-lucide="search" class="w-3 h-3 text-zinc-400 dark:text-zinc-500"></i> Onderwijs
+            </button>
+            <button class="px-3 py-1.5 text-xs bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 rounded-full transition-all duration-150 flex items-center gap-1.5 text-zinc-700 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white shadow-xs active:scale-95" data-search="belasting">
+              <i data-lucide="search" class="w-3 h-3 text-zinc-400 dark:text-zinc-500"></i> Belasting
+            </button>
+            <button class="px-3 py-1.5 text-xs bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 rounded-full transition-all duration-150 flex items-center gap-1.5 text-zinc-700 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white shadow-xs active:scale-95" data-search="gezondheid">
+              <i data-lucide="search" class="w-3 h-3 text-zinc-400 dark:text-zinc-500"></i> Gezondheid
+            </button>
+            <button class="px-3 py-1.5 text-xs bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 rounded-full transition-all duration-150 flex items-center gap-1.5 text-zinc-700 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white shadow-xs active:scale-95" data-search="drinkwater">
+              <i data-lucide="search" class="w-3 h-3 text-zinc-400 dark:text-zinc-500"></i> Drinkwater
+            </button>
+          </div>
+        </div>
+
+        <input id="catalog-filter" type="search" placeholder="Filter op titel of publicatienummer…" aria-label="Filter de catalogus">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <h2 class="text-lg font-bold text-zinc-900 dark:text-zinc-100">Alle publicaties</h2>
+            <span class="text-xs text-zinc-500 dark:text-zinc-400" id="catalog-count-label"></span>
+          </div>
+          <div id="home-laws-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Rendered by app.js with smooth hover lifts -->
+          </div>
+        </div>
+
+      </section>
+
+      <!-- VIEW 2: LAW READER VIEW -->
+      <section id="law-view" class="hidden max-w-4xl mx-auto space-y-6 animate-view-fade">
+        
+        <!-- Breadcrumbs & Actions -->
+        <div class="flex flex-wrap items-center justify-between gap-3 text-sm pb-4 border-b border-zinc-200 dark:border-zinc-800">
+          <nav class="flex items-center gap-2 text-zinc-500 dark:text-zinc-400 text-xs">
+            <a href="#/" class="inline-flex items-center gap-1 hover:text-zinc-900 dark:hover:text-zinc-100 font-medium transition-colors">
+              <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Alle publicaties
+            </a>
+            <span class="text-zinc-300 dark:text-zinc-700">/</span>
+            <span class="text-zinc-800 dark:text-zinc-200 font-semibold truncate max-w-xs sm:max-w-md" id="reader-breadcrumb">Law Title</span>
+          </nav>
+          
+          <div class="flex items-center gap-2">
+            <button id="reader-toc-toggle" class="px-3 py-1.5 text-xs font-medium bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-50 dark:hover:bg-zinc-800 rounded-lg transition-all flex items-center gap-1.5 text-zinc-700 dark:text-zinc-300 shadow-xs active:scale-95">
+              <i data-lucide="list" class="w-3.5 h-3.5"></i> Inhoudsopgave
+            </button>
+          </div>
+        </div>
+
+        <!-- Inhoudsopgave Drawer -->
+        <div id="reader-toc-drawer" class="hidden bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 rounded-xl p-5 shadow-2xl space-y-3">
+          <div class="flex items-center justify-between pb-2 border-b border-zinc-200 dark:border-zinc-800">
+            <h3 class="text-sm font-bold flex items-center gap-2 text-zinc-900 dark:text-zinc-100">
+              <i data-lucide="book-open" class="w-4 h-4 text-zinc-500"></i> Inhoudsopgave
+            </h3>
+            <button id="reader-toc-close" class="p-1 text-zinc-400 hover:text-zinc-600 dark:hover:text-zinc-200 rounded">
+              <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <div id="reader-toc-links" class="max-h-72 overflow-y-auto space-y-1.5 text-xs text-zinc-600 dark:text-zinc-300">
+            <!-- TOC links generated here -->
+          </div>
+        </div>
+
+        <!-- Law Header Card -->
+        <div class="bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 rounded-2xl p-6 sm:p-8 shadow-xs space-y-2">
+          <div class="text-[11px] uppercase font-mono font-medium text-zinc-500 dark:text-zinc-400 tracking-wider">Publicatieblad van Curaçao</div>
+          <h1 id="reader-law-title" class="text-2xl sm:text-3xl font-extrabold text-zinc-900 dark:text-white leading-tight"></h1>
+          <div class="flex items-center gap-4 text-xs text-zinc-500 dark:text-zinc-400 pt-2">
+            <span id="reader-articles-count" class="flex items-center gap-1 font-medium text-zinc-700 dark:text-zinc-300">
+              
+            </span>
+            <span id="reader-slug-badge" class="font-mono bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 px-2 py-0.5 rounded text-zinc-600 dark:text-zinc-300"></span>
+          </div>
+        </div>
+
+        <p class="notice">Automatisch overgenomen uit de bijlage. Controleer de PDF en eventuele latere wijzigingen.</p><!-- Top Pagination Controls -->
+        <div id="reader-pagination-top" class="hidden flex items-center justify-between bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 rounded-xl px-4 py-3 text-xs text-zinc-600 dark:text-zinc-300 shadow-xs">
+          <button id="reader-prev-btn" class="px-3 py-1.5 bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 hover:bg-zinc-200 dark:hover:bg-zinc-700 rounded-lg disabled:opacity-30 disabled:pointer-events-none transition-all font-medium active:scale-95">
+            ← Vorige
+          </button>
+          <span id="reader-page-info" class="font-medium text-zinc-800 dark:text-zinc-300"></span>
+          <button id="reader-next-btn" class="px-3 py-1.5 bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 hover:bg-zinc-200 dark:hover:bg-zinc-700 rounded-lg disabled:opacity-30 disabled:pointer-events-none transition-all font-medium active:scale-95">
+            Volgende →
+          </button>
+        </div>
+
+        <!-- Articles Container -->
+        <div id="reader-articles-container" class="space-y-5">
+          <!-- Articles injected here with instant inline SVGs -->
+        </div>
+
+        <!-- Bottom Pagination Controls -->
+        <div id="reader-pagination-bottom" class="hidden flex items-center justify-between bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 rounded-xl px-4 py-3 text-xs text-zinc-600 dark:text-zinc-300 shadow-xs">
+          <button id="reader-prev-btn-2" class="px-3 py-1.5 bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 hover:bg-zinc-200 dark:hover:bg-zinc-700 rounded-lg disabled:opacity-30 disabled:pointer-events-none transition-all font-medium active:scale-95">
+            ← Vorige
+          </button>
+          <span id="reader-page-info-2" class="font-medium text-zinc-800 dark:text-zinc-300"></span>
+          <button id="reader-next-btn-2" class="px-3 py-1.5 bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 hover:bg-zinc-200 dark:hover:bg-zinc-700 rounded-lg disabled:opacity-30 disabled:pointer-events-none transition-all font-medium active:scale-95">
+            Volgende →
+          </button>
+        </div>
+
+      </section>
+
+      <!-- VIEW 3: FULL-TEXT SEARCH RESULTS VIEW -->
+      <section id="search-view" class="hidden max-w-4xl mx-auto space-y-6 animate-view-fade">
+        
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-zinc-200 dark:border-zinc-800">
+          <div>
+            <h1 class="text-xl sm:text-2xl font-bold text-zinc-900 dark:text-white flex items-center gap-2">
+              <i data-lucide="search" class="w-5 h-5 text-zinc-500"></i> Zoekresultaten
+            </h1>
+            <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1" id="search-summary-text">Zoeken…</p>
+          </div>
+
+          <!-- Fully Styled Filter by law dropdown with custom chevron -->
+          <div class="flex items-center gap-2">
+            <label for="search-law-filter" class="text-xs text-zinc-500 dark:text-zinc-400 whitespace-nowrap font-medium">Filter op regeling</label>
+            <div class="relative">
+              <select id="search-law-filter" class="appearance-none pl-3 pr-8 py-1.5 text-xs font-medium bg-white dark:bg-[#18181b] border border-zinc-300 dark:border-zinc-700 rounded-lg text-zinc-800 dark:text-zinc-200 focus:outline-none focus:ring-2 focus:ring-zinc-400 dark:focus:ring-zinc-600 shadow-xs cursor-pointer transition-colors">
+                <option value="">Alle publicaties</option>
+              </select>
+              <div class="absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none text-zinc-400">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Zoekresultaten List -->
+        <div id="search-results-list" class="space-y-4">
+          <!-- Rendered search result cards -->
+        </div>
+
+      </section>
+
+      <!-- VIEW 4: ABOUT VIEW -->
+      <section id="about-view" class="hidden max-w-3xl mx-auto space-y-6 bg-white dark:bg-[#18181b] p-8 rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-xs animate-view-fade">
+        <h1 class="text-2xl font-bold text-zinc-900 dark:text-white">Over Curaçaose Wetten</h1>
+        <div class="prose dark:prose-invert text-sm text-zinc-600 dark:text-zinc-300 space-y-4 leading-relaxed">
+          <p>
+            Deze onafhankelijke verzameling bevat geconsolideerde teksten (GT) uit het Publicatieblad. Het jaartal en nummer verwijzen naar de gepubliceerde versie. De tekst is automatisch uit de bijlage gehaald. Artikelgrenzen, voetnoten en tabellen kunnen afwijken. Gebruik de PDF bij elke regeling om de oorspronkelijke tekst te controleren.</p>
+<p>De zoekopdracht wordt in je browser uitgevoerd. Via de inhoudsopgave kun je een artikel openen en de link delen.</p>
+<p>Voor historische arbeidswetgeving is er ook het <a class="underline" href="https://soaw.info/wettxt/index.htm">SOAW-archief van de Nederlandse Antillen</a>. Volgens de beheerder is dit archief verouderd. Deze teksten vallen buiten de zoekresultaten.</p>
+<p><a class="underline" href="https://github.com/ultimaterex/curacaose-wetten/tree/main/markdown">Download de teksten in Markdown</a></p>
+          <div class="pt-4 border-t border-zinc-200 dark:border-zinc-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-zinc-500 dark:text-zinc-400">
+            <span>Beheer door <a href="https://github.com/ultimaterex" target="_blank" class="underline text-zinc-700 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white">ultimaterex</a>. Code onder de MIT-licentie.</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-zinc-900 dark:bg-zinc-800 border border-zinc-800 dark:border-zinc-700 text-zinc-100 text-xs px-4 py-2.5 rounded-xl shadow-2xl flex items-center gap-2">
+    <svg class="w-4 h-4 text-emerald-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+    <span id="toast-message">Copied to clipboard</span>
+  </div>
+
+  <!-- Main JavaScript App with cache buster -->
+  <script src="app.js?v=5.1"></script>
+</body>
+</html>
