@@ -8,7 +8,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2371717a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><path d='m4.93 4.93 4.24 4.24'/><path d='m14.83 9.17 4.24-4.24'/><path d='m14.83 14.83 4.24 4.24'/><path d='m9.17 14.83-4.24 4.24'/><circle cx='12' cy='12' r='4'/></svg>">
   
   <!-- Precompiled AOT Tailwind CSS + Custom Typography (Instant FCP, Zero Runtime Tax) -->
-  <link rel="stylesheet" href="style.css?v=8.0">
+  <link rel="stylesheet" href="style.css?v=9.0">
 
   <!-- Lucide Icons (Static UI icons) -->
   <script src="lucide.js"></script>
@@ -107,12 +107,19 @@
           <input 
             type="text" 
             id="law-filter-input" 
-            placeholder="Filter op titel…" 
+            placeholder="Zoek titel, onderwerp of P.B.…" aria-label="Filter publicaties" 
             class="w-full pl-9 pr-3 py-1.5 text-xs bg-zinc-100 dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 rounded-lg focus:outline-none focus:ring-1 focus:ring-zinc-400 dark:focus:ring-zinc-600 text-zinc-900 dark:text-zinc-100 placeholder-zinc-400 dark:placeholder-zinc-500 transition-colors"
           >
         </div>
       </div>
 
+      <div class="nav-tools">
+        <div role="group" aria-label="Weergave van publicaties">
+          <button id="by-subject" aria-pressed="true">Rechtsgebied</button>
+          <button id="by-name" aria-pressed="false">A–Z</button>
+        </div>
+        <button id="collapse-laws">Inklappen</button>
+      </div>
       <!-- Laws List -->
       <div id="laws-list" class="flex-1 overflow-y-auto p-3 space-y-1">
         <div class="p-4 text-center text-xs text-zinc-400">Laden…</div>
@@ -390,6 +397,6 @@
   </div>
 
   <!-- Main JavaScript App with cache buster -->
-  <script src="app.js?v=8.0"></script>
+  <script src="app.js?v=9.0"></script>
 </body>
 </html>

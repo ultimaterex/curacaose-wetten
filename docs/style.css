@@ -59,3 +59,26 @@ dialog p{margin:12px 0}
 #version[hidden],#archive-state:empty{display:none}
 #settings form:last-child{text-align:right;margin-top:18px}
 @media(max-width:670px){header>div>div:last-child{gap:0!important}#global-search-input{font-size:13px}header>div{padding-inline:8px!important}}
+#sidebar{display:flex;flex-direction:column;max-width:94vw}
+.nav-tools,.nav-tools>div,#laws-list summary{display:flex;align-items:center}
+.nav-tools{padding:12px 16px 4px;justify-content:space-between;font-size:12px}
+.nav-tools>div{padding:3px;background:#8882;border-radius:9px}
+.nav-tools button{padding:5px 9px;border-radius:6px}
+.nav-tools [aria-pressed=true]{background:white;font-weight:600;box-shadow:0 1px 3px #0002}
+.dark .nav-tools [aria-pressed=true]{background:#3f3f46}
+#collapse-laws{font-size:11px;opacity:.75}
+#laws-list{min-height:0;scrollbar-width:thin;padding:8px 12px 18px}
+#laws-list summary{cursor:pointer;list-style:none;gap:9px;padding:9px 8px;border-radius:8px;font-size:13px;font-weight:600;line-height:1.35}
+#laws-list summary::-webkit-details-marker{display:none}
+#laws-list summary:before{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(-45deg);opacity:.6;flex:none}
+#laws-list details[open]>summary:before{transform:rotate(45deg)}
+#laws-list summary small{font-size:11px;opacity:.8;margin-left:auto;padding:2px 7px;background:#8882;border-radius:7px;font-weight:500;font-variant-numeric:tabular-nums}
+#laws-list details details{margin-left:12px;border-left:1px solid #8884;padding-left:4px}
+#laws-list details details summary{font-size:12px}
+#laws-list .law-nav-item{display:block;font-size:12px;padding:8px 9px;line-height:1.4;border-radius:8px;overflow-wrap:anywhere}
+#laws-list details .law-nav-item{margin-left:15px}
+#laws-list .law-nav-item span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#laws-list .law-nav-item small{display:block;font-size:10.5px;margin-top:3px;opacity:.72}
+#laws-list summary:hover,#laws-list .law-nav-item:hover{background:#8882}
+#laws-list .law-nav-item[aria-current]{background:#235ec51a;color:#154ca0;font-weight:600;box-shadow:inset 3px 0 #2462c7}
+.dark #laws-list .law-nav-item[aria-current]{color:#b9d6ff;background:#2458b53b}

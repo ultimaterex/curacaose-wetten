@@ -216,41 +216,104 @@ async function loadSearchIndex() {
 // -------------------------------------------------------------
 // UI Rendering - Sidebar & Catalog
 // -------------------------------------------------------------
-function renderSidebarLaws(laws, filterText = '') {
-  if (!el.lawsList) return;
 
-  const filtered = filterText
-    ? laws.filter(l => l.name.toLowerCase().includes(filterText.toLowerCase()))
-    : laws;
-
-  if (filtered.length === 0) {
-    el.lawsList.innerHTML = `<div class="p-4 text-xs text-zinc-500 dark:text-zinc-400 text-center">Geen resultaten.</div>`;
-    return;
+const topics=[
+  ['Loon en indexering',/minimumlo|indexering (?:van )?lonen|minimumjeugdlo/],
+  ['Arbeid vreemdelingen',/arbeid vreemdelingen|tewerkstelling.*vreemdeling/],
+  ['Uitzendwerk',/ter beschikking stellen (?:van )?arbeidskrachten|uitzendwezen/],
+  ['Ontslag en cessantia',/cessantia|beeindiging arbeidsovereenkomsten/],
+  ['Veiligheid op het werk',/veiligheids(?:landsverordening|besluit)/],
+  ['Arbeidsvrede en geschillen',/arbeidsvrede|arbeidsgeschillen/],
+  ['Arbeidstijden en verlof',/arbeidsregeling|arbeidsbesluit|vakantieregeling/],
+  ['Havenarbeid',/stuwadoor/],
+  ['Burgerlijk Wetboek',/^burgerlijk wetboek boek/],
+  ['Scheepvaart en havens',/scheep|schip|schepen|haven|zeevar|bemanning|binnenvaart/],
+  ['Luchtvaart',/luchtvaart|luchtvaartuig/],
+  ['Telecommunicatie',/telecommunicatie|radio|omroep|telegraaf/],
+  ['Verzekeringen',/verzekering|verzekeraar/],
+  ['Pensioen',/pensioen/],
+  ['Geneesmiddelen',/geneesmiddel|apothe/],
+  ['Onderwijs en examens',/onderwijs|examens?|scholen/],
+  ['Kansspelen',/loterij|lotto|kansspel|casino/],
+  ['Banken en effecten',/effecten|bankwezen|kredietwezen|trustwezen/]
+];
+const sideMode=document.querySelector('#by-subject'),alphaMode=document.querySelector('#by-name');
+const collapse=document.querySelector('#collapse-laws');
+let grouped=localStorage.getItem('cw.sidebar')!=='az';
+const expanded=new Set(JSON.parse(localStorage.getItem('cw.expanded')||'[]'));
+const collator=new Intl.Collator('nl',{numeric:true,sensitivity:'base'});
+const byName=(a,b)=>collator.compare(a.name,b.name)||Number(!!a.archive)-Number(!!b.archive)||collator.compare(b.slug,a.slug);
+function rememberGroups(){localStorage.setItem('cw.expanded',JSON.stringify([...expanded]))}
+function changeMode(value){
+  if(!state.laws)return;
+  grouped=value;
+  localStorage.setItem('cw.sidebar',value?'group':'az');
+  renderSidebarLaws(state.laws,el.lawFilterInput.value);
+}
+sideMode.onclick=()=>changeMode(true);
+alphaMode.onclick=()=>changeMode(false);
+collapse.onclick=()=>{
+  expanded.clear();rememberGroups();
+  el.lawsList.querySelectorAll('details').forEach(d=>d.open=false);
+  el.lawsList.scrollTop=0;
+};
+function renderSidebarLaws(laws, filterText=''){
+  const list=el.lawsList;
+  if(!list)return;
+  const query=fold(filterText.trim()),terms=query.split(/\s+/);
+  sideMode.setAttribute('aria-pressed',grouped);
+  alphaMode.setAttribute('aria-pressed',!grouped);
+  collapse.hidden=!grouped;
+  const categories=new Map(),family=new Map();
+  for(const l of laws)if(!l.archive&&l.category!=='Overig')family.set(fold(l.name),l.category);
+  const hits=[];
+  for(const l of laws){
+    const name=fold(l.name);
+    const category=l.category==='Overig'?family.get(name)||l.category:l.category;
+    const topic=topics.find(([,pattern])=>pattern.test(name))?.[0]||'';
+    const key=fold([l.name,l.official_title,l.slug,l.citation,l.category,category,topic].join(' '));
+    if(!terms.every(t=>key.includes(t)))continue;
+    hits.push(l);
+    if(!categories.has(category))categories.set(category,new Map());
+    const groups=categories.get(category);
+    if(!groups.has(topic))groups.set(topic,[]);
+    groups.get(topic).push(l);
   }
-
-  el.lawsList.innerHTML = filtered.map(l => {
-    const isActive = state.currentLawSlug === l.slug;
-    return `
-      <a 
-        href="#/law/${l.slug}" 
-        class="law-nav-item block px-3 py-2 rounded-lg text-xs transition-all flex items-center justify-between group ${
-          isActive 
-            ? 'bg-zinc-100 dark:bg-zinc-800 text-zinc-900 dark:text-zinc-100 font-semibold border border-zinc-200 dark:border-zinc-700' 
-            : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800/60'
-        }"
-        data-slug="${l.slug}"
-      >
-        <span class="truncate pr-2">${l.archive?'[2010] ':''}${escapeHtml(l.name)}</span>
-        <span class="text-[10px] px-1.5 py-0.5 rounded-full shrink-0 font-medium ${
-          isActive 
-            ? 'bg-zinc-200 dark:bg-zinc-700 text-zinc-800 dark:text-zinc-200' 
-            : 'bg-zinc-100 dark:bg-zinc-800/80 text-zinc-500 dark:text-zinc-400 group-hover:bg-zinc-200 dark:group-hover:bg-zinc-700'
-        }">
-          ${l.article_count}
-        </span>
-      </a>
-    `;
-  }).join('');
+  const item=l=>`<a class="law-nav-item" href="#/law/${l.slug}" data-slug="${l.slug}" title="${escapeHtml(l.name)}" ${l.slug===state.currentLawSlug?'aria-current="page"':''}>
+    <span>${escapeHtml(l.name)}</span><small>${escapeHtml(l.citation)}${l.status?.startsWith('Ingetrokken')?' · Ingetrokken':''}</small></a>`;
+  const group=(name,rows,content,parent='')=>{
+    const key=parent?parent+'/'+name:name;
+    const active=rows.some(l=>l.slug===state.currentLawSlug);
+    return `<details data-key="${escapeHtml(key)}" ${query||active||expanded.has(key)?'open':''}>
+      <summary><span>${escapeHtml(name)}</span><small>${rows.length}</small></summary>${content}</details>`;
+  };
+  const flat=rows=>rows.sort(byName).map(item).join('');
+  const section=([name,groups])=>{
+    const all=[...groups.values()].flat();
+    const singles=[],clusters=[];
+    for(const [label,rows] of groups){
+      if(!label||rows.length<2||rows.length===all.length)singles.push(...rows);
+      else clusters.push([label,rows]);
+    }
+    const content=clusters.sort(([a],[b])=>collator.compare(a,b))
+      .map(([label,rows])=>group(label,rows,flat(rows),name)).join('')+flat(singles);
+    return group(name,all,content);
+  };
+  list.innerHTML=!hits.length?'<p class="p-4 text-xs">Geen resultaten.</p>':grouped?
+    [...categories].sort(([a],[b])=>collator.compare(a,b)).map(section).join(''):flat(hits);
+  list.querySelectorAll('details').forEach(d=>{
+    const initial=d.open;
+    let last=initial;
+    d.ontoggle=()=>{
+      if(query||d.open===last)return;
+      last=d.open;
+      if(d.open)expanded.add(d.dataset.key);else expanded.delete(d.dataset.key);
+      rememberGroups();
+    };
+  });
+  if(query)list.scrollTop=0;
+  else list.querySelector('[aria-current]')?.scrollIntoView({block:'nearest'});
+  el.lawsCountBadge.textContent=query?hits.length+' van '+laws.length+' publicaties':laws.length+' publicaties';
 }
 
 function renderHomeLawsGrid(laws) {
@@ -800,7 +863,8 @@ function setupEventListeners() {
   el.prevBtnBottom.addEventListener('click', () => changePage(-1));
   el.nextBtnBottom.addEventListener('click', () => changePage(1));
 
-    el.mobileMenuBtn.addEventListener('click', toggleSidebar);
+  el.lawsList.addEventListener('click',e=>{if(e.target.closest('a'))closeSidebar()});
+  el.mobileMenuBtn.addEventListener('click', toggleSidebar);
   el.sidebarOverlay.addEventListener('click', closeSidebar);
 
   el.readerTocToggle.addEventListener('click', () => {
