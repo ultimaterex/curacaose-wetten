@@ -5,32 +5,38 @@
   "citation": "P.B. 2023, no. 129 (GT)",
   "source": "https://gobiernu.cw/wp-content/uploads/2023/11/129.-GT.-Lb-Vergelijkend-Onderzoek-Celmateriaal-2.pdf",
   "article_count": 4,
-  "sha256": "6c6189bae549b5a57d6b617ac148599639f974170a30b5772c9630cda9998ae8"
+  "sha256": "6c6189bae549b5a57d6b617ac148599639f974170a30b5772c9630cda9998ae8",
+  "category": "Overig",
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  "articles": [
   {
    "id": "pb-2023-129-0",
    "title": "Inleiding",
    "text": "BIJLAGE behorende bij het Landsbesluit van de 29ste september 2023 , no. 23/2014, houdende vaststelling van de geconsolideerde tekst van het Landsbesluit van de 25ste september 1997, no. 16, ter uitvoering van de artikelen 12, eerste lid, en 23, eerste lid, van het Landsbesluit vergelijkend onderzoek celmateriaal (P.B. 1997, no. 245)3 Geconsolideerde tekst van het Landsbesluit van de 25ste september 1997, no. 16, ter uitvoering van de artikelen 12, eerste lid, en 23, eerste lid, van het Landsbesluit vergelijkend onderzoek celmateriaal (P.B. 1997, no. 245) (P.B. 1997, no. 249), zoals deze luidt, na in overeenstemming te zijn gebracht met de aanwijzingen van de Algemene overgangsregeling wetgeving en bestuur Land Curaçao (A.B. 2010, no. 87, bijlage a). -----",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-129-1",
    "title": "Artikel 1",
    "text": "Als laboratoria, bedoeld in artikel 12, eerste lid, van het Landsbesluit vergelijkend onderzoek celmateriaal worden aangewezen: - het Gerechtelijk Laboratorium te Rijswijk, en - het Forensisch Laboratorium voor DNA- onderzoek van de Rijksuniversiteit te Leiden.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-129-2",
    "title": "Artikel 2",
    "text": "Als laboratorium, bedoeld in artikel 23, eerste lid, van het Landsbesluit vergelijkend onderzoek celmateriaal wordt aangewezen: - het Gerechtelijk Laboratorium te Rijswijk.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-129-3",
    "title": "Artikel 3",
    "text": "(vervallen) *** 3 P.B. 1997, no. 249.",
-   "page": 2
+   "page": 2,
+   "path": []
   }
  ]
 }

@@ -1,0 +1,40 @@
+{
+ "law_info": {
+  "name": "VERORDENING VAN DEN 9DEN MEI 1932, houdende bepalingen tegen verstekelingen",
+  "official_title": "VERORDENING VAN DEN 9DEN MEI 1932, houdende bepalingen tegen verstekelingen",
+  "slug": "cvdr144002-1",
+  "citation": "Archief · CVDR144002_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR144002/1",
+  "archive": true,
+  "subject": "bestuur en recht",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "b22e0549765fd06117004af117f0508a71fb4dbadedfb36220256bbe02dd3e28",
+  "article_count": 3,
+  "category": "Bestuur en recht"
+ },
+ "articles": [
+  {
+   "id": "cvdr144002-1-1",
+   "title": "Artikel 1",
+   "number": "1",
+   "text": "Hij, die zich bevindt of bevonden heeft aan boord van eenig vaartuig, met het oogmerk zich daarmede te doen vervoeren zonder voorafgaande vergunning van den eigenaar, huurder of schipper, wordt gestraft met hechtenis van ten hoogste zes maanden of geldboete van ten hoogste vijf honderd gulden.",
+   "path": []
+  },
+  {
+   "id": "cvdr144002-1-2",
+   "title": "Artikel 2",
+   "number": "2",
+   "text": "De feiten bij deze verordening strafbaar gesteld worden beschouwd als misdrijven.",
+   "path": []
+  },
+  {
+   "id": "cvdr144002-1-3",
+   "title": "Artikel 3",
+   "number": "3",
+   "text": "Deze verordening treedt in werking met ingang van den dag na dien harer afkondiging.",
+   "path": []
+  }
+ ]
+}

@@ -5,26 +5,31 @@
   "citation": "P.B. 2025, no. 133 (GT)",
   "source": "https://gobiernu.cw/wp-content/uploads/2025/10/133-GT.-Lbham-tuv-art.-20-ond.-a-IJklandsverordening-1956.pdf",
   "article_count": 3,
-  "sha256": "c341b0763ac12fbca7133cb2209f9406e1d86ca37aa889d21275c5c3edeec800"
+  "sha256": "c341b0763ac12fbca7133cb2209f9406e1d86ca37aa889d21275c5c3edeec800",
+  "category": "Overig",
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  "articles": [
   {
    "id": "pb-2025-133-0",
    "title": "Inleiding",
    "text": "BIJLAGE behorende bij het Landsbesluit van de 7de augustus 2025, no. 25/1945, houdende vaststelling van de geconsolideerde tekst van het Landsbesluit houdende algemene maatregelen van de 9de Juli 1956 ter uitvoering van artikel 20 onder a van de IJklandsverordening 1956 (P.B. 1956, no. 38)4 Geconsolideerde tekst van het Landsbesluit houdende algemene maatregelen van de 9de Juli 1956 ter uitvoering van artikel 20 onder a van de IJklandsverordening 1956 (P.B. 1956, no. 38) (P.B. 1956, no. 72), zoals deze luidt na in overeenstemming te zijn gebracht met de aanwijzingen van de Algemene overgangsregeling wetgeving en bestuur Land Curaçao (A.B. 2010, no. 87, bijlage a). -----",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2025-133-1",
    "title": "Artikel 1",
    "text": "Van ijk en herijk zijn vrijgesteld de navolgende maten, gewichten, meet- en weegwerktuigen, voor zover zij niet bestemd zijn en ook niet gebruikt worden voor handelsdoeleinden: \na. tekengereedschap; \nb. gereedschap voor technische doeleinden; \nc. platte gevouwen meters; \nd. huishoudbekers; \ne. veerweegwerktuigen voor huishoudelijk gebruik, mits duidelijk is aangegeven dat zij niet voor handelsdoeleinden mogen worden gebruikt; \nf. brievenwegers.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2025-133-2",
    "title": "Artikel 2",
    "text": "(vervallen) *** 4 P.B. 1956, no. 72.",
-   "page": 2
+   "page": 2,
+   "path": []
   }
  ]
 }

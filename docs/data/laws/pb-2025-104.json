@@ -5,26 +5,31 @@
   "citation": "P.B. 2025, no. 104 (GT)",
   "source": "https://gobiernu.cw/wp-content/uploads/2025/08/104-GT.-Lbham-tuv-art-6-lid-1-Lvo-bestrijd.midd-schadelijke-dieren-en-planten.pdf",
   "article_count": 3,
-  "sha256": "34138828d506f0ea153a47fb0b02309c00735780343e233028f2b207014806e6"
+  "sha256": "34138828d506f0ea153a47fb0b02309c00735780343e233028f2b207014806e6",
+  "category": "Maatschappelijke zorg en welzijn",
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  "articles": [
   {
    "id": "pb-2025-104-0",
    "title": "Inleiding",
    "text": "BIJLAGE behorende bij het Landsbesluit van de 8ste juli 2025, no. 25/1687, houdende vaststelling van de geconsolideerde tekst van het Landsbesluit houdende algemene maatregelen van de 12de januari 1987 ter uitvoering van artikel 6, lid 1, van de Landsverordening van de 18de juli 1961 (P.B. 1961, no. 116) houdende voorschriften in het belang van de volksgezondheid met betrekking tot bestrijdingsmiddelen van schadelijke dieren en planten3 Geconsolideerde tekst van het Landsbesluit houdende algemene maatregelen van de 12de januari 1987 ter uitvoering van artikel 6, lid 1, van de Landsverordening van de 18de juli 1961 (P.B. 1961, no. 116) houdende voorschriften in het belang van de volksgezondheid met betrekking tot bestrijdingsmiddelen van schadelijke dieren en planten (P.B. 1987, no. 4), zoals deze luidt na in overeenstemming te zijn gebracht met de aanwijzingen van de Algemene overgangsregeling wetgeving en bestuur Land Curaçao (A.B. 2010, no. 87, bijlage a). -----",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2025-104-1",
    "title": "Artikel 1",
    "text": "Als bestrijdingsmiddel bedoeld in artikel 6, lid 1, van de Landsverordening van de 18de juli 19614, waarvan de aankoop en de aanwending door de gebruiker uitsluitend is toegestaan op grond van een door of vanwege de Minister van Gezondheid, Milieu en Natuur verleende vergunning, worden aangewezen: rodenticiden bevattende: I. Thalliumverbindingen II. Fosfideverbindingen",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2025-104-2",
    "title": "Artikel 2",
    "text": "(vervallen) *** 3 P.B. 1987, no. 4. 4 P.B. 1961, no. 116.",
-   "page": 2
+   "page": 2,
+   "path": []
   }
  ]
 }

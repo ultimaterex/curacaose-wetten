@@ -5,26 +5,31 @@
   "citation": "P.B. 2019, no. 57 (GT)",
   "source": "https://gobiernu.cw/wp-content/uploads/2019/10/57._GT_Lb_tuv_art._46__Lv_Toezicht_Bank_en_Kredietwezen.pdf",
   "article_count": 3,
-  "sha256": "fb33823cfd0456a4898c99723ad54816e20f43934c628cf33d0bbf4d8634574d"
+  "sha256": "fb33823cfd0456a4898c99723ad54816e20f43934c628cf33d0bbf4d8634574d",
+  "category": "Financiën en economie",
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  "articles": [
   {
    "id": "pb-2019-57-0",
    "title": "Inleiding",
    "text": "BIJLAGE behorende bij het Landsbesluit van de 23ste augustus 2019, no. 19/1635, houdende vaststelling van de geconsolideerde tekst van het Landsbesluit, houdende algemene maatregelen, van de 23ste september 1994 ter uitvoering van artikel 46 van de Landsverordening toezicht bank- en kredietwezen (P.B. 1994, no. 4)3 Geconsolideerde tekst van het Landsbesluit, houdende algemene maatregelen, van de 23ste september 1994 ter uitvoering van artikel 46 van de Landsverordening toezicht bank- en kredietwezen (P.B. 1994, no. 4) (P.B. 1994, no. 110), zoals deze luidt in overeenstemming gebracht met de aanwijzingen van de Algemene overgangsregeling wetgeving en bestuur Land Curaçao (A.B. 2010, no. 87, bijlage a). -----",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2019-57-1",
    "title": "Artikel 1",
    "text": "De boete, bedoeld in artikel 46, van de Landsverordening toezicht bank- en kredietwezen4 bedraagt NAf 1000, - per dag.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2019-57-2",
    "title": "Artikel 2",
    "text": "(vervallen) *** 3 P.B. 1994, no. 110. 4 P.B. 1994, no. 4.",
-   "page": 2
+   "page": 2,
+   "path": []
   }
  ]
 }

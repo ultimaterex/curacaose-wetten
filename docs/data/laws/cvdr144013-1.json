@@ -1,0 +1,33 @@
+{
+ "law_info": {
+  "name": "LANDSVERORDENING van 30 augustus 1960 inzake erkenning rechtspersoonlijkheid vreemde vennootschappen etc.",
+  "official_title": "LANDSVERORDENING van 30 augustus 1960 inzake erkenning rechtspersoonlijkheid vreemde vennootschappen etc.",
+  "slug": "cvdr144013-1",
+  "citation": "Archief · CVDR144013_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR144013/1",
+  "archive": true,
+  "subject": "bestuur en recht",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "c192d06988a301fec36a1adb97a0ef5182c453983b77e7ea8fd69ba8fdf4918b",
+  "article_count": 2,
+  "category": "Burgerlijk recht"
+ },
+ "articles": [
+  {
+   "id": "cvdr144013-1-1",
+   "title": "Artikel 1",
+   "number": "1",
+   "text": "Het Rijksdeel de Nederlandse Antillen is niet een land, welks algemene verordeningen de werkelijke zetel in aanmerking neemt, als bedoeld in artikel 2 van het op 1 juni 1956 te 's-Gravenhage gesloten Verdrag nopens de erkenning van de rechtspersoonlijkheid van vreemde vennootschappen, verenigingen en stichtingen.",
+   "path": []
+  },
+  {
+   "id": "cvdr144013-1-2",
+   "title": "Artikel 2",
+   "number": "2",
+   "text": "Deze landsverordening treedt in werking met ingang van de dag na die harer afkondiging.",
+   "path": []
+  }
+ ]
+}

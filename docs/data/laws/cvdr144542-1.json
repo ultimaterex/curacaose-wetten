@@ -1,0 +1,33 @@
+{
+ "law_info": {
+  "name": "BESCHIKKING van de 13de Maart 1950, no. 1950 tot vaststelling van de officiële tijd voor de Bovenwindse Eilanden.",
+  "official_title": "BESCHIKKING van de 13de Maart 1950, no. 1950 tot vaststelling van de officiële tijd voor de Bovenwindse Eilanden.",
+  "slug": "cvdr144542-1",
+  "citation": "Archief · CVDR144542_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR144542/1",
+  "archive": true,
+  "subject": "algemeen",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "ede41034229971809b86413033844dc6fc5fa70a5550eb9ef73f6ee711f1c5ec",
+  "article_count": 2,
+  "category": "Algemeen"
+ },
+ "articles": [
+  {
+   "id": "cvdr144542-1-1",
+   "title": "Artikel 1",
+   "number": "1",
+   "text": "Te bepalen, dat als officiële tijd voor de Bovenwindse eilanden geldt de tijd, welke vier uren verschilt met G.M.T. (Greenwich Mean Time) en een uur met E.S.T. (Eastern Standard Time).",
+   "path": []
+  },
+  {
+   "id": "cvdr144542-1-2",
+   "title": "Artikel 2",
+   "number": "2",
+   "text": "Te bepalen, dat deze beschikking in het Publicatieblad zal worden opgenomen.",
+   "path": []
+  }
+ ]
+}

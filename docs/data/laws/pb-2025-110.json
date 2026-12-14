@@ -5,38 +5,45 @@
   "citation": "P.B. 2025, no. 110 (GT)",
   "source": "https://gobiernu.cw/wp-content/uploads/2025/08/110-GT.-MRMAW-van-15-maart-2010-tuv-Lv.-MOT-1.pdf",
   "article_count": 5,
-  "sha256": "9c48fbac9aba65a55ec377edd081962c0bb27c237095c3380fb691d6c16485f5"
+  "sha256": "9c48fbac9aba65a55ec377edd081962c0bb27c237095c3380fb691d6c16485f5",
+  "category": "Overig",
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  "articles": [
   {
    "id": "pb-2025-110-0",
    "title": "Inleiding",
    "text": "BIJLAGE behorende bij de Ministeriële beschikking van de 7de juli 2025, no. 2024/047571, houdende vaststelling van de geconsolideerde tekst van de Ministeriële beschikking met algemene werking van de 15de maart 2010 ter uitvoering van de Landsverordening melding ongebruikelijke transacties3 Geconsolideerde tekst van de Ministeriële beschikking met algemene werking van de 15de maart 2010 ter uitvoering van de Landsverordening melding ongebruikelijke transacties (P.B. 2010, no. 10), zoals deze luidt na in overeenstemming te zijn gebracht met de aanwijzingen van de Algemene overgangsregeling wetgeving en bestuur Land Curaçao (A.B. 2010, no. 87, bijlage a). -----",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2025-110-1",
    "title": "Artikel 1",
    "text": "In deze regeling wordt onder \"Landsverordening\" verstaan: de Landsverordening melding ongebruikelijke transacties.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2025-110-2",
    "title": "Artikel 2",
    "text": "Het bedrag, bedoeld in artikel 1, eerste lid, onderdeel a, onder 11, van de Landsverordening wordt bepaald op Cg 5.000,-.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2025-110-3",
    "title": "Artikel 3",
    "text": "Het bedrag, bedoeld in artikel 1, eerste lid, onderdeel a, onder 13, van de Landsverordening wordt bepaald op Cg 20.000,-.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2025-110-4",
    "title": "Artikel 4",
    "text": "(vervallen) *** 3 P.B. 2010, no. 10.",
-   "page": 2
+   "page": 2,
+   "path": []
   }
  ]
 }

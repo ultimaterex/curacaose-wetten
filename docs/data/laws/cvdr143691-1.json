@@ -1,0 +1,40 @@
+{
+ "law_info": {
+  "name": "Overdrachtslandsverordening XIII-2: Sociale en Economische Zaken",
+  "official_title": "LANDSVERORDENING ter uitvoering van Overgangsbepaling V van de E.R.N.A.",
+  "slug": "cvdr143691-1",
+  "citation": "Archief · CVDR143691_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR143691/1",
+  "archive": true,
+  "subject": "algemeen",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "31e9a4107ac047a71a8c39af37d4b55c02aa1f4750b0fbc494b1245d84efd065",
+  "article_count": 3,
+  "category": "Algemeen"
+ },
+ "articles": [
+  {
+   "id": "cvdr143691-1-1",
+   "title": "Artikel 1",
+   "number": "1",
+   "text": "[wijzigt de Arbeidsbureaulandsverordening 1946 (P.B. 1946, no. 109)]",
+   "path": []
+  },
+  {
+   "id": "cvdr143691-1-2",
+   "title": "Artikel 2",
+   "number": "2",
+   "text": "De artikelen VII tot en met XIII van de Overdrachtslandsverordening XIII: Sociale en Economische Zaken (P.B. 1955, no. 91) zijn op het bij deze landsverordening bepaalde van toepassing.",
+   "path": []
+  },
+  {
+   "id": "cvdr143691-1-3",
+   "title": "Artikel 3",
+   "number": "3",
+   "text": "Deze landsverordening, welke kan worden aangehaald als \"Overdrachtslandsverordening XIII-2: Sociale en Economische Zaken\", treedt in werking met ingang van de dag na die harer afkondiging.",
+   "path": []
+  }
+ ]
+}

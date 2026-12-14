@@ -5,422 +5,629 @@
   "citation": "P.B. 2025, no. 75 (GT)",
   "source": "https://gobiernu.cw/wp-content/uploads/2025/06/75-GT.-Landsverordening-AVBZ-1.pdf",
   "article_count": 69,
-  "sha256": "da4ea59b0e11fbddf07504a023a3ed75bd153d064ec91c4ab09e08d85e0cfa51"
+  "sha256": "da4ea59b0e11fbddf07504a023a3ed75bd153d064ec91c4ab09e08d85e0cfa51",
+  "category": "Maatschappelijke zorg en welzijn",
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  "articles": [
   {
    "id": "pb-2025-75-0",
    "title": "Inleiding",
    "text": "BIJLAGE behorende bij het Landsbesluit van de 12de november 2024, no. 24/2517, houdende vaststelling van de geconsolideerde tekst van de Landsverordening algemene verzekering bijzondere ziektekosten3 Geconsolideerde tekst van de Landsverordening algemene verzekering bijzondere ziektekosten (P.B.1996, no. 211), zoals deze luidt: \na. na wijziging tot stand gebracht door het Land Nederlandse Antillen bij: - Invoeringslandsverordeningwetboek van strafvordering (P.B. 1997, no. 237); - Aanpassingslandsverordening AVBZ (P.B. 1997, no. 316); - Invoeringslandsverordening administratieve rechtspraak (P.B. 2001, no. 80); - Landsverordening van de 4de december 2001 tot wijziging van de Landsverordening Ongevallenverzekering (P.B. 1966, no. 14), de Landsverordening Ziekteverzekering (P.B. 1966, no. 15), de Arbeidsregeling 2000, no.67), de vakantieregeling 1949(P.B. 1968, no. 112) en de Landsverordening algemene verzekering bijzondere ziektekosten (P.B. 1996, no. 211) (P.B. 2001, no. 129); - Landsverordening van de 17de september 2009 tot wijziging van de Landsverordening Ongevallenverzekering, de Landsverordening Ziektekosten, de Regeling tegemoetkoming ziektekosten overheidsgepensioneerden, de Regeling vergoeding behandelings- en verplegingskosten overheidsdienaren en de Landsverordening algemene verzekering bijzondere ziektekosten (P.B. 1996, no. 211) (P.B. 2009, no. 52); \nb. na wijziging tot stand gebracht door het Land Curaçao bij: - Invoeringslandsverordening Wetboek van Strafrecht (P.B. 2011, no. 49); - Landsverordening basisverzekering ziektekosten (P.B. 2013, no. 3); - Landsverordening van de 30ste december 2014 regelende de inhouding van de inkomstenbelasting op rente-inkomen (P.B. 2014, no. 115); - Landsverordening elektronische bekendmaking (P.B. 2018, no. 54); en \nc. in overeenstemming gebracht met de aanwijzingen van de Algemene overgangsregeling wetgeving en bestuur Land Curaçao (A.B. 2010, no. 87, bijlage a). ----- Hoofdstuk I Algemene Bepalingen",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2025-75-1",
    "title": "Artikel 1",
    "text": "In deze landsverordening en de daarop berustende bepalingen wordt verstaan onder: 3 P.B. 1996, no. 211.\na. Minister : de Minister van Gezondheid, Milieu en Natuur; \nb. Uitvoeringsorgaan : de organisatie of instantie bedoeld in artikel 10, eerste lid; \nc. Fonds : het Algemeen Fonds Bijzondere Ziektekosten, bedoeld in artikel 18, eerste lid; \nd. Indicatiecommissie : de Indicatiecommissie Bijzondere Ziektekosten, bedoeld in artikel 12, eerste lid; \ne. Bank : de Centrale Bank van Curaçao en Sint Maarten; \nf. (vervallen) \ng. toezichthouder : de toezichthouder, bedoeld in artikel 40, eerste lid; \nh. ingezetene : degene die blijkens inschrijving krachtens een rechtsgeldige verblijfstitel in het bevolkingsregister is opgenomen en metterwoon in Curaçao is gevestigd; \ni. instelling : een instelling die zich jegens het Uitvoeringsorgaan heeft verbonden om onder bij overeenkomst, bedoeld in artikel 13, te bepalen voorwaarden, behandeling, verpleging of verzorging te verlenen; \nj. zorgverlener : een medische beroepsbeoefenaar of andere deskundige die zich jegens het Uitvoeringsorgaan heeft verbonden om onder bij overeenkomst, bedoeld in artikel 13, te bepalen voorwaarden, behandeling, verpleging of verzorging te verlenen; \nk. chronische zieke : degene die als gevolg van een ziekte of een complicatie ervan of door ouderdom dermate verpleeg- of zorgbehoeftig is geworden, dat deze zich in zowel sociaal, maatschappelijk als economisch opzicht, niet meer als zelfstandig individu in de samenleving kan handhaven; \nl. psychiatrisch zieke : degene die door een combinatie van persoonlijke en maatschappelijke factoren in psychische nood verkeert; \nm. gehandicapte : degene die in een nadelige positie verkeert door een stoornis of een beperking die de normale rolvervulling van die persoon begrenst of verhindert; onder stoornis wordt verstaan iedere afwezigheid of afwijking van een psychologische, fysiologische of anatomische structuur of functie; onder beperking wordt verstaan iedere vermindering of afwezigheid van de mogelijkheid van een voor de mens normale activiteit; \nn. (vervallen) \no. Prijsindexcijfer van de gezinsconsumptie : het door het Centraal Bureau voor de Statistiek vastgestelde afgeleide prijsindexcijfer van gezinsconsumptie in Curaçao.",
-   "page": 2
+   "page": 2,
+   "path": [
+    "Hoofdstuk I"
+   ]
   },
   {
    "id": "pb-2025-75-2",
    "title": "Artikel 2",
    "text": "Degene die Curaçao metterwoon heeft verlaten en binnen één jaar nadien metterwoon terugkeert zonder inmiddels in Nederland, Aruba, Sint Maarten of op het grondgebied van een andere mogendheid te hebben gewoond, wordt ook voor de duur van zijn afwezigheid geacht in Curaçao te hebben gewoond.",
-   "page": 4
+   "page": 4,
+   "path": [
+    "Hoofdstuk I"
+   ]
   },
   {
    "id": "pb-2025-75-3",
    "title": "Artikel 3",
    "text": "Behoudens hetgeen in deze landsverordening ten aanzien van de heffing en de invordering van premies is bepaald, wordt in de uitvoering van de in deze landsverordening geregelde verzekering voorzien door het Uitvoeringsorgaan. Hoofdstuk II Kring der verzekerden",
-   "page": 4
+   "page": 4,
+   "path": [
+    "Hoofdstuk I"
+   ]
   },
   {
    "id": "pb-2025-75-4",
    "title": "Artikel 4",
    "text": "1. Verzekerd ingevolge deze landsverordening is degene die: \na. ingezetene is; of \nb. geen ingezetene is, doch ter zake van in Curaçao in dienstbetrekking verrichte arbeid, aan loonbelasting onderworpen is. \n2. Bij landsbesluit, houdende algemene maatregelen, kan, in afwijking van het eerste lid, uitbreiding dan wel beperking worden gegeven aan de kring der verzekerden. \n3. Een landsbesluit, houdende algemene maatregelen, als bedoeld in het tweede lid, wordt aan de Staten overgelegd. Het treedt in werking op een tijdstip dat, nadat vier weken na de overlegging zijn verstreken, bij landsbesluit wordt vastgesteld, tenzij binnen die termijn door de Staten de wens te kennen wordt gegeven dat de uitbreiding of beperking bij landsverordening wordt goedgekeurd. In dat geval wordt een daartoe strekkende ontwerp- landsverordening zo spoedig mogelijk aan de Staten aangeboden. Hoofdstuk III Aanspraken",
-   "page": 4
+   "page": 4,
+   "path": [
+    "Hoofdstuk II"
+   ]
   },
   {
    "id": "pb-2025-75-5",
    "title": "Artikel 5",
    "text": "1. Verzekerden hebben met inachtneming van het bepaalde bij of krachtens het tweede lid aanspraak op volgende vormen van zorg: \na. behandeling, verpleging en verzorging van chronisch zieken in een verpleeghuis; \nb. behandeling, verpleging en verzorging van psychiatrisch zieken in een psychiatrisch ziekenhuis voor zover deze een ononderbroken periode van tenminste 90 verpleegdagen in een psychiatrisch ziekenhuis te boven gaat; \nc. verpleging en verzorging van psychiatrisch zieken in een gezinsvervangend tehuis voor psychiatrisch zieken; \nd. verzorging en begeleiding van psychiatrisch zieken in een dagverblijf voor psychiatrisch zieken;\ne. verzorging en begeleiding van psychiatrisch zieken in de thuissituatie door organisaties die integrale thuiszorg verlenen met waar nodig professionele ondersteuning; \nf. behandeling, verpleging en verzorging van verstandelijk gehandicapten in een instelling voor verstandelijk gehandicapten; \ng. verzorging en begeleiding van verstandelijk gehandicapten in een gezinsvervangend tehuis voor verstandelijk gehandicapten; \nh. verzorging en begeleiding van verstandelijk gehandicapten in een dagverblijf voor verstandelijk gehandicapten; \ni. verzorging en begeleiding van verstandelijk gehandicapten in de thuissituatie door organisaties die integrale thuiszorg verlenen met waar nodig professionele ondersteuning; \nj. behandeling, verpleging en verzorging van lichamelijk gehandicapten in een instelling voor lichamelijk gehandicapten; \nk. verzorging en begeleiding van lichamelijk gehandicapten in een gezinsvervangend tehuis voor lichamelijk gehandicapten; \nl. verzorging en begeleiding van lichamelijk gehandicapten in een dagverblijf voor lichamelijk gehandicapten; \nm. verzorging en begeleiding van lichamelijk gehandicapten in de thuissituatie door organisaties die integrale thuiszorg verlenen met waar nodig professionele ondersteuning; \nn. voortzetting van de behandeling in een algemeen ziekenhuis van een somatisch chronisch zieke na een ononderbroken verblijf in een ziekenhuis van tenminste 365 dagen alsmede indien na ontslag uit het ziekenhuis na 365 dagen binnen een periode van 182 dagen wederom om dezelfde reden opname in het ziekenhuis noodzakelijk is; \no. verpleging en verzorging van een somatisch chronisch zieke in de thuissituatie na een periode van 90 dagen door organisaties die integrale thuiszorg verlenen met waar nodig professionele ondersteuning; \np. verstrekking van kunst- of hulpmiddelen voor zover noodzakelijk in het kader van de ingevolge deze landsverordening te verstrekken zorg; \nq. de voorziening van geneesmiddelen ten behoeve van de nazorg van psychiatrisch zieken aansluitend op de zorg, bedoeld in onderdeel b; \nr. andere bij landsbesluit, houdende algemene maatregelen, de Sociaal-Economische Raad gehoord, te bepalen vormen van zorg. \n2. Bij landsbesluit, houdende algemene maatregelen, worden inhoud en omvang van de zorg waarop en de tijdsduur gedurende welke aanspraak bestaat, geregeld; daarbij kan met betrekking tot de inhoud en omvang van de desbetreffende zorg worden bepaald dat deze onder beperkingen wordt verleend en kan als voorwaarde voor het verkrijgen van zorg worden gesteld, dat degene die zorg geniet, bijdraagt in de kosten daarvan. Daartoe worden in dat landsbesluit mede criteria gesteld voor het bepalen van deze bijdrage. \n3. Voor zover zorg als bedoeld in het eerste lid mede de verstrekking van geneesmiddelen, verbandmiddelen daaronder begrepen, omvat, geschiedt deze verstrekking overeenkomstig bij of krachtens landsbesluit, houdende algemene maatregelen, gestelde regels. \n4. Indien in verband met de uitvoering, bedoeld in het derde lid, diensten worden verleend waaraan kosten zijn verbonden, kan bij landsbesluit, houdende algemene maatregelen, een vergoeding worden vastgesteld voor de verlening van elk van die diensten.\n5. Aanspraken op zorg als bedoeld in het eerste lid kunnen slechts geldend gemaakt worden indien daarop niet krachtens een andere wettelijke voorziening noch krachtens een particuliere ziektekostenverzekering aanspraak gemaakt kan worden. Bij landsbesluit, houdende algemene maatregelen, kunnen nadere regels worden gesteld ten aanzien van het in de eerste volzin bepaalde.",
-   "page": 4
+   "page": 4,
+   "path": [
+    "Hoofdstuk III"
+   ]
   },
   {
    "id": "pb-2025-75-6",
    "title": "Artikel 6",
    "text": "1. Het Uitvoeringsorgaan draagt zorg, dat de aanspraken van verzekerden tot gelding kunnen worden gebracht. Ten aanzien van de wijze waarop aanspraken tot gelding kunnen worden gebracht, kunnen bij landsbesluit, houdende algemene maatregelen, regels worden gesteld. \n2. Alvorens de verzekerde de aanspraken, welke hem ingevolge deze landsverordening toekomen, tot gelding kan brengen, dient de verzekerde daartoe een aanvraag in bij het Uitvoeringsorgaan met inachtneming van het ingevolge het derde lid bepaalde. Het Uitvoeringsorgaan legt deze aanvraag voor aan de Indicatiecommissie. Na ontvangst van het advies van de Indicatiecommissie neemt het Uitvoeringsorgaan een beslissing. \n3. Bij of krachtens landsbesluit, houdende algemene maatregelen, kunnen nadere regels worden gesteld inzake de aanvraag, de daarbij over te leggen bescheiden en de te volgen procedure. \n4. De verzekerde die zijn aanspraak op zorg daadwerkelijk tot gelding wil brengen, wendt zich na de beslissing, bedoeld in het tweede lid, voor de gewenste zorg tot de door het Uitvoeringsorgaan bij de beslissing aangewezen instelling of tot een zorgverlener.",
-   "page": 6
+   "page": 6,
+   "path": [
+    "Hoofdstuk III"
+   ]
   },
   {
    "id": "pb-2025-75-7",
    "title": "Artikel 7",
    "text": "1. Bij landsbesluit, houdende algemene maatregelen, wordt bepaald in welke mate en onder welke voorwaarden aanspraak bestaat op vergoeding wegens kosten ter zake van in of buiten Curaçao verleende zorg als bedoeld in artikel 5, eerste lid, in gevallen, waarin aan een verzekerde als gevolg van in dat landsbesluit omschreven omstandigheden zorg is verleend, welke deze, indien die omstandigheden zich niet zouden hebben voorgedaan, op de krachtens artikel 6 omschreven wijze had kunnen verkrijgen. \n2. Onverminderd het bepaalde krachtens artikel 5, tweede lid, kan het Uitvoeringsorgaan degene die zorg behoeft, en aan wiens opzet of grove schuld is te wijten dat hij deze zorg behoeft, extra in de kosten van de te verlenen zorg doen bijdragen.",
-   "page": 6
+   "page": 6,
+   "path": [
+    "Hoofdstuk III"
+   ]
   },
   {
    "id": "pb-2025-75-8",
    "title": "Artikel 8",
    "text": "1. Ieder is verplicht aan het Uitvoeringsorgaan of aan een daartoe door of vanwege het Uitvoeringsorgaan aangewezen persoon de ten behoeve van de uitvoering van deze landsverordening van hem verlangde inlichtingen te geven. \n2. De inlichtingen moeten, indien dit wordt verzocht, schriftelijk worden verstrekt binnen een door het Uitvoeringsorgaan of een daartoe door of vanwege het Uitvoeringsorgaan aangewezen persoon schriftelijk te stellen termijn. \n3. Ieder is verplicht aan het Uitvoeringsorgaan of aan een door of vanwege het Uitvoeringsorgaan daartoe aangewezen persoon desgevraagd inzage te verlenen van boeken, bescheiden en andere stukken, voor zover dit nodig is ten behoeve van de uitvoering van deze landsverordening.\n4. Alle ambtenaren tot afgifte van uittreksels uit de registers van de burgerlijke stand bevoegd, zijn verplicht aan het Uitvoeringsorgaan de door deze gevraagde uittreksels uit die registers kosteloos te verstrekken. Publiekrechtelijke lichamen zijn verplicht op de door de Minister van Algemene Zaken aan te geven wijze kosteloos hun medewerking te verlenen tot het verkrijgen van de inlichtingen, benodigd voor de uitvoering van deze landsverordening.",
-   "page": 6
+   "page": 6,
+   "path": [
+    "Hoofdstuk III"
+   ]
   },
   {
    "id": "pb-2025-75-9",
    "title": "Artikel 9",
    "text": "Het Uitvoeringsorgaan vordert van degene die, zonder daartoe gerechtigd te zijn, aanspraken heeft doen gelden, alsmede van degene die met wetenschap daarvan zijn medewerking daaraan heeft verleend, het bedrag aan ten onrechte of te veel verleende zorg terug. Hoofdstuk IV Uitvoering § 1. Uitvoeringsorgaan",
-   "page": 7
+   "page": 7,
+   "path": [
+    "Hoofdstuk III"
+   ]
   },
   {
    "id": "pb-2025-75-10",
    "title": "Artikel 10",
    "text": "1. Met de uitvoering van deze landsverordening is belast de Sociale Verzekeringsbank, bedoeld in de Landsverordening Sociale Verzekeringsbank. \n2. (vervallen) \n3. Het Uitvoeringsorgaan heeft mede tot taak: \na. het doelmatig financieel beheer van het Fonds; en \nb. het adviseren van de Minister inzake de uitvoering van deze landsverordening. \n4. Bij of krachtens landsbesluit, houdende algemene maatregelen, worden regels gesteld inzake de uitvoering van deze landsverordening door het Uitvoeringsorgaan. \n5. De Minister kan het Uitvoeringsorgaan met het oog op de uitvoering van deze landsverordening aanwijzingen geven.",
-   "page": 7
+   "page": 7,
+   "path": [
+    "Hoofdstuk IV"
+   ]
   },
   {
    "id": "pb-2025-75-11",
    "title": "Artikel 11",
    "text": "1. Het Uitvoeringsorgaan stelt een meerjarenbeleidsplan op dat een periode van ten minste drie jaren omvat en dat jaarlijks wordt bijgesteld. Dit plan behoeft de goedkeuring van de Minister. \n2. Jaarlijks stelt het Uitvoeringsorgaan voor het daaropvolgende kalenderjaar een overzicht van de geraamde kosten, investeringen en middelen vast welke ten laste onderscheidenlijk ten gunste van het Uitvoeringsorgaan komen. Dit overzicht wordt vóór 15 november van elk kalenderjaar aan de Minister aangeboden. \n3. Jaarlijks stelt het Uitvoeringsorgaan over het afgelopen kalenderjaar een jaarverslag vast bestaande uit een algemeen verslag en een financieel verslag. \n4. Het algemeen verslag geeft een overzicht van de in het afgelopen kalenderjaar verrichte werkzaamheden. \n5. Het financieel verslag bevat een overzicht van de ten laste van het Uitvoeringsorgaan gemaakte kosten en investeringen, van de door het Uitvoeringsorgaan ontvangen middelen en van de bezittingen van het Uitvoeringsorgaan.\n6. Het jaarverslag wordt, vergezeld van een verklaring van een deskundige als bedoeld in artikel 74, eerste lid, van het Wetboek van Koophandel, vóór 1 juli van het jaar volgend op dat waarop het verslag betrekking heeft, aangeboden aan de Minister en de Bank. \n7. Met het oog op de controle van de administratie en van het financieel verslag wijst het Uitvoeringsorgaan een deskundige aan als bedoeld in het zesde lid. § 2. Indicatiecommissie Bijzondere Ziektekosten.",
-   "page": 7
+   "page": 7,
+   "path": [
+    "Hoofdstuk IV"
+   ]
   },
   {
    "id": "pb-2025-75-12",
    "title": "Artikel 12",
    "text": "1. Er is een Indicatiecommissie Bijzondere Ziektekosten. \n2. De Indicatiecommissie heeft tot taak het beoordelen van door het Uitvoeringsorgaan aan haar voorgelegde aanvragen van verzekerden voor zorg en het uitbrengen van advies aan het Uitvoeringsorgaan of er voor de toewijzing van een aanvraag voor zorg een noodzakelijke indicatie bestaat. \n3. De Indicatiecommissie bestaat uit drie leden, waaronder een voorzitter, die beschikken over ruime en veelzijdige ervaring op gebieden van zorg als bedoeld bij of krachtens artikel 5 te weten: \na. een arts; \nb. een verpleegkundige; \nc. een maatschappelijk werker. \n4. De arts bedoeld in het derde lid, onderdeel a, bekleedt het voorzitterschap. \n5. De leden worden benoemd, geschorst en ontslagen bij landsbesluit. Voor elk lid wordt een plaatsvervangend lid benoemd. Het bepaalde in de eerste volzin is van toepassing. \n6. Een benoeming geldt voor een periode van vijf jaren. \n7. Een lid of plaatsvervangend lid van de Indicatiecommissie wordt ontslagen: \na. op eigen verzoek; \nb. wanneer hij bij onherroepelijk geworden rechterlijke uitspraak wegens misdrijf is veroordeeld dan wel hem bij een zodanige uitspraak een maatregel is opgelegd die vrijheidsbeneming tot gevolg heeft; \nc. wanneer hij bij onherroepelijk geworden rechterlijke uitspraak onder curatele is gesteld, in staat van faillissement is verklaard, surséance van betaling heeft verkregen of wegens schulden is gegijzeld; \nd. indien hij uit hoofde van ziekte of gebrek gedurende langere tijd ongeschikt is geworden zijn functie te vervullen; \ne. bij ongeschiktheid voor zijn functie anders dan door ziekten of gebreken. \n8. De Indicatiecommissie stelt een reglement op betreffende haar werkwijze, dat de goedkeuring van de Minister behoeft. \n9. De Indicatiecommissie raadpleegt steeds deskundigen indien zulks voor de uitoefening van haar taak noodzakelijk is. \n10. De leden en plaatsvervangende leden van de Indicatiecommissie alsmede de deskundigen, bedoeld in het negende lid, ontvangen een bij landsbesluit te bepalen vergoeding voor hun werkzaamheden. \n11. De Indicatiecommissie wordt bijgestaan door een secretaris die door de Directeur van het Uitvoeringsorgaan wordt aangewezen uit de medewerkers van dat orgaan. § 3. Instellingen en zorgverleners",
-   "page": 8
+   "page": 8,
+   "path": [
+    "Hoofdstuk IV"
+   ]
   },
   {
    "id": "pb-2025-75-13",
    "title": "Artikel 13",
    "text": "1. Het Uitvoeringsorgaan sluit met in Curaçao gevestigde instellingen en zorgverleners overeenkomsten ter verwezenlijking van de aanspraken van verzekerden, neergelegd in hoofdstuk III, in zodanige omvang dat het in staat is zijn verplichtingen jegens de verzekerden naar behoren na te komen. \n2. Een overeenkomst wordt schriftelijk aangegaan. \n3. Een overeenkomst houdt ten minste bepalingen in over: \na. het tijdstip waarop de overeenkomst aanvangt te werken en de periode waarvoor zij is gesloten; \nb. de te verlenen vorm van zorg, de omvang en de kwaliteit van die zorg; \nc. de acceptatie van patiënten; \nd. de medewerking aan kwaliteitsbewaking; \ne. de voorwaarden van administratieve aard waaraan partijen hebben te voldoen; \nf. de controle op de naleving van de overeenkomst; \ng. de gegevensverstrekking ten behoeve van die controle; \nh. de vergoedingen die bij het Uitvoeringsorgaan in rekening kunnen worden gebracht, de berekeningswijze en de hoogte van die vergoedingen en de regeling van de betaling; \ni. de wijze waarop de overeenkomst kan worden beëindigd. \n4. De Minister kan nadere regels omtrent de inhoud van de overeenkomsten vaststellen. \n5. Het Uitvoeringsorgaan brengt een overeenkomst ter kennis van de Minister.",
-   "page": 9
+   "page": 9,
+   "path": [
+    "Hoofdstuk IV"
+   ]
   },
   {
    "id": "pb-2025-75-14",
    "title": "Artikel 14",
    "text": "Het Uitvoeringsorgaan stelt kwaliteitseisen vast voor instellingen en zorgverleners die worden gehanteerd bij het aangaan van de in artikel 13, eerste lid, bedoelde overeenkomsten. Deze kwaliteitseisen behoeven de goedkeuring van de Minister.",
-   "page": 9
+   "page": 9,
+   "path": [
+    "Hoofdstuk IV"
+   ]
   },
   {
    "id": "pb-2025-75-15",
    "title": "Artikel 15",
    "text": "De Minister stelt, gehoord het Uitvoeringsorgaan, eens per vier jaren per instelling het jaarlijkse totaalbedrag vast van de ten laste van het Fonds komende middelen ter dekking van de kosten van de ingevolge deze landsverordening door die instelling te verlenen zorg.",
-   "page": 9
+   "page": 9,
+   "path": [
+    "Hoofdstuk IV"
+   ]
   },
   {
    "id": "pb-2025-75-16",
    "title": "Artikel 16",
    "text": "Elke bepaling in de in artikel 13, eerste lid, bedoelde overeenkomsten, die in strijd is met deze landsverordening of de daarop berustende bepalingen is nietig. § 4. Toezicht op het Uitvoeringsorgaan",
-   "page": 9
+   "page": 9,
+   "path": [
+    "Hoofdstuk IV"
+   ]
   },
   {
    "id": "pb-2025-75-17",
    "title": "Artikel 17",
    "text": "1. De Bank houdt toezicht op het Uitvoeringsorgaan. Zij adviseert, op verzoek of uit eigen beweging, de Minister, de Minister van Financiën en het Uitvoeringsorgaan met betrekking tot aangelegenheden het Uitvoeringsorgaan betreffende, overeenkomstig de regels van de Landsverordening Toezicht Verzekeringsbedrijf4. \n2. Het Uitvoeringsorgaan vergoedt op declaratiebasis de kosten welke voor de Bank aan de uitvoering van haar taken krachtens het eerste lid zijn verbonden. Daartoe houdt de Bank een overzicht bij van verrichte werkzaamheden in het kader van bedoelde taken. De declaraties worden eens per kwartaal ingediend en terstond betaalbaar gesteld. \n3. Het Uitvoeringsorgaan is gehouden de Bank alle medewerking te verlenen die deze redelijkerwijs kan verlangen ter uitoefening van het in het eerste lid bedoelde toezicht. \n4. De artikelen 42 tot en met 45 zijn van overeenkomstige toepassing op het door de Bank ingevolge het eerste lid te houden toezicht. Hoofdstuk V Dekking van de kosten",
-   "page": 10
+   "page": 10,
+   "path": [
+    "Hoofdstuk IV"
+   ]
   },
   {
    "id": "pb-2025-75-18",
    "title": "Artikel 18",
    "text": "1. Er is een Algemeen Fonds Bijzondere Ziektekosten. \n2. De middelen tot dekking van de uitgaven voor de zorg ingevolge deze landsverordening en van de aan de uitvoering van deze landsverordening verbonden kosten alsmede de middelen nodig voor het vormen en in stand houden van een bij landsbesluit, houdende algemene maatregelen, te bepalen reserve, bestaan uit: \na. het heffen van premie; \nb. het heffen van bijdragen als bedoeld in de artikelen 5, tweede lid, en 7, tweede lid, van degenen die zorg genieten; \nc. (vervallen) \nd. overige inkomsten. \n3. De premies, de bijdragen van degenen die zorg genieten, de jaarlijkse bijdrage van het Land en de overige inkomsten worden gestort in het Fonds. \n4. Het Fonds wordt beheerd door het Uitvoeringsorgaan. \n5. Bij landsbesluit, houdende algemene maatregelen, kunnen regels worden gesteld met betrekking tot de belegging van de gelden van het Fonds.",
-   "page": 10
+   "page": 10,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-19",
    "title": "Artikel 19",
    "text": "De Minister geeft jaarlijks, gehoord het Uitvoeringsorgaan, een aanwijzing voor het totaal van de ten laste van het Fonds komende besteedbare middelen ter dekking van de kosten van de ingevolge deze landsverordening te verlenen zorg. 4 P.B. 1990, no. 77.",
-   "page": 10
+   "page": 10,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-20",
    "title": "Artikel 19a",
    "text": "1. De Algemene landsverordening Landsbelastingen is van overeenkomstige toepassing op de heffing van de premie. De heffing geschiedt door de Inspecteur en de inning geschiedt door de Ontvanger. \n2. De Landsverordening op de invordering van directe belastingen 1943 is van overeenkomstige toepassing op de inning van de verschuldigde premie en de administratieve boete. \n3. De Landsverordening houdende regeling van de invordering van belastingen, bijdragen en vergoedingen door middel van dwangschriften alsmede van de rechtspleging inzake van belastingen, bijdragen en vergoedingen5 is van overeenkomstige toepassing op de dwanginvordering van de verschuldigde premie en administratieve boete.",
-   "page": 11
+   "page": 11,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-21",
    "title": "Artikel 20",
    "text": "1. De verschuldigde premie wordt geheven bij wege van aanslag naar de maatstaf van het door de verzekerde in een kalenderjaar genoten premie-inkomen. Ten aanzien van degene, die slechts een gedeelte van een kalenderjaar verzekerd is geweest, treedt dit gedeelte voor het kalenderjaar in de plaats. Ten behoeve van de toepassing van de tweede volzin kunnen bij ministeriële regeling, met algemene werking, nadere regels worden regels worden gesteld. \n2. Bij de toepassing van het eerste lid wordt de ingevolge artikel 22 afgedragen premie als voorheffing verrekend. \n3. Artikel 41B, eerste en tweede lid, van de Landsverordening op inkomstenbelasting is van overeenkomstige toepassing met dien verstande dat de in dat artikel 41B, eerste lid, onderdeel a, en tweede lid, genoemde bedragen telkens worden gesteld op Cg 50,00. \n4. Onder premie-inkomen wordt verstaan het belastbaar inkomen in de zin van de Landsverordening op de inkomstenbelasting 19436 met dien verstande dat dit inkomen wordt vermeerderd met de krachtens de Landsverordening op de inkomstenbelasting 1943 als persoonlijke last in aftrek toegelaten premies algemene ouderdomsverzekering ingevolge de Landsverordening Algemene Ouderdomsverzekering7 en algemene weduwen weduwnaars- en wezenverzekering ingevolge de Landsverordening Algemene Weduwen- en wezenverzekering8. Tot het inkomen wordt niet gerekend de rente waarover rentebelasting wordt geheven als bedoeld in artikel 2 van de Landsverordening regelende de inhouding van de inkomstenbelasting op rente-inkomen. \n5. Premie is verschuldigd vanaf de eerste dag van de maand volgende op het bereiken van de vijftienjarige leeftijd. \n6. Bij landsbesluit, houdende algemene maatregelen, kunnen met betrekking tot het bepaalde in het eerste en tweede lid nadere regelen worden gesteld. 5 P.B. 1942, no. 246. 6 P.B. 1956, no. 9. 7 P.B. 1960, no. 83. 8 P.B. 1965, no. 194.",
-   "page": 11
+   "page": 11,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-22",
    "title": "Artikel 21",
    "text": "1. Het premiepercentage, bedoeld in artikel 20, eerste lid, wordt bij landsbesluit, houdende algemene maatregelen, gehoord het Uitvoeringsorgaan en de Sociaal-Economische Raad, vastgesteld. \n2. Het in het eerste lid bedoelde percentage kan voor een premie-inkomen dat minder bedraagt dan het bedrag berekend door de basiskorting van artikel 24A, eerste lid, van de Landsverordening op de inkomstenbelasting 1943 te delen door het laagste percentage vermeld in de vierde kolom van artikel 24, eerste lid van de Landsverordening op de inkomstenbelasting 1943 en te vermenigvuldigen met 100, afwijkend worden vastgesteld doch niet meer dan de helft minder bedragen. \n3. Het premiepercentage bedraagt ter zake van het belastbaar inkomen voor zover bestaande uit pensioen het percentage bedoeld in het eerste lid, verminderd met het percentage, bedoeld in het vijfde lid. Onder pensioen wordt verstaan de opbrengst uit een recht op periodieke uitkering, welke ter zake van een vroegere dienstbetrekking wordt ontvangen. \n4. Indien het inkomen meer bedraagt dan Cg 300.000,-, dan is over het meerdere geen premie verschuldigd. \n5. Werkgevers die personen in dienst hebben, die krachtens deze landsverordening verzekerd zijn, betalen aan deze werknemers ter compensatie van de door hen verschuldigde premie een toeslag op het loon. Deze toeslag bedraagt een bij landsbesluit, houdende algemene maatregelen, te bepalen deel van het in het eerste lid bedoelde percentage. \n6. (vervallen) \n7. Het in het vierde lid genoemde bedrag wordt bij landsbesluit, houdende algemene maatregelen, aangepast aan de ontwikkeling van het prijsindexcijfer van de gezinsconsumptie. \n8. De aanpassing, bedoeld in het zevende lid, heeft plaats met ingang van de eerste dag van enig kalenderjaar op basis van de stijging welke het prijsindexcijfer van de gezinsconsumptie ultimo augustus daaraan voorafgaande aangeeft ten opzichte van het prijsindexcijfer ultimo augustus van het voorafgaande jaar. \n9. Het is een werkgever verboden de voor hem uit de bepalingen van deze landsverordening voortvloeiende kosten geheel of gedeeltelijk te verhalen op het loon van de werknemer.",
-   "page": 12
+   "page": 12,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-23",
    "title": "Artikel 22",
    "text": "1. Indien de verzekerde een werknemer is in de zin van de Landsverordening op de Loonbelasting 19769, wordt de verschuldigde inkomensafhankelijke premie geheven bij wege afdracht op aangifte door degene die voor wat betreft die verzekerde onder de werking van artikel 4 van die landsverordening valt. \n2. Bij de toepassing van het eerste lid is de Landsverordening op de Loonbelasting 1976 van overeenkomstige toepassing voor zover bij deze landsverordening niet anders bepaald is. \n3. Bij de toepassing van het eerst lid wordt de inkomensafhankelijke premie geheven over het zuiver voljaarsloon, bedoeld in artikel 5 van de Landsverordening op de Loonbelasting 1976. Daarbij wordt geen rekening gehouden met de in artikel 7, vierde lid, van die landsverordening bedoelde vermindering met de bijdragen van de verzekerde in de 9 P.B. 1975, no. 254. verschuldigde premies ingevolge de Landsverordening Algemene Ouderdomsverzekering en de Landsverordening Algemene Weduwen- en wezenverzekering. Artikel 6.7, eerste lid, tweede volzin, is van overeenkomstige toepassing. \n4. Bij toepassing van het eerste lid, zijn de op grond van het landsbesluit, houdende algemene maatregelen, bedoeld in artikel 6.2, tweede lid, voor wat betreft het inkomen ter bepaling van de verschuldigde inkomensafhankelijke premie gegeven regels, van overeenkomstige toepassing. \n5. De inhoudingsplichtige die onder de werking van artikel 4, eerste lid, onder a, van de Landsverordening op de Loonbelasting 1976 valt, betaalt aan elke verzekerde die tot die inhoudingsplichtige in dienstbetrekking staat, een toeslag ter compensatie van de door die verzekerde verschuldigde inkomensafhankelijke premie. De hoogte van de toeslag komt ten minste overeen met een bij landsbesluit, houdende algemene maatregelen, vast te stellen deel van die verschuldigde inkomensafhankelijke premie. \n6. Het is de inhoudingsplichtige verboden om de voor hem uit de bepalingen van deze landsverordening voortvloeiende kosten geheel of gedeeltelijk op de hem betreffende verzekerde of verzekerden te verhalen.",
-   "page": 12
+   "page": 12,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-24",
    "title": "Artikel 23",
    "text": "De Minister van Financiën is bevoegd, met inachtneming van het vastgestelde premiepercentage, bedoeld in artikel 20, eerste lid, de ingevolge deze landsverordening verschuldigde premie te doen berekenen volgens tabellen. Bij het opstellen van deze tabellen en voor de toepassing daarvan bepaalt de Minister van Financiën de door hem nodig geachte afrondingen.",
-   "page": 13
+   "page": 13,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-25",
    "title": "Artikel 24",
    "text": "(vervallen)",
-   "page": 13
+   "page": 13,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-26",
    "title": "Artikel 25",
    "text": "(vervallen)",
-   "page": 13
+   "page": 13,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-27",
    "title": "Artikel 26",
    "text": "(vervallen)",
-   "page": 13
+   "page": 13,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-28",
    "title": "Artikel 27",
    "text": "(vervallen)",
-   "page": 13
+   "page": 13,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-29",
    "title": "Artikel 28",
    "text": "(vervallen)",
-   "page": 13
+   "page": 13,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-30",
    "title": "Artikel 29",
    "text": "1. De werkgever is gehouden een loonadministratie te voeren, waaruit duidelijk blijkt aan de hand waarvan en de wijze waarop de premie is berekend en ingehouden. \n2. De werkgever is gehouden na afloop van het kalenderjaar aan de werknemer, die bij het einde van het kalenderjaar in zijn dienst is of persoonlijk in aangenomen werk arbeid voor hem verricht, een verklaring af te geven betreffende het in dat kalenderjaar verkregen loon en de ingehouden premie. Bij beëindiging van het dienstverband of de werkzaamheden in de loop van het kalenderjaar is de werkgever gehouden aan de werknemer eenzelfde verklaring af te geven over de tijd, waarin hij bij hem in dat kalenderjaar in dienstverband werkzaam was onderscheidenlijk voor hem werkzaamheden verrichtte. De verklaring wordt binnen tien dagen na het verzoek van de werknemer afgegeven. \n3. De loonadministratie moet gedurende tien jaren na het einde van het kalenderjaar waarop het betrekking heeft, worden bewaard.",
-   "page": 13
+   "page": 13,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-31",
    "title": "Artikel 30",
    "text": "(vervallen)",
-   "page": 14
+   "page": 14,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-32",
    "title": "Artikel 31",
    "text": "(vervallen)",
-   "page": 14
+   "page": 14,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-33",
    "title": "Artikel 32",
    "text": "(vervallen) Hoofdstuk VI Bezwaar en beroep",
-   "page": 14
+   "page": 14,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-75-34",
    "title": "Artikel 33",
    "text": "1. Aan de belanghebbende wordt schriftelijk kennis gegeven van een beslissing betreffende: \na. het verlenen van zorg en het vaststellen van een bijdrage als bedoeld in artikel 5, tweede lid; \nb. het vaststellen van een bijdrage in de kosten van geneeskundige behandeling, verpleging en verzorging als bedoeld in artikel 7, tweede lid. \n2. Een kennisgeving als bedoeld in het eerste lid vermeldt de dagtekening van de beslissing, de gronden waarop deze berust, alsmede de rechtsmiddelen die tegen de beslissing openstaan.",
-   "page": 14
+   "page": 14,
+   "path": [
+    "Hoofdstuk VI"
+   ]
   },
   {
    "id": "pb-2025-75-35",
    "title": "Artikel 34",
    "text": "1. De belanghebbende die bezwaar heeft tegen een beslissing van het Uitvoeringsorgaan, kan binnen zes weken na de dagtekening daarvan een met redenen omkleed bezwaarschrift indienen bij het Uitvoeringsorgaan. Een bezwaarschrift kan tevens worden ingediend, indien het Uitvoeringsorgaan, na daartoe schriftelijk te zijn aangemaand, niet binnen zes weken na de aanmaning een beslissing heeft genomen. In laatstgenoemd geval vangt de termijn van zes weken aan op de dag volgend op die waarop de termijn van zes weken na de aanmaning verstreken is. \n2. Indien de reclamant zich buiten Curaçao bevindt, bedraagt de termijn, genoemd in de eerste volzin van het eerste lid, zes weken. \n3. Indien de reclamant redelijkerwijs niet in staat kan worden geacht binnen de in het eerste of tweede lid gestelde termijnen een bezwaarschrift in te dienen, worden die termijnen verlengd, zodanig dat een nieuwe termijn van zes weken begint te lopen vanaf de dag waarop hij redelijkerwijs wel in staat kan worden geacht een bezwaarschrift in te dienen. \n4. Het bezwaarschrift heeft geen schorsende werking.",
-   "page": 14
+   "page": 14,
+   "path": [
+    "Hoofdstuk VI"
+   ]
   },
   {
    "id": "pb-2025-75-36",
    "title": "Artikel 35",
    "text": "1. Het Uitvoeringsorgaan beschikt op een bezwaarschrift als bedoeld in artikel 34, eerste lid. \n2. Indien de reclamant in zijn bezwaarschrift het verlangen daartoe heeft te kennen gegeven, wordt hij vooraf door of vanwege het Uitvoeringsorgaan gehoord. Hij kan ook ambtshalve worden opgeroepen tot het verstrekken van inlichtingen of om de overwegingen te vernemen die bij het nemen van de beslissing hebben gegolden. \n3. De reclamant kan zich door een gemachtigde doen vertegenwoordigen. \n4. De reclamant is, desgevraagd, gehouden aan het Uitvoeringsorgaan of aan de door deze aangewezen personen inzage te verlenen van boeken of andere bescheiden, die tot staving zijner beweringen kunnen dienen.",
-   "page": 15
+   "page": 15,
+   "path": [
+    "Hoofdstuk VI"
+   ]
   },
   {
    "id": "pb-2025-75-37",
    "title": "Artikel 36",
    "text": "1. Het Uitvoeringsorgaan beschikt binnen zes weken na ontvangst van het bezwaarschrift. In voorkomende gevallen kan het Uitvoeringsorgaan onder schriftelijke mededeling aan de reclamant de genoemde termijn met ten hoogste zes weken verlengen. Indien het Uitvoeringsorgaan niet binnen bedoelde termijn heeft beschikt, geldt zulks als een weigering om te beschikken. \n2. De beschikking van het Uitvoeringsorgaan op het bezwaarschrift is met redenen omkleed. \n3. Afschrift wordt door het Uitvoeringsorgaan aan de reclamant uitgereikt bij aangetekende brief of tegen gedagtekend ontvangstbewijs.",
-   "page": 15
+   "page": 15,
+   "path": [
+    "Hoofdstuk VI"
+   ]
   },
   {
    "id": "pb-2025-75-38",
    "title": "Artikel 37",
    "text": "Tegen een beschikking van het Uitvoeringsorgaan staat voor belanghebbende binnen zes weken na de dag waarop deze is gegeven, beroep open bij het Gerecht in eerste aanleg van Curaçao.",
-   "page": 15
+   "page": 15,
+   "path": [
+    "Hoofdstuk VI"
+   ]
   },
   {
    "id": "pb-2025-75-39",
    "title": "Artikel 38",
    "text": "(vervallen)",
-   "page": 15
+   "page": 15,
+   "path": [
+    "Hoofdstuk VI"
+   ]
   },
   {
    "id": "pb-2025-75-40",
    "title": "Artikel 39",
    "text": "1. (vervallen) \n2. De Inspecteur doet op een bezwaarschrift eerst uitspraak nadat is komen vast te staan, dat geen feiten en omstandigheden in geding zijn, welke tevens van belang zijn voor de heffing van inkomstenbelasting, dan wel voor zover zulks wel het geval is, de beslissing daaromtrent voor de heffing van die belasting onherroepelijk is geworden. \n3. (vervallen) \n4. Tegen hetgeen omtrent de toepassing van artikel 2 van deze landsverordening alsmede omtrent het belastbaar inkomen in de zin van de Landsverordening op de inkomstenbelasting 194310 voor de heffing van die belasting onherroepelijk is komen vast te staan, is beroep niet toegelaten. 10 P.B. 1956, no. 9. Hoofdstuk VII Toezicht en opsporing",
-   "page": 15
+   "page": 15,
+   "path": [
+    "Hoofdstuk VI"
+   ]
   },
   {
    "id": "pb-2025-75-41",
    "title": "Artikel 40",
    "text": "1. Met het toezicht op de naleving van het bepaalde bij of krachtens deze landsverordening zijn belast: \na. de bij landsbesluit aangewezen ambtenaren of personen werkzaam bij het Ministerie van Gezondheid, Milieu en Natuur, voor wat betreft alle aangelegenheden met uitzondering van die betreffende de premieheffing alsmede die betreffende het toezicht op het Uitvoeringsorgaan; en \nb. de bij landsbesluit aangewezen ambtenaren werkzaam bij de Inspectie der Belastingen, voor wat betreft alle aangelegenheden de premieheffing betreffende. \n2. Een aanwijzing als bedoeld in het eerste lid wordt bekendgemaakt in het blad waarin van Landswege de officiële berichten worden geplaats. \n3. Bij landsbesluit, houdende algemene maatregelen, kunnen regels worden gesteld met betrekking tot de wijze van taakuitoefening van de krachtens het eerste lid aangewezen personen",
-   "page": 16
+   "page": 16,
+   "path": [
+    "Hoofdstuk VII"
+   ]
   },
   {
    "id": "pb-2025-75-42",
    "title": "Artikel 41",
    "text": "1. Bij de uitoefening van hun taak dragen de toezichthouders een legitimatiebewijs bij zich. \n2. Desgevraagd tonen zij hun legitimatiebewijs aanstonds. \n3. Het legitimatiebewijs bevat een foto van de toezichthouder en vermeldt in ieder geval diens naam en hoedanigheid.",
-   "page": 16
+   "page": 16,
+   "path": [
+    "Hoofdstuk VII"
+   ]
   },
   {
    "id": "pb-2025-75-43",
    "title": "Artikel 42",
    "text": "1. De toezichthouders zijn bevoegd, met medeneming van de benodigde apparatuur, elke plaats te betreden voor zover dat voor de vervulling van hun taak redelijkerwijs nodig is. \n2. Zo nodig verschaffen zij zich toegang met behulp van de sterke arm. \n3. Zij zijn bevoegd zich te doen vergezellen door personen die daartoe door hen zijn aangewezen, voor zover dit voor het doel van het betreden redelijkerwijs nodig is. \n4. Indien de plaats, bedoeld in het eerste lid, een woning is, treedt een toezichthouder de woning zonder de uitdrukkelijke toestemming van de bewoner niet binnen dan met inachtneming van het bepaalde in het vijfde lid. \n5. Op het binnentreden in woningen in Titel X van het Derde boek van het Wetboek van Strafvordering van overeenkomstige toepassing, met uitzondering van de artikelen 155, vierde lid, 156, tweede lid, 157, tweede en derde lid, 158, eerste lid, laatste zinsnede, en 160, eerste lid, en met dien verstande dat de machtiging wordt verleend door de procureur- generaal.",
-   "page": 16
+   "page": 16,
+   "path": [
+    "Hoofdstuk VII"
+   ]
   },
   {
    "id": "pb-2025-75-44",
    "title": "Artikel 43",
    "text": "Toezichthouders zijn bevoegd inlichtingen te verlangen, voor zover dat voor de vervulling van hun taak redelijkerwijs nodig is.",
-   "page": 16
+   "page": 16,
+   "path": [
+    "Hoofdstuk VII"
+   ]
   },
   {
    "id": "pb-2025-75-45",
    "title": "Artikel 44",
    "text": "1. Toezichthouders zijn bevoegd inzage te verlangen van zakelijke gegevens en bescheiden, voor zover dat voor de vervulling van hun taak redelijkerwijs nodig is. \n2. Zij zijn bevoegd van de gegevens en bescheiden kopieën te maken. \n3. Indien het maken van kopieën niet ter plaatse kan geschieden zijn zij bevoegd de gegevens en bescheiden voor dat doel voor korte tijd mee te nemen tegen een door hen af te geven schriftelijk bewijs. \n4. Indien zulks voor de uitoefening van hun taak wenselijk is, kunnen zij de hulp van deskundigen inroepen voor de beoordeling van gegevens en bescheiden, bedoeld in het eerste lid.",
-   "page": 17
+   "page": 17,
+   "path": [
+    "Hoofdstuk VII"
+   ]
   },
   {
    "id": "pb-2025-75-46",
    "title": "Artikel 45",
    "text": "1. Een ieder is verplicht aan toezichthouders alle medewerking te verlenen die deze redelijkerwijs kunnen vorderen ter uitoefening van hun bevoegdheden. \n2. Zij die uit hoofde van ambt, beroep of wettelijk voorschrift verplicht zijn tot geheimhouding, kunnen het verlenen van medewerking weigeren, voor zover dit uit hun geheimhoudingsplicht voortvloeit.",
-   "page": 17
+   "page": 17,
+   "path": [
+    "Hoofdstuk VII"
+   ]
   },
   {
    "id": "pb-2025-75-47",
    "title": "Artikel 46",
    "text": "1. Met het opsporen van de feiten, strafbaar gesteld bij of krachtens deze landsverordening zijn, behalve de ambtenaren, bedoeld in artikel 184 van het Wetboek van Strafvordering, belast de bij landsbesluit aangewezen: \na. ambtenaren of personen werkzaam bij het Ministerie van Gezondheid, Milieu en Natuur, voor wat betreft alle aangelegenheden met uitzondering van die betreffende de premieheffing alsmede die betreffende het toezicht op het Uitvoeringsorgaan; en \nb. ambtenaren werkzaam bij de Inspectie der Belastingen, voor wat betreft alle aangelegenheden betreffende de premieheffing. \n2. Een aanwijzing als bedoeld in het eerste lid wordt bekendgemaakt in het blad waarin van Landswege de officiële berichten worden geplaats. \n3. Artikel 41 is van overeenkomstige toepassing. \n4. Bij landsbesluit, houdende algemene maatregelen, kunnen regels worden gesteld met betrekking tot de vereisten waaraan de krachtens het eerste lid aangewezen ambtenaren dienen te voldoen. Hoofdstuk VIII Administratieve boeten",
-   "page": 17
+   "page": 17,
+   "path": [
+    "Hoofdstuk VII"
+   ]
   },
   {
    "id": "pb-2025-75-48",
    "title": "Artikel 47",
    "text": "1. Op overtreding van artikel 21, negende lid, en het niet of niet tijdig nakomen van een van de verplichtingen gesteld bij artikel 45, eerste lid, en in krachtens deze landsverordening gegeven regels wordt een administratieve boete geheven van ten hoogste vijfduizend gulden.\n2. Onder het niet voldoen aan de verplichtingen, genoemd in artikel 45, eerste lid, wordt mede verstaan het verstrekken van onjuiste inlichtingen. \n3. Indien er sprake is van herhaling van eenzelfde overtreding binnen twee jaar wordt het maximum van de boete, genoemd in het eerste lid, verdubbeld. \n4. De boete wordt geheven door middel van een beschikking. Hoofdstuk VIIIA Strafrechtelijke bepalingen",
-   "page": 17
+   "page": 17,
+   "path": [
+    "Hoofdstuk VIII"
+   ]
   },
   {
    "id": "pb-2025-75-49",
    "title": "Artikel 48",
    "text": "1. De werkgever die de voor hem uit de bepalingen van deze landsverordening voortvloeiende kosten geheel of gedeeltelijk verhaalt op het loon van de werknemer wordt gestraft, hetzij met hechtenis van ten hoogste zes maanden, hetzij met een geldboete van de vijfde categorie, hetzij met beide straffen. \n2. De werkgever, die niet voldoet aan de verplichting, opgelegd krachtens artikel 21, vijfde lid, wordt gestraft, hetzij met hechtenis van ten hoogste zes maanden, hetzij met een geldboete van de vijfde categorie, hetzij met beide straffen. Deze straffen kunnen worden opgelegd voor elk geval waarin een werkgever voor één zijner werknemers de in dit lid bedoelde verplichting niet nakomt.",
-   "page": 18
+   "page": 18,
+   "path": [
+    "Hoofdstuk VIII"
+   ]
   },
   {
    "id": "pb-2025-75-50",
    "title": "Artikel 49",
    "text": "(vervallen)",
-   "page": 18
+   "page": 18,
+   "path": [
+    "Hoofdstuk VIII"
+   ]
   },
   {
    "id": "pb-2025-75-51",
    "title": "Artikel 50",
    "text": "1. Een ieder die betrokken is bij de uitvoering van deze verordening en daarbij de beschikking krijgt over gegevens waarvan hij het vertrouwelijke karakter kent of redelijkerwijs moet vermoeden, en voor wie niet reeds uit hoofde van ambt, beroep of wettelijk voorschrift ter zake van die gegevens een geheimhoudingsplicht geldt, is verplicht tot geheimhouding van die gegevens behoudens voor zover enig wettelijk voorschrift hem tot mededeling verplicht of uit zijn taak de noodzaak tot mededeling voortvloeit. \n2. Het eerste lid is niet van toepassing ten aanzien van de strafbare feiten omschreven in de artikelen 198 en 200 van het Wetboek van Strafvordering. \n3. De Minister kan ontheffing verlenen van het in het eerste lid vervatte verbod. \n4. Degene die opzettelijk de hem ingevolge het eerste lid opgelegde geheimhoudingsplicht schendt, wordt gestraft met gevangenisstraf van ten hoogste twee jaar of een geldboete van de vijfde categorie dan wel met beide straffen. \n5. Degene aan wiens schuld schending van de geheimhouding te wijten is, wordt gestraft met gevangenisstraf van ten hoogste zes maanden of een geldboete van de vijfde categorie. \n6. Vervolging inzake schending van de geheimhouding wordt slechts ingesteld op klacht van hem, te wiens aanzien de geheimhouding is geschonden.",
-   "page": 18
+   "page": 18,
+   "path": [
+    "Hoofdstuk VIII"
+   ]
   },
   {
    "id": "pb-2025-75-52",
    "title": "Artikel 51",
    "text": "Degene, die op grond van de bij of krachtens deze landsverordening vastgestelde bepalingen gehouden is inlichtingen of gegevens te verstrekken, een aangifte of mededeling te doen of een verklaring af te leggen en daarbij opzettelijk een valse opgave doet dan wel opzettelijk in strijd met bedoelde gehoudenheid iets verzwijgt, wordt gestraft, hetzij met gevangenisstraf van ten hoogste twee jaren, hetzij met een geldboete van de vijfde categorie, hetzij met beide straffen.",
-   "page": 19
+   "page": 19,
+   "path": [
+    "Hoofdstuk VIII"
+   ]
   },
   {
    "id": "pb-2025-75-53",
    "title": "Artikel 52",
    "text": "Degene, die op andere wijze dan door het valselijk opmaken of vervalsen van een geschrift, dat bestemd is tot bewijs van enig feit te dienen opzettelijk een opgave doet in strijd met de waarheid, zulks met het oogmerk om aldus de verlening van zorg of een uitgebreidere verlening van zorg te verkrijgen, wordt gestraft, hetzij met gevangenisstraf van ten hoogste twee jaren, hetzij met een geldboete van de vijfde categorie, hetzij met beide straffen.",
-   "page": 19
+   "page": 19,
+   "path": [
+    "Hoofdstuk VIII"
+   ]
   },
   {
    "id": "pb-2025-75-54",
    "title": "Artikel 53",
    "text": "Overtredingen van bepalingen van een krachtens deze landsverordening vastgesteld landsbesluit, houdende algemene maatregelen, voor zover uitdrukkelijk als strafbaar feit in de zin van dit artikel aangeduid, worden gestraft, hetzij met hechtenis van ten hoogste zes maanden, hetzij met een geldboete van de vijfde categorie, hetzij met beide straffen.",
-   "page": 19
+   "page": 19,
+   "path": [
+    "Hoofdstuk VIII"
+   ]
   },
   {
    "id": "pb-2025-75-55",
    "title": "Artikel 54",
    "text": "De in de artikelen 50, derde lid, 51 en 52 bedoelde strafbare feiten zijn misdrijven, de in de artikelen 48, 50, vierde lid, en 53, bedoelde strafbare feiten zijn overtredingen.",
-   "page": 19
+   "page": 19,
+   "path": [
+    "Hoofdstuk VIII"
+   ]
   },
   {
    "id": "pb-2025-75-56",
    "title": "Artikel 55",
    "text": "(vervallen)",
-   "page": 19
+   "page": 19,
+   "path": [
+    "Hoofdstuk VIII"
+   ]
   },
   {
    "id": "pb-2025-75-57",
    "title": "Artikel 56",
    "text": "Een administratieve boete vervalt, indien degene die haar heeft belopen, wegens het feit op grond waarvan boete is verschuldigd, onherroepelijk is veroordeeld, is vrijgesproken of is ontslagen van rechtsvervolging. Hoofdstuk X Overgangs- en slotbepalingen",
-   "page": 19
+   "page": 19,
+   "path": [
+    "Hoofdstuk VIII"
+   ]
   },
   {
    "id": "pb-2025-75-58",
    "title": "Artikel 57",
    "text": "(vervallen)",
-   "page": 19
+   "page": 19,
+   "path": [
+    "Hoofdstuk X"
+   ]
   },
   {
    "id": "pb-2025-75-59",
    "title": "Artikel 58",
    "text": "(vervallen)",
-   "page": 19
+   "page": 19,
+   "path": [
+    "Hoofdstuk X"
+   ]
   },
   {
    "id": "pb-2025-75-60",
    "title": "Artikel 59",
    "text": "Het Uitvoeringsorgaan is voor de bij of krachtens deze landsverordening opgedragen taken geen winstbelasting verschuldigd.",
-   "page": 20
+   "page": 20,
+   "path": [
+    "Hoofdstuk X"
+   ]
   },
   {
    "id": "pb-2025-75-61",
    "title": "Artikel 60",
    "text": "Alle ingevolge deze landsverordening opgemaakte of overgelegde stukken, verzoekschriften en beschikkingen, zijn vrij van recht van zegel en formaliteit van registratie.",
-   "page": 20
+   "page": 20,
+   "path": [
+    "Hoofdstuk X"
+   ]
   },
   {
    "id": "pb-2025-75-62",
    "title": "Artikel 61",
    "text": "(vervallen)",
-   "page": 20
+   "page": 20,
+   "path": [
+    "Hoofdstuk X"
+   ]
   },
   {
    "id": "pb-2025-75-63",
    "title": "Artikel 62",
    "text": "1. Ieder beding dat de aansprakelijkheid van de werkgever ingevolge de bepalingen van deze landsverordening uitsluit of vermindert, is nietig. \n2. De aansprakelijkheid van de niet hier te lande gevestigde werkgever krachtens de bepalingen van deze landsverordening wordt gedragen door zijn hier te lande gevestigde vertegenwoordiger dan wel degene die de leiding heeft over de hier te lande verrichte werkzaamheden. \n3. Degene die gehouden is tot vergoeding der schade door de verzekerde geleden als gevolg van ziekte of ongeval, is voor ingevolge deze landsverordening aan de verzekerde verleende zorg aansprakelijk jegens het Uitvoeringsorgaan.",
-   "page": 20
+   "page": 20,
+   "path": [
+    "Hoofdstuk X"
+   ]
   },
   {
    "id": "pb-2025-75-64",
    "title": "Artikel 63",
    "text": "(vervallen)",
-   "page": 20
+   "page": 20,
+   "path": [
+    "Hoofdstuk X"
+   ]
   },
   {
    "id": "pb-2025-75-65",
    "title": "Artikel 64",
    "text": "(vervallen)",
-   "page": 20
+   "page": 20,
+   "path": [
+    "Hoofdstuk X"
+   ]
   },
   {
    "id": "pb-2025-75-66",
    "title": "Artikel 65",
    "text": "(vervallen)",
-   "page": 20
+   "page": 20,
+   "path": [
+    "Hoofdstuk X"
+   ]
   },
   {
    "id": "pb-2025-75-67",
    "title": "Artikel 66",
    "text": "(vervallen)",
-   "page": 20
+   "page": 20,
+   "path": [
+    "Hoofdstuk X"
+   ]
   },
   {
    "id": "pb-2025-75-68",
    "title": "Artikel 67",
    "text": "Deze landsverordening wordt aangehaald als: Landsverordening algemene verzekering bijzondere ziektekosten. ***",
-   "page": 20
+   "page": 20,
+   "path": [
+    "Hoofdstuk X"
+   ]
   }
  ]
 }

@@ -5,32 +5,38 @@
   "citation": "P.B. 2023, no. 104 (GT)",
   "source": "https://gobiernu.cw/wp-content/uploads/2023/09/104.-GT.-Bepalingen-tegen-verstekelingen-1.pdf",
   "article_count": 4,
-  "sha256": "0e992f81a736923fc7096231669b213c18516ddbedb2f435f102408e07119869"
+  "sha256": "0e992f81a736923fc7096231669b213c18516ddbedb2f435f102408e07119869",
+  "category": "Overig",
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  "articles": [
   {
    "id": "pb-2023-104-0",
    "title": "Inleiding",
    "text": "BIJLAGE behorende bij het Landsbesluit van de 30ste augustus 2023, no. 23/1812, houdende vaststelling van de geconsolideerde tekst van de Verordening van den 9den Mei 1932, houdende bepalingen tegen verstekelingen3 Geconsolideerde tekst van de Verordening van den 9den Mei 1932, houdende bepalingen tegen verstekelingen (P.B. 1932, no. 51), zoals deze luidt: \na. na wijziging tot stand gebracht door het Land Curaçao bij: - Invoeringslandsverordening Wetboek van Strafrecht (P.B. 2011, no. 49); en \nb. in overeenstemming gebracht met de aanwijzingen van de Algemene overgangsregeling wetgeving en bestuur Land Curaçao (A.B. 2010, no. 87, bijlage a). -----",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-104-1",
    "title": "Artikel 1",
    "text": "Hij, die zich bevindt of bevonden heeft aan boord van enig vaartuig, met het oogmerk zich daarmee te doen vervoeren zonder voorafgaande vergunning van de eigenaar, huurder of schipper, wordt gestraft met hechtenis van ten hoogste zes maanden of geldboete van de eerste categorie.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-104-2",
    "title": "Artikel 2",
    "text": "De feiten bij deze verordening strafbaar gesteld worden beschouwd als misdrijven.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-104-3",
    "title": "Artikel 3",
    "text": "(vervallen) *** 3 P.B. 1932, no. 51.",
-   "page": 2
+   "page": 2,
+   "path": []
   }
  ]
 }

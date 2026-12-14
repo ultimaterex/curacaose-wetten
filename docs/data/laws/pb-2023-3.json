@@ -5,32 +5,38 @@
   "citation": "P.B. 2023, no. 3 (GT)",
   "source": "https://gobiernu.cw/wp-content/uploads/2023/01/3.-GT-Uitvoeringsbesluit-aanwijz.instantie-plaatsing-verkeerstekens-1.pdf",
   "article_count": 4,
-  "sha256": "e2d9a2c581edb7798db3288fbd58d5b441753dd44735009fe6229b1af3f1e790"
+  "sha256": "e2d9a2c581edb7798db3288fbd58d5b441753dd44735009fe6229b1af3f1e790",
+  "category": "Ruimtelijke ordening, verkeer en vervoer",
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  "articles": [
   {
    "id": "pb-2023-3-0",
    "title": "Inleiding",
    "text": "BIJLAGE behorende bij het Landsbesluit van de 10de november 2022, no. 22/2115, houdende vaststelling van de geconsolideerde tekst van het Uitvoeringsbesluit aanwijzing instantie plaatsing verkeerstekens3 Geconsolideerde tekst van het Uitvoeringsbesluit aanwijzing instantie plaatsing verkeerstekens (A.B. 2004, no. 26), zoals deze luidt: in overeenstemming gebracht met de aanwijzingen van de Algemene overgangsregeling wetgeving en bestuur Land Curaçao (A.B. 2010, no. 87, bijlage a). -----",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-3-1",
    "title": "Artikel 1",
    "text": "Bevoegde instantie De Uitvoeringsorganisatie Openbare Werken wordt aangewezen als de instantie bedoeld in artikel 5, tweede lid, van de Wegenverkeersverordening Curaçao 20004.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-3-2",
    "title": "Artikel 2",
    "text": "Inwerkingtreding (vervallen)",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-3-3",
    "title": "Artikel 3",
    "text": "Citeertitel Dit landsbesluit, houdende algemene maatregelen, wordt aangehaald als “Uitvoeringsbesluit aanwijzing instantie plaatsing verkeerstekens”. *** 3 A.B. 2004, no. 26. 4 A.B. 2000, no. 54, zoals laatstelijk geconsolideerd bij: P.B. 2013, no. 41.",
-   "page": 2
+   "page": 2,
+   "path": []
   }
  ]
 }

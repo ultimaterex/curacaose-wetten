@@ -5,38 +5,45 @@
   "citation": "P.B. 2023, no. 119 (GT)",
   "source": "https://gobiernu.cw/wp-content/uploads/2023/10/119.-GT-Lb-tuv-art-32-lid-2-vergelijkend-onderzoek-celmateriaal-4.pdf",
   "article_count": 5,
-  "sha256": "641e4139d4dc97ceca08e473051df5c497e7170dd1e21c4e942c5fc6c38949a3"
+  "sha256": "641e4139d4dc97ceca08e473051df5c497e7170dd1e21c4e942c5fc6c38949a3",
+  "category": "Overig",
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  "articles": [
   {
    "id": "pb-2023-119-0",
    "title": "Inleiding",
    "text": "BIJLAGE behorende bij het Landsbesluit van de 11de september 2023, no. 23/1922, houdende vaststelling van de geconsolideerde tekst van het Landsbesluit van de 25ste september 1997, no. 14, ter uitvoering van artikel 32, tweede lid, van het Landsbesluit vergelijkend onderzoek celmateriaal (P.B. 1997, no. 245)4 Geconsolideerde tekst van het Landsbesluit van de 25ste september 1997, no. 14, ter uitvoering van artikel 32, tweede lid, van het Landsbesluit vergelijkend onderzoek celmateriaal (P.B. 1997, no. 245) (P.B. 1997, no. 250), zoals deze luidt na in overeenstemming te zijn gebracht met de aanwijzingen van de Algemene overgangsregeling wetgeving en bestuur Land Curaçao (A.B. 2010, no. 87, bijlage a). -----",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-119-1",
    "title": "Artikel 1",
    "text": "De identiteitszegel te gebruiken voor sporenmateriaal bestaat uit een witte sticker van 6,7 centimeter breed bij 2,8 centimeter hoog, voorzien van het opschrift in blauwe kapitalen \"POLITIE\", met daaronder in blauwe letters het opschrift \"Korps landelijke politiediensten divisie Logistiek\". Aan de rechterzijde is de sticker voorzien van een, van boven naar onder geschreven, nummer.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-119-2",
    "title": "Artikel 2",
    "text": "De identiteitszegel te gebruiken voor referentiemateriaal bestaat uit een fel oranje sticker van 4 centimeter breed bij 2 centimeter hoog, voorzien van de letter B in een zwarte kapitaal, met daarnaast in zwart een nummer.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-119-3",
    "title": "Artikel 3",
    "text": "De sluitzegel bestaat uit een sticker van 10 centimeter breed bij 4,8 centimeter hoog, voorzien van een witte rand met daarbinnen aan de linkerzijde een blauw vlak en aan de rechterzijde een wit vlak. Op het blauwe vlak is afgebeeld een grote witte letter G met een witte balk met in kapitalen het opschrift \"GERECHTELIJK LABORATORIUM\". Op het witte vlak is afgebeeld een grote blauwe letter L met een blauwe balk met in kapitalen het opschrift \"MINISTERIE VAN JUSTITIE\".",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-119-4",
    "title": "Artikel 4",
    "text": "(vervallen) *** 4 P.B. 1997, no. 250.",
-   "page": 2
+   "page": 2,
+   "path": []
   }
  ]
 }

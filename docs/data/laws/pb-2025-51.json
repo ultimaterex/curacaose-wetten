@@ -5,218 +5,329 @@
   "citation": "P.B. 2025, no. 51 (GT)",
   "source": "https://gobiernu.cw/wp-content/uploads/2025/05/51.-GT.-Meetbrievenlv.-1986.pdf",
   "article_count": 35,
-  "sha256": "9d02891f7fa2c2b94c2d74a36c3918ba5e514eb642242d93c95b4ad4468c7b28"
+  "sha256": "9d02891f7fa2c2b94c2d74a36c3918ba5e514eb642242d93c95b4ad4468c7b28",
+  "category": "Overig",
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  "articles": [
   {
    "id": "pb-2025-51-0",
    "title": "Inleiding",
    "text": "BIJLAGE behorende bij het Landsbesluit van de 12de november 2024, no. 24/2516, houdende vaststelling van de geconsolideerde tekst van de Meetbrievenlandsverordening 19863 Geconsolideerde tekst van de Meetbrievenlandsverordening 1986 (P.B. 1986, no. 103), zoals deze luidt: \na. na wijziging tot stand gebracht door het Land Nederlandse Antillen bij: - Landsverordening van de 4de juni 1997 tot wijziging van de Meetbrievenlandsverordening 1986 (P.B. 1986, no. 103) (P.B. 1997, no. 173); - Invoeringslandsverordening wetboek van strafvordering (P.B. 1997, no. 237); \nb. na wijziging tot stand gebracht door het Land Curaçao bij: - Invoeringslandsverordening Wetboek van Strafrecht (P.B. 2011, no. 49); - Landsverordening elektronische bekendmaking (P.B. 2018, no. 54); en \nc. in overeenstemming gebracht met de aanwijzingen van de Algemene overgangsregeling wetgeving en bestuur Land Curaçao (A.B. 2010, no. 87, bijlage a). ----- Hoofdstuk 1 Algemene bepalingen",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2025-51-1",
    "title": "Artikel 1",
    "text": "Deze landsverordening verstaat onder: \na. de Minister : de Minister van Verkeer, Vervoer & Ruimtelijke Planning; \nb. Verdrag : het Internationaal Verdrag betreffende de meting van schepen 1969 (Trb. 1970, 122 en 194); \nc. Verdrag van Oslo 1947 : Het Internationaal Verdrag nopens een eenvormig stelsel voor de meting van zeeschepen (Trb. 1970, 55); \nd. de datum van inwerkingtreding van het Verdrag : het tijdstip bedoeld in artikel 17, lid 1, van het Verdrag: zijnde 18 juli 1982; \ne. schip : een zeeschip in de zin van artikel 376 van het Wetboek van Koophandel; \nf. Curaçaos Zeeschip : een Curaçaos zeeschip in de zin van artikel 2, eerste lid, dan wel van artikel 4, eerste lid, van het Zeebrievenbesluit van Curaçao en Sint Maarten4; \ng. Scheepsmetingsdienst : de dienst die belast is met de meting van zeeschepen, met aan het hoofd de Inspecteur voor de Scheepvaart; \nh. het ondernemen van een reis : het buitengaats brengen van een schip als bedoeld in artikel 1, eerste lid, van de Schepenwet5; 3 P.B. 1986, no. 103. 4 P.B. 1993, no. 79. 5 P.B. 1953, no. 109.\ni. Internationale Meetbrief (1969) : de meetbrief, door het Hoofd van de Scheepmetingsdienst dan wel door de administratie van een andere Staat, aangesloten bij het Verdrag, afgegeven overeenkomstig de bepalingen van het Verdrag; \nj. bijzondere meetbrief : de meetbrief, anders dan bedoeld onder i, vermeldende de bruto- en netto-tonnage van een schip, door het Hoofd van de Scheepsmetingsdienst afgegeven ten behoeve van een schip; \nk. voorlopige meetbrief : de meetbrief anders dan bedoeld onder i en j, voor een tijdsduur van ten hoogste zes maanden door het Hoofd van de Scheepmetingsdienst afgegeven ten behoeve van een Curaçaos zeeschip; \nl. nieuw schip : een schip waarvan de kiel is gelegd of waarvan de bouw zich in een soortgelijk stadium van aanbouw bevindt op of na de datum van inwerkingtreding van het Verdrag; m bestaand schip : een schip, dat niet is een nieuw schip; \nn. lengte : 96 procent van de lengte van de lastlijn op 85 procent van de kleinste holte naar de mal gemeten vanaf de bovenzijde van de kielplaat, dan wel de lengte van de voorzijde van de voorsteven tot aan de hartlijn van de roerkoning op deze lastlijn gemeten, indien deze laatste lengte groter is. Bij schepen die met stuurlast zijn ontworpen moet de lastlijn waarop deze lengte wordt gemeten, evenwijdig aan de constructiewaterlijn worden genomen.",
-   "page": 2
+   "page": 2,
+   "path": [
+    "Hoofdstuk 1"
+   ]
   },
   {
    "id": "pb-2025-51-2",
    "title": "Artikel 2",
    "text": "1. Tenzij in deze landsverordening anders is bepaald, is zij uitsluitend van toepassing op Curaçaose zeeschepen, voor zover deze schepen bestemd of gebezigd worden voor het ondernemen van een reis. \n2. Deze landsverordening is niet van toepassing op oorlogsschepen. Hoofdstuk II Bepalingen met betrekking tot Curaçaose zeeschepen Paragraaf A. Algemeen",
-   "page": 3
+   "page": 3,
+   "path": [
+    "Hoofdstuk 1"
+   ]
   },
   {
    "id": "pb-2025-51-3",
    "title": "Artikel 3",
    "text": "De bepalingen van deze paragraaf zijn van toepassing op alle Curaçaose zeeschepen.",
-   "page": 3
+   "page": 3,
+   "path": [
+    "Hoofdstuk II"
+   ]
   },
   {
    "id": "pb-2025-51-4",
    "title": "Artikel 4",
    "text": "1. Er wordt geen reis ondernomen tenzij ten behoeve van het schip overeenkomstig de bij of krachtens deze landsverordening gegeven bepalingen een meetbrief is afgegeven, welke nog geldig is op het ogenblik van vertrek, te weten: \na. voor schepen met een lengte van 24 meter of meer een Internationale Meetbrief (1969) ten behoeve van: 1e. nieuwe schepen; 2e. bestaande schepen, die veranderingen of wijzigingen ondergaan of hebben ondergaan welke door het Hoofd van de Scheepmetingsdienst worden geacht een aanzienlijke afwijking te vormen van hun bestaande bruto-tonnage; 3e. bestaande schepen, indien de eigenaar of de rompbevrachter zulks verlangt, in welk geval de tonnages van deze schepen na de afgifte niet meer kunnen worden vastgesteld overeenkomstig de bepalingen die door de Scheepsmetingsdienst werden toegepast vóór de datum van inwerkingtreding van het Verdrag; 4e. alle bestaande schepen, twaalf jaar na de datum van inwerkingtreding van het Verdrag, met dien verstande dat deze schepen, met uitzondering van de onder 2e en 3e bedoelde, hun alsdan bestaande tonnages behouden voor de toepassing van de daarmee verband houdende bepalingen van andere bestaande internationale verdragen. \nb. een bijzondere meetbrief, afgegeven door het Hoofd van de Scheepsmetingsdienst ingevolge de bepalingen van de Scheepsmeetbrievenlandsverordening6 ten behoeve van alle bestaande schepen, niet vallende onder 2e, 3e en 4e van het eerste lid, onder a. \nc. voor nieuwe schepen met een lengte van minder dan 24 meter een bijzondere meetbrief, afgegeven door het Hoofd van de Scheepsmetingsdienst ingevolge de bepalingen van deze landsverordening; \nd. voor schepen die hebben gevaren onder de vlag van een andere Staat een voorlopige bijzondere meetbrief, welke door het Hoofd van de Scheepsmetingsdienst kan worden afgegeven voordat de tonnages zijn vastgesteld. \n2. De meetbrieven, bedoeld in het eerste lid, een afschrift of uittreksel daarvan, worden op verzoek van de eigenaar of de rompbevrachter afgegeven door het Hoofd van de Scheepsmetingsdienst tegen betaling van de kosten, berekend volgens een door de Minister vast te stellen tarief. Paragraaf B. Bepalingen met betrekking tot Curaçaose zeeschepen waarop het Verdrag van toepassing is",
-   "page": 4
+   "page": 4,
+   "path": [
+    "Hoofdstuk II"
+   ]
   },
   {
    "id": "pb-2025-51-5",
    "title": "Artikel 5",
    "text": "De bepalingen van deze paragraaf zijn van toepassing op Curaçaose zeeschepen als bedoeld in artikel 4, eerste lid, onder a, 1e, 2e, 3e en 4e. 6 P.B. 1968, no. 83.",
-   "page": 4
+   "page": 4,
+   "path": [
+    "Hoofdstuk II"
+   ]
   },
   {
    "id": "pb-2025-51-6",
    "title": "Artikel 6",
    "text": "1. Voor de afgifte van een Internationale Meetbrief (1969) stelt het Hoofd van de Scheepsmetingsdienst de tonnages vast volgens bij of krachtens landsbesluit, houdende algemene maatregelen, te geven voorschriften. \n2. Voor de afgifte van een bijzondere meetbrief, speciaal ingericht ten gebruike voor de vaart door het Suezkanaal of het Panamakanaal, kan het Hoofd van de Scheepsmetingsdienst de tonnages vaststellen overeenkomstig de metingsvoorschriften voor de betreffende kanalen. \n3. De bijzondere meetbrieven, bedoeld in het tweede lid van dit artikel, dienen een verklaring te bevatten inhoudende overeenkomstig welke bepalingen de tonnages van het schip, waarvoor de meetbrief is afgegeven, zijn vastgesteld.",
-   "page": 5
+   "page": 5,
+   "path": [
+    "Hoofdstuk II"
+   ]
   },
   {
    "id": "pb-2025-51-7",
    "title": "Artikel 7",
    "text": "1. Indien de aanvrager van een meetbrief, als bedoeld in artikel 6, van mening is, dat de vaststelling van de bruto- en netto-tonnage opgenomen in de meetbrief, niet juist is, kan hij binnen veertien dagen na afgifte van de meetbrief schriftelijk aan het Hoofd van de Scheepsmetingsdienst een nieuwe vaststelling verzoeken. \n2. Het Hoofd van genoemde dienst wijst twee ambtenaren, die niet aan de eerste vaststelling hebben deelgenomen, aan om de tweede vaststelling te verrichten. Blijkt de mening van de aanvrager alsdan juist te zijn, dan is hij voor de tweede vaststelling geen kosten verschuldigd.",
-   "page": 5
+   "page": 5,
+   "path": [
+    "Hoofdstuk II"
+   ]
   },
   {
    "id": "pb-2025-51-8",
    "title": "Artikel 8",
    "text": "Het Hoofd van de Scheepmetingsdienst kan, in afwijking van het bepaalde in artikel 6, eerste lid, een Staat, aangesloten bij het Verdrag, verzoeken de bruto- en netto-tonnage van een schip vast te stellen en ten behoeve van dit schip overeenkomstig het Verdrag een Internationale Meetbrief (1969) af te geven.",
-   "page": 5
+   "page": 5,
+   "path": [
+    "Hoofdstuk II"
+   ]
   },
   {
    "id": "pb-2025-51-9",
    "title": "Artikel 9",
    "text": "1. Een Internationale Meetbrief (1969) verliest zijn geldigheid en wordt door het Hoofd van de Scheepsmetingsdienst ingetrokken indien zodanige wijzigingen hebben plaatsgevonden in de inrichting, de bouw, de capaciteit, het benutten van ruimten, het totale aantal passagiers dat het schip volgens zijn veiligheidscertificaat voor passagiersschepen mag vervoeren, het vastgestelde vrijboord of de toegestane diepgang, dat daaruit noodzakelijkerwijs een vermeerdering van de bruto- of netto-tonnage voortvloeit. \n2. Een door het Hoofd van de Scheepsmetingsdienst ten behoeve van een schip afgegeven Internationale Meetbrief (1969) verliest zijn geldigheid indien zulk een schip de vlag van een andere Staat gaat voeren, behoudens het bepaalde in het derde en het vijfde lid. \n3. Indien een schip de vlag van een andere Staat, aangesloten bij het Verdrag, gaat voeren, blijft de Internationale Meetbrief (1969) van kracht voor een periode van ten hoogste drie maanden ofwel tot het tijdstip waarop die andere Staat een andere Internationale Meetbrief (1969) ter vervanging uitgeeft, al naar gelang welk tijdstip eerder valt. \n4. Het Hoofd van de Scheepsmetingsdienst doet zo spoedig mogelijk, nadat het schip de vlag van de andere Staat is gaan voeren, aan die andere Staat een afschrift toekomen van de op het tijdstip van de verandering van de vlag door het schip gevoerde meetbrief en een afschrift van de hierop betrekking hebbende berekening van de tonnage. \n5. Indien een schip, de vlag voerende van een andere Staat, aangesloten bij het Verdrag, een Curaçaos zeeschip wordt, blijft de Internationale Meetbrief (1969) van kracht voor een periode van ten hoogste drie maanden ofwel tot het tijdstip waarop het Hoofd van de Scheepsmetingsdienst een Internationale Meetbrief (1969) ter vervanging uitgeeft, al naar gelang welk tijdstip eerder valt. Paragraaf C. Bepalingen met betrekking tot Curaçaose zeeschepen waarop het Verdrag niet van toepassing is",
-   "page": 5
+   "page": 5,
+   "path": [
+    "Hoofdstuk II"
+   ]
   },
   {
    "id": "pb-2025-51-10",
    "title": "Artikel 10",
    "text": "De bepalingen van deze paragraaf zijn van toepassing op Curaçaose zeeschepen, als bedoeld in artikel 4, eerste lid, onder b.",
-   "page": 6
+   "page": 6,
+   "path": [
+    "Hoofdstuk II",
+    "Paragraaf C"
+   ]
   },
   {
    "id": "pb-2025-51-11",
    "title": "Artikel 11",
    "text": "1. Voor de afgifte van een bijzondere meetbrief, als bedoeld in artikel 4, eerste lid, onder b, ten behoeve van een bestaand schip, kan het Hoofd van de Scheepsmetingsdienst tot het tijdstip, twaalf jaar na de datum van de inwerkingtreding van het Verdrag, de tonnages vaststellen overeenkomstig de bepalingen, die door de Scheepsmetingsdienst werden toegepast voor de datum van de inwerkingtreding van het Verdrag. \n2. Voor de afgifte van een bijzondere meetbrief, speciaal ingericht ten gebruike voor de vaart door het Suezkanaal of het Panamakanaal, kan het Hoofd van de Scheepsmetingsdienst de tonnages vaststellen overeenkomstig de metingsvoorschriften voor de betreffende kanalen. \n3. De bijzondere meetbrieven, bedoeld in het tweede lid van dit artikel, dienen een verklaring te bevatten inhoudende overeenkomstig welke bepalingen de tonnages van het schip, waarvoor de meetbrief is afgegeven, zijn vastgesteld.",
-   "page": 6
+   "page": 6,
+   "path": [
+    "Hoofdstuk II",
+    "Paragraaf C"
+   ]
   },
   {
    "id": "pb-2025-51-12",
    "title": "Artikel 12",
    "text": "1. Indien de aanvrager van een meetbrief, als bedoeld in artikel 11, van mening is, dat de vaststelling van de bruto- en netto-tonnage opgenomen in de meetbrief, niet juist is, kan hij binnen veertien dagen na afgifte van de meetbrief schriftelijk aan het hoofd van de Scheepsmetingsdienst een nieuwe vaststelling verzoeken. \n2. Het Hoofd van genoemde Scheepsmetingsdienst wijst twee ambtenaren, die niet aan de eerste vaststelling hebben deelgenomen, aan om de tweede vaststelling te verrichten. Blijkt de mening van de aanvrager alsdan juist te zijn, dan is hij voor de tweede vaststelling geen kosten verschuldigd. Paragraaf D. Bepalingen met betrekking tot Curaçaose zeeschepen met een lengte van minder dan 24 meter.",
-   "page": 6
+   "page": 6,
+   "path": [
+    "Hoofdstuk II",
+    "Paragraaf C"
+   ]
   },
   {
    "id": "pb-2025-51-13",
    "title": "Artikel 12a",
    "text": "De bepalingen van deze paragraaf zijn van toepassing op Curaçaose zeeschepen met een lengte minder dan 24 meter.",
-   "page": 7
+   "page": 7,
+   "path": [
+    "Hoofdstuk II",
+    "Paragraaf D"
+   ]
   },
   {
    "id": "pb-2025-51-14",
    "title": "Artikel 12b",
    "text": "1. Voor de afgifte van een bijzondere meetbrief, bedoeld in artikel 4, eerste lid, onderdeel c, stelt het Hoofd van de Scheepmetingsdienst de tonnages vast volgens bij of krachtens landsbesluit, houdende algemene maatregelen, te geven voorschriften. \n2. Voor de afgifte van een bijzondere meetbrief, speciaal ingericht ten gebruike voor de vaart door het Suezkanaal of het Panamakanaal, kan het Hoofd van de Scheepsmetingsdienst de tonnages vaststellen overeenkomstig de metingsvoorschriften voor de betreffende kanalen. \n3. De bijzondere meetbrieven, bedoeld in het tweede lid, dienen een verklaring te bevatten inhoudende overeenkomstig welke bepalingen de tonnages van het schip waarvoor de bijzondere meetbrief is afgegeven, zijn vastgesteld.",
-   "page": 7
+   "page": 7,
+   "path": [
+    "Hoofdstuk II",
+    "Paragraaf D"
+   ]
   },
   {
    "id": "pb-2025-51-15",
    "title": "Artikel 12c",
    "text": "1. Indien de aanvrager van een meetbrief, bedoeld in artikel 12b, van mening is dat de vaststelling van de bruto- en netto-tonnage opgenomen in de meetbrief niet juist is, kan hij binnen veertien dagen na afgifte van de meetbrief schriftelijk aan het Hoofd van de Scheepsmetingsdienst een nieuwe vaststelling verzoeken. \n2. Het Hoofd van de Scheepsmetingsdienst wijst twee ambtenaren, die niet aan de eerste vaststelling hebben deelgenomen, aan om de tweede vaststelling te verrichten. Blijkt de mening van de aanvrager alsdan juist te zijn, dan is de aanvrager voor de tweede vaststelling geen kosten verschuldigd. Hoofdstuk III Bepalingen met betrekking tot schepen, andere dan Curaçaose zeeschepen Paragraaf A. Bepalingen met betrekking tot schepen, andere dan Curaçaose zeeschepen waarop het Verdrag van toepassing is",
-   "page": 7
+   "page": 7,
+   "path": [
+    "Hoofdstuk II",
+    "Paragraaf D"
+   ]
   },
   {
    "id": "pb-2025-51-16",
    "title": "Artikel 13",
    "text": "De bepalingen van deze paragraaf zijn uitsluitend van toepassing op schepen, andere dan Curaçaose zeeschepen, waarop het Verdrag van toepassing is.",
-   "page": 7
+   "page": 7,
+   "path": [
+    "Hoofdstuk III"
+   ]
   },
   {
    "id": "pb-2025-51-17",
    "title": "Artikel 14",
    "text": "1. Op verzoek van een Staat, aangesloten bij het Verdrag kan het Hoofd van de Scheepmetingsdienst de bruto- en netto-tonnage van een schip vaststellen en ten behoeve van dit schip overeenkomstig het Verdrag een Internationale Meetbrief (1969), een afschrift of een uittreksel daarvan, afgeven, zulks tegen betaling van de kosten, berekend volgens een door de Minister vast te stellen tarief. \n2. Een afschrift van de in het eerste lid bedoelde meetbrief alsmede een afschrift van de berekeningen van de tonnages zullen zo spoedig mogelijk aan de Staat, die de vaststelling en afgifte heeft verzocht, worden toegezonden. \n3. Een meetbrief, afgegeven op de wijze, bedoeld in het eerste lid, moet een verklaring bevatten inhoudende dat de meetbrief is afgegeven op verzoek van de Staat wiens vlag het schip voert of zal gaan voeren. \n4. Ten behoeve van een schip, de vlag voerende van een Staat, niet aangesloten bij het Verdrag, wordt geen Internationale Meetbrief (1969) afgegeven.",
-   "page": 7
+   "page": 7,
+   "path": [
+    "Hoofdstuk III"
+   ]
   },
   {
    "id": "pb-2025-51-18",
    "title": "Artikel 15",
    "text": "De Internationale Meetbrief (1969), afgegeven door een andere Staat, aangesloten bij het Verdrag, wordt, behoudens het bepaalde in artikel 9, door het Land Curaçao erkend en voor alle doelstellingen, waarop het Verdrag betrekking heeft, door het Land Curaçao geacht dezelfde geldigheid te bezitten als de door het Hoofd van de Scheepsmetingsdienst afgegeven meetbrieven.",
-   "page": 8
+   "page": 8,
+   "path": [
+    "Hoofdstuk III"
+   ]
   },
   {
    "id": "pb-2025-51-19",
    "title": "Artikel 16",
    "text": "1. Op verzoek van een Staat, aangesloten bij het Verdrag, kan, voor de afgifte van een bijzondere meetbrief, speciaal ingericht ten gebruike voor de vaart door het Suezkanaal of het Panamakanaal, het Hoofd van de Scheepsmetingsdienst de tonnages vaststellen overeenkomstig de metingsvoorschriften voor de betreffende kanalen. \n2. De bijzondere meetbrieven, bedoeld in het eerste lid van dit artikel, dienen een verklaring te bevatten, inhoudende overeenkomstig welke bepalingen de tonnages van het schip, waarvoor de meetbrief is afgegeven, zijn vastgesteld. Paragraaf B. Bepalingen met betrekking tot schepen, andere dan Curaçaose zeeschepen waarop het Verdrag niet van toepassing is",
-   "page": 8
+   "page": 8,
+   "path": [
+    "Hoofdstuk III"
+   ]
   },
   {
    "id": "pb-2025-51-20",
    "title": "Artikel 17",
    "text": "De bepalingen van deze paragraaf zijn uitsluitend van toepassing op schepen, andere dan Curaçaose zeeschepen, waarop het Verdrag niet van toepassing is.",
-   "page": 8
+   "page": 8,
+   "path": [
+    "Hoofdstuk III"
+   ]
   },
   {
    "id": "pb-2025-51-21",
    "title": "Artikel 18",
    "text": "1. Op verzoek van een Staat, kan het Hoofd van de Scheepsmetingsdienst ten behoeve van een schip, geen Curaçaos zeeschip zijnde, een bijzondere meetbrief, een afschrift of een uittreksel daarvan, afgeven, zulks tegen betaling van de kosten, berekend volgens een door de Minister vast te stellen tarief. \n2. Op de bijzondere meetbrief, afgegeven ingevolge het eerste lid van dit artikel, is het bepaalde in artikel 14, tweede en derde lid, van overeenkomstige toepassing.\n3. De bijzondere meetbrief, bedoeld in het eerste lid van dit artikel dient een verklaring te bevatten, inhoudende overeenkomstig welke bepalingen de tonnages van het schip, waarvoor de meetbrief is afgegeven, zijn vastgesteld.",
-   "page": 8
+   "page": 8,
+   "path": [
+    "Hoofdstuk III"
+   ]
   },
   {
    "id": "pb-2025-51-22",
    "title": "Artikel 19",
    "text": "Bijzondere meetbrieven, afgegeven ingevolge artikel 18, eerste lid, kunnen voor een bepaalde termijn of onder beperkingen worden afgegeven. Hoofdstuk IV Nadere regelingen",
-   "page": 9
+   "page": 9,
+   "path": [
+    "Hoofdstuk III"
+   ]
   },
   {
    "id": "pb-2025-51-23",
    "title": "Artikel 20",
    "text": "1. Bij of krachtens landsbesluit, houdende algemene maatregelen, kunnen in het belang van een goede uitvoering van deze landsverordening nadere regelen worden gesteld. \n2. (vervallen) Hoofdstuk V Dwang- en Strafbepalingen",
-   "page": 9
+   "page": 9,
+   "path": [
+    "Hoofdstuk IV"
+   ]
   },
   {
    "id": "pb-2025-51-24",
    "title": "Artikel 21",
    "text": "1. Bij vertrek uit en bij binnenkomst in een Curaçaose haven moet elk schip, ongeacht welke vlag het voert, zijn voorzien van een geldige meetbrief. \n2. De in het eerste lid bedoelde meetbrief moet worden getoond aan de ambtenaren van de invoerrechten en accijnzen, bij gebreke waarvan deze ambtenaren geen expeditie verlenen. \n3. Als geldige meetbrieven worden alleen aangemerkt: \na. Internationale Meetbrieven (1969); \nb. Internationale Meetbrieven, afgegeven ingevolge het Verdrag van Oslo 1947, tot twaalf jaar na de datum van inwerkingtreding van het Verdrag; \nc. door het Hoofd van de Scheepsmetingsdienst afgegeven of aanvaarde meetbrieven.",
-   "page": 9
+   "page": 9,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-51-25",
    "title": "Artikel 22",
    "text": "1. Elk schip, ongeacht welke vlag het voert, dat zich in een Curaçaose haven bevindt, is verplicht zich te onderwerpen aan een inspectie door ambtenaren van de Scheepsmetingsdienst. \n2. De in het eerste lid bedoelde inspectie heeft als enig doel vast te stellen dat het schip is voorzien: \na. hetzij van een geldige Internationale Meetbrief (1969); \nb. hetzij van een meetbrief afgegeven ingevolge de Scheepsmeetbrievenlandsverordening; \nc. hetzij van een Internationale Meetbrief afgegeven ingevolge het Verdrag van Oslo 1947; \nd. hetzij van een door het Hoofd van de Scheepsmetingsdienst afgegeven of aanvaarde meetbrief, en dat de voornaamste kenmerken van het schip in overeenstemming zijn met de gegevens vermeld op de meetbrief.\n3. De uitoefening van deze inspectie mag in geen geval vertraging voor het schip meebrengen. \n4. Indien uit de inspectie blijkt, dat de voornaamste kenmerken van het schip afwijken van die vermeld op de internationale Meetbrief (1969), in dier voege, dat dit tot een vermeerdering van de bruto- of netto-tonnage leidt, wordt de Staat wiens vlag het schip voert hiervan door het Hoofd van de Scheepsmetingsdienst onmiddellijk in kennis gesteld. \n5. Indien niet is voldaan aan de in het eerste lid bedoelde verplichting, verlenen de ambtenaren van de invoerrechten en accijnzen geen expeditie.",
-   "page": 9
+   "page": 9,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-51-26",
    "title": "Artikel 23",
    "text": "1. Elk schip, ongeacht welke vlag het voert, dat zich bevindt in een Curaçaose haven en niet is voorzien van een meetbrief als bedoeld in artikel 21, derde lid, is verplicht te voldoen aan een vordering van de ambtenaren van de Scheepsmetingsdienst tot vaststelling van de bruto- en netto-tonnage van het schip. \n2. Zolang de in het eerste lid bedoelde vaststelling niet heeft plaatsgevonden, verlenen de ambtenaren van de invoerrechten en accijnzen geen expeditie.",
-   "page": 10
+   "page": 10,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-51-27",
    "title": "Artikel 24",
    "text": "De kapitein van een Curaçaos zeeschip, die daarmee een reis onderneemt zonder dat het schip is voorzien van een overeenkomstig de bij of krachtens deze landsverordening gegeven voorschriften afgegeven meetbrief, welke geldig is op het ogenblik van vertrek, wordt gestraft met een geldboete van de derde categorie.",
-   "page": 10
+   "page": 10,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-51-28",
    "title": "Artikel 25",
    "text": "De kapitein van een Curaçaos zeeschip, dat niet voldoet aan een van de verplichtingen, vermeld in de artikelen 22, eerste lid, en 23, eerste lid, wordt gestraft met een geldboete van de tweede categorie.",
-   "page": 10
+   "page": 10,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-51-29",
    "title": "Artikel 26",
    "text": "Op overtreding van de voorschriften ingevolge artikel 20 bij of krachtens landsbesluit, houdende algemene maatregelen, vastgesteld, kan straf worden gesteld, doch geen andere of hogere dan een geldboete van de tweede categorie.",
-   "page": 10
+   "page": 10,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-51-30",
    "title": "Artikel 27",
    "text": "De bij of krachtens deze landsverordening strafbaar gestelde feiten zijn overtredingen.",
-   "page": 10
+   "page": 10,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-51-31",
    "title": "Artikel 28",
    "text": "1. Met het toezicht op de naleving van het bij of krachtens deze landsverordening bepaalde zijn belast de daartoe bij landsbesluit aangewezen personen. Een zodanige aanwijzing wordt bekendgemaakt in het blad waarin van Landswege de officiële berichten worden geplaatst. \n2. De krachtens het eerste lid aangewezen personen zijn, uitsluitend voor zover dat voor de vervulling van hun taak redelijkerwijze noodzakelijk is, bevoegd:\na. alle inlichtingen te vragen; \nb. inzage te verlangen van alle boeken, bescheiden en andere informatiedragers en daarvan afschrift te nemen of deze daartoe tijdelijk mee te nemen; \nc. goederen aan opneming en onderzoek te onderwerpen en deze daartoe tijdelijk mee te nemen; \nd. alle plaatsen, met uitzondering van woningen zonder de uitdrukkelijke toestemming van de bewoner, te betreden, vergezeld van door hen aangewezen personen. \n3. Zo nodig, wordt de toegang tot een plaats als bedoeld in het tweede lid, onderdeel d, verschaft met behulp van de sterke arm. \n4. Bij landsbesluit, houdende algemene maatregelen, kunnen regels worden gesteld met betrekking tot de wijze van taakuitoefening van de krachtens het eerste lid aangewezen personen. \n5. Eenieder is verplicht aan de krachtens het eerste lid aangewezen personen alle medewerking te verlenen die op grond van het tweede lid wordt gevorderd. Hoofdstuk VI Overgangs- en Slotbepalingen",
-   "page": 10
+   "page": 10,
+   "path": [
+    "Hoofdstuk V"
+   ]
   },
   {
    "id": "pb-2025-51-32",
    "title": "Artikel 29",
    "text": "1. Op meetbrieven, afgegeven ingevolge het bepaalde in de Scheepsmeetbrievenlandsverordening blijft die landsverordening van toepassing. \n2. Op Internationale Meetbrieven, afgegeven ingevolge het Verdrag van Oslo 1947, blijft dat Verdrag van toepassing.",
-   "page": 11
+   "page": 11,
+   "path": [
+    "Hoofdstuk VI"
+   ]
   },
   {
    "id": "pb-2025-51-33",
    "title": "Artikel 30",
    "text": "(vervallen)",
-   "page": 11
+   "page": 11,
+   "path": [
+    "Hoofdstuk VI"
+   ]
   },
   {
    "id": "pb-2025-51-34",
    "title": "Artikel 31",
    "text": "1. Deze landsverordening wordt aangehaald als: Meetbrievenlandsverordening 1986. \n2. (vervallen) ***",
-   "page": 11
+   "page": 11,
+   "path": [
+    "Hoofdstuk VI"
+   ]
   }
  ]
 }

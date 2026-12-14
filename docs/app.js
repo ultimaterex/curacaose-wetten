@@ -128,20 +128,27 @@ async function loadLawsIndex() {
   try {
     const res = await fetch('data/laws_index.json');
     if (!res.ok) throw new Error('Failed to load laws index');
-    state.laws = await res.json();
+    state.laws = (await res.json()).sort((a,b)=>Number(!!a.archive)-Number(!!b.archive));
+    const category = document.querySelector('#category'), version = document.querySelector('#version');
+    [...new Set(state.laws.map(l=>l.category))].sort().forEach(c=>category.add(new Option(c,c)));
+    const more=document.querySelector('#more');
+    let matches=[],n;
+    const update=()=>{renderHomeLawsGrid(matches.slice(0,n));more.hidden=n>=matches.length};
+    more.onclick=()=>{n+=60;update()};
+    showCoverage();
 
     renderSidebarLaws(state.laws);
     const filter = document.querySelector('#catalog-filter');
-    filter.oninput = () => {
-      const matches = state.laws.filter(l => (l.name+' '+l.citation).toLowerCase().includes(filter.value.toLowerCase().trim()));
-      renderHomeLawsGrid(matches);
+    category.onchange = version.onchange = filter.oninput = () => {
+      matches = state.laws.filter(l => (!category.value||category.value===l.category)&&(!version.value||(version.value==='archive')===!!l.archive)&&fold([l.name,l.official_title,l.citation,l.slug].join(' ')).includes(fold(filter.value.trim())));
+      n=60; update();
       el.catalogCountLabel.textContent = matches.length + ' publicaties';
     };
     filter.oninput();
-    populateSearchLawFilter(state.laws);
+    populateSearchLawFilter(state.laws.filter(l=>!l.archive));
 
     if (el.lawsCountBadge) el.lawsCountBadge.textContent = `${state.laws.length} publicaties`;
-    if (el.catalogCountLabel) el.catalogCountLabel.textContent = `${state.laws.length} publicaties`;
+    
   } catch (err) {
     console.error('Error loading laws index:', err);
     if (el.lawsList) {
@@ -210,7 +217,7 @@ function renderSidebarLaws(laws, filterText = '') {
         }"
         data-slug="${l.slug}"
       >
-        <span class="truncate pr-2">${escapeHtml(l.name)}</span>
+        <span class="truncate pr-2">${l.archive?'[2010] ':''}${escapeHtml(l.name)}</span>
         <span class="text-[10px] px-1.5 py-0.5 rounded-full shrink-0 font-medium ${
           isActive 
             ? 'bg-zinc-200 dark:bg-zinc-700 text-zinc-800 dark:text-zinc-200' 
@@ -244,7 +251,7 @@ function renderHomeLawsGrid(laws) {
           </span>
         </div>
         <div class="mt-4 pt-3 border-t border-zinc-100 dark:border-zinc-800 flex items-center justify-between text-xs text-zinc-500 dark:text-zinc-400 group-hover:text-zinc-900 dark:group-hover:text-zinc-200 transition-colors">
-          <span>Lees de tekst</span>
+          <span>${escapeHtml(l.category)}</span>
           <span class="group-hover:translate-x-1 transition-transform inline-flex">${ICONS.arrowRight}</span>
         </div>
       </a>
@@ -258,7 +265,7 @@ function populateSearchLawFilter(laws) {
   if (!el.searchLawFilter) return;
   const options = ['<option value="">Alle publicaties</option>'];
   laws.forEach(l => {
-    options.push(`<option value="${l.slug}">${escapeHtml(l.name)} (${l.article_count})</option>`);
+    options.push(`<option value="${l.slug}">${escapeHtml(l.name)} · ${escapeHtml(l.citation)}</option>`);
   });
   el.searchLawFilter.innerHTML = options.join('');
 }
@@ -330,24 +337,20 @@ function renderLawReaderPage(data, pageNum) {
   el.readerSlugBadge.innerHTML = '<a class="underline" target="_blank" rel="noopener"> </a>';
   const pdf = el.readerSlugBadge.firstElementChild;
   pdf.href = meta.source;
-  pdf.textContent = meta.citation + ' ↗ PDF';
+  pdf.textContent = meta.citation + (meta.archive?' ↗ Bron':' ↗ PDF');
+  const note=document.querySelector('.notice');
+  note.textContent=meta.status+' ';
+  if(meta.related)note.insertAdjacentHTML('beforeend',`<a class="underline" href="#/law/${meta.related}">Gerelateerde publicatie ↗</a> `);
+  if(meta.evidence)note.insertAdjacentHTML('beforeend',`<a class="underline" href="${meta.evidence}">Klapper ↗</a>`);
 
   // Build Inhoudsopgave with quick jump links
-  const tocItems = articles.map(a => ({name:a.title,id:'art-'+a.id}));
-  let currentBook = null;
-  let currentChapter = null;
-
-  articles.forEach((art, idx) => {
-    if (art.book_name && art.book_name !== currentBook) {
-      currentBook = art.book_name;
-      tocItems.push({ type: 'book', name: currentBook, page: Math.floor(idx / PAGE_SIZE), id: `art-${art.id}` });
-    }
-    if (art.chapter_name && art.chapter_name !== currentChapter) {
-      currentChapter = art.chapter_name;
-      tocItems.push({ type: 'chapter', name: currentChapter, page: Math.floor(idx / PAGE_SIZE), id: `art-${art.id}` });
-    }
-  });
-
+  const tocItems=[];
+  let prev=[];
+  for(const a of articles){
+    const path=a.path||[];
+    path.forEach((name,i)=>{if(name!==prev[i])tocItems.push({name,type:'book',id:'art-'+a.id})});
+    tocItems.push({name:a.title,id:'art-'+a.id});prev=path;
+  }
   if (tocItems.length > 0) {
     el.readerTocLinks.innerHTML = tocItems.map(item => `
       <a 
@@ -394,50 +397,14 @@ function renderLawReaderPage(data, pageNum) {
   }
 
   // Render ONLY this page's 50 articles (instant in <3ms!)
-  let lastBook = null;
-  let lastChapter = null;
-  let lastTitle = null;
-  let lastSection = null;
-
-  const htmlChunks = [];
-
-  for (let i = 0; i < currentBatch.length; i++) {
-    const art = currentBatch[i];
-
-    if (art.book_name && art.book_name !== lastBook) {
-      htmlChunks.push(`
-        <div class="pt-6 pb-2 border-b border-zinc-200 dark:border-zinc-800">
-          <span class="text-xs uppercase font-bold tracking-wider text-zinc-400 dark:text-zinc-500">Book</span>
-          <h2 class="text-xl font-bold text-zinc-900 dark:text-zinc-100 mt-0.5">${escapeHtml(art.book_name)}</h2>
-        </div>
-      `);
-      lastBook = art.book_name;
-    }
-
-    if (art.chapter_name && art.chapter_name !== lastChapter) {
-      htmlChunks.push(`
-        <div class="pt-4 pb-1">
-          <span class="text-[11px] uppercase font-semibold tracking-wider text-zinc-400 dark:text-zinc-500">Chapter</span>
-          <h3 class="text-base font-bold text-zinc-800 dark:text-zinc-200">${escapeHtml(art.chapter_name)}</h3>
-        </div>
-      `);
-      lastChapter = art.chapter_name;
-    }
-
-    if (art.title_name && art.title_name !== lastTitle) {
-      htmlChunks.push(`
-        <h4 class="text-sm font-semibold text-zinc-600 dark:text-zinc-400 italic pt-2">${escapeHtml(art.title_name)}</h4>
-      `);
-      lastTitle = art.title_name;
-    }
-
-    if (art.afdeling_name && art.afdeling_name !== lastSection) {
-      htmlChunks.push(`
-        <h5 class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 uppercase pt-2 tracking-wide">${escapeHtml(art.afdeling_name)}</h5>
-      `);
-      lastSection = art.afdeling_name;
-    }
-
+  let lastPath=[];
+  const htmlChunks=[];
+  for(const art of currentBatch){
+    const path=art.path||[];
+    path.forEach((heading,i)=>{
+      if(heading!==lastPath[i])htmlChunks.push(`<h3 class="heading depth-${i}">${escapeHtml(heading)}</h3>`);
+    });
+    lastPath=path;
     const formattedText = formatLegalText(art.text);
 
     // Article Card with muted zinc styling and micro-interactions
@@ -450,7 +417,7 @@ function renderLawReaderPage(data, pageNum) {
         <div class="flex items-center justify-between gap-3 pb-3 border-b border-zinc-100 dark:border-zinc-800">
           <div class="flex items-center gap-2">
             <span class="text-xs font-mono font-bold text-zinc-400 dark:text-zinc-500">§</span>
-            <h4 class="text-base font-bold text-zinc-900 dark:text-white tracking-tight">${escapeHtml(art.title)} <a class="pdf-page" target="_blank" rel="noopener" href="${escapeHtml(meta.source)}#page=${art.page}">PDF p. ${art.page} ↗</a></h4>
+            <h4 class="text-base font-bold text-zinc-900 dark:text-white tracking-tight">${escapeHtml(art.title)} ${art.page?`<a class="pdf-page" target="_blank" rel="noopener" href="${escapeHtml(meta.source)}#page=${art.page}">PDF p. ${art.page} ↗</a>`:""}</h4>
           </div>
           
           <div class="flex items-center gap-1">
@@ -586,7 +553,8 @@ async function openSearch(query) {
   executeSearch(query);
 }
 
-function executeSearch(query) {
+function executeSearch(query,limit=40) {
+  const more=document.querySelector("#more-results"); more.hidden=true;
   if (!state.isSearchLoaded) {
     el.searchSummaryText.textContent = state.isSearchLoading ? 'Zoekindex laden…' : 'Laden mislukt. Probeer opnieuw.';
     el.searchResultsList.replaceChildren();
@@ -598,12 +566,19 @@ function executeSearch(query) {
   }
 
   const lawFilter = el.searchLawFilter.value;
-  const results = state.miniSearch.search(query, {
+  let results = state.miniSearch.search(query, {
     filter: lawFilter ? (result) => result.law_slug === lawFilter : undefined
   });
 
-  const displayResults = results.slice(0, 40);
-  el.searchSummaryText.textContent = `${results.length} resultaten voor “${query}”${results.length>40?' · eerste 40 getoond':''}`;
+  if(archiveToggle.checked && archiveRows){
+    const words=fold(query.trim()).split(/\s+/);
+    const historical=archiveRows.filter(a=>(!lawFilter||a.law_slug===lawFilter)&&words.every(w=>a.key.includes(w)));
+    results=results.concat(historical);
+  }
+  const displayResults=results.slice(0,limit);
+  more.hidden=limit>=results.length;
+  more.onclick=()=>executeSearch(query,limit+40);
+  el.searchSummaryText.textContent = `${results.length} resultaten voor “${query}”${results.length>limit?' · '+limit+' getoond':''}`;
 
   if (displayResults.length === 0) {
     el.searchResultsList.innerHTML = `
@@ -682,6 +657,7 @@ function handleRouting() {
   const hash = window.location.hash || '#/';
   
   if (hash === '#/' || hash === '#' || hash === '') {
+    el.globalSearchInput.value='';
     showView('home');
     state.currentLawSlug = null;
     renderSidebarLaws(state.laws, el.lawFilterInput.value);
@@ -841,3 +817,48 @@ function escapeRegex(str) {
   return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
+const fold = s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const archiveToggle=document.querySelector('#archive-search');
+let archiveRows;
+archiveToggle.onchange=async()=>{
+ const msg=document.querySelector('#archive-state');
+ if(archiveToggle.checked&&!archiveRows){
+   msg.textContent='Archief laden…';
+   archiveToggle.disabled=true;
+   try{
+     const response=await fetch('data/archive_index.json');
+     if(!response.ok)throw Error(response.status);
+     archiveRows=await response.json();
+     for(const a of archiveRows)a.key=fold(a.law_name+' '+a.title+' '+a.text);
+     msg.textContent='Archief beschikbaar';
+   }catch{
+     archiveToggle.checked=false;msg.textContent='Archief niet geladen. Probeer opnieuw.';
+   }finally{archiveToggle.disabled=false}
+ }
+ const old=el.searchLawFilter.value;
+ populateSearchLawFilter(state.laws.filter(l=>archiveToggle.checked||!l.archive));
+ el.searchLawFilter.value=old;
+ if(el.searchLawFilter.selectedIndex<0)el.searchLawFilter.value='';
+ executeSearch(state.activeSearchQuery);
+};
+const modal=document.querySelector('#mcp');
+document.querySelector('#mcp-open').onclick=()=>modal.showModal();
+document.querySelector('#copy-config').onclick=async e=>{
+ try{await navigator.clipboard.writeText(document.querySelector('#config').textContent);e.target.textContent='Gekopieerd'}
+ catch{e.target.textContent='Selecteer de tekst en kopieer handmatig'}
+};
+async function showCoverage(){
+ const el=document.querySelector('#coverage');
+ try{
+   const r=await (await fetch('data/coverage.json')).json();
+   const archive=state.laws.filter(l=>l.archive).length;
+   const lookup=new Map(state.laws.map(l=>[l.slug,l]));
+   const list=ids=>ids.map(id=>{const l=lookup.get(id);return l?`<li><a href="#/law/${id}">${escapeHtml(l.name)} · ${escapeHtml(l.citation)}</a></li>`:`<li>${id} ontbreekt</li>`}).join('');
+   el.innerHTML=`<h2>Dekking van de collectie</h2>
+   <p>${state.laws.length-archive} publicaties uit Curaçao en ${archive} van de ${r.registry} historische registerversies van 10 oktober 2010. Dit is geen telling van alle geldende wetten.</p>
+   <h2>Arbeid</h2><p>De <a href="${r.chapter}">Klapper, hoofdstuk XI</a> tot en met P.B. 2025, no. 135 bevat ${r.gt.length} unieke verwijzingen naar geconsolideerde teksten (GT). De vergelijking telt alleen deze verwijzingen. Andere regelingen, besluiten, verdragen en latere wijzigingen zijn niet volledig gecontroleerd.</p>
+   <details><summary>${r.gt.filter(id=>lookup.has(id)).length} van ${r.gt.length} GT-publicaties opgenomen</summary><ul>${list(r.gt)}</ul></details>
+   <details><summary>Aanvullende arbeidswetgeving en historische teksten</summary><ul>${list(['pb-2022-65','pb-2025-95','pb-2025-236','cvdr143989-1','cvdr143671-1','cvdr143703-1','cvdr143734-1'])}</ul></details>
+   <details><summary>${r.missing.length} registerteksten zonder leesbare import</summary><ul>${r.missing.map(x=>`<li><a href="${escapeHtml(x.source)}">${escapeHtml(x.name)}</a></li>`).join('')}</ul></details>`;
+ }catch{el.textContent='Dekkingsrapport niet beschikbaar.'}
+}

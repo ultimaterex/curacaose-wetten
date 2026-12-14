@@ -1,0 +1,40 @@
+{
+ "law_info": {
+  "name": "LANDSVERORDENING van de 25ste oktober 1977 houdende uitbreiding van het maximum aantal Ministers",
+  "official_title": "LANDSVERORDENING van de 25ste oktober 1977 houdende uitbreiding van het maximum aantal Ministers",
+  "slug": "cvdr144722-1",
+  "citation": "Archief · CVDR144722_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR144722/1",
+  "archive": true,
+  "subject": "personeel en organisatie",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "40c6454d87802105e5d2e492fe993d64a86108a902de954c37b3f1df69541b2c",
+  "article_count": 3,
+  "category": "Personeel en organisatie"
+ },
+ "articles": [
+  {
+   "id": "cvdr144722-1-1",
+   "title": "Artikel 1",
+   "number": "1",
+   "text": "De Raad van Ministers bestaat uit ten hoogste tien Ministers.",
+   "path": []
+  },
+  {
+   "id": "cvdr144722-1-2",
+   "title": "Artikel 2",
+   "number": "2",
+   "text": "De landsverordening van de 25ste augustus 1970 houdende uitbreiding van het maximum aantal Ministers (P.B. 1970, no. 89) vervalt.",
+   "path": []
+  },
+  {
+   "id": "cvdr144722-1-3",
+   "title": "Artikel 3",
+   "number": "3",
+   "text": "Deze landsverordening treedt in werking met ingang van de dag na die van haar afkondiging.",
+   "path": []
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "law_info": {
+  "name": "Landsbesluit telecommunicatie scheepvaart",
+  "official_title": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN, van de 14de oktober 1999 ter uitvoering van de artikelen 13 tot en met 16, 19, 31 en 33 van de Landsverordening op de telecommunicatievoorzieningen (P.B. 1995, no. 196)",
+  "slug": "cvdr144112-1",
+  "citation": "Archief · CVDR144112_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR144112/1",
+  "archive": true,
+  "subject": "automatisering en informatisering",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "bc78754c251fa1bb52b18304e856a4f239bf2823b6f3c641b55a42bbf81c9d34",
+  "article_count": 35,
+  "category": "Automatisering en informatisering"
+ },
+ "articles": [
+  {
+   "id": "cvdr144112-1-1",
+   "title": "Artikel 1",
+   "number": "1",
+   "text": "In dit besluit en de daarop berustende bepalingen wordt verstaan onder:\nlandsverordening: de Landsverordening telecommunicatievoorzieningen (P.B. 1995, no. 196);\n\nradioreglement: het bij het op 6 november 1982 te Nairobi gesloten Internationale Verdrag betreffende de Telecommunicatie (Trb. 1983, 164) behorende bij het op 6 december 1979 te Genève tot stand gekomen Radioreglement 1979 (Trb. 1981, 78);\n\nMinister: de Minister van Verkeer en Vervoer;\n\nDirecteur: de Directeur van het Bureau Telecommunicatie en Post;\n\nbeschikking: de beschikking waarbij een machtiging is verleend;\n\nmachtiging: een machtiging voor een radio-elektrische zend- of ont-vanginrichting als bedoeld in artikel 15, eerste lid, en 16, eerste lid, van de landsverordening;\n\nbewijs van goedkeuring: een bewijsstuk als bedoeld in artikel 38, eerste lid, onderscheidenlijk 69, eerste lid, van het Landsbesluit radio-elektrische inrichtingen;\n\nalgemeen certificaat maritieme radiocommunicatie, beperkt certificaat maritieme radiocommunicatie, certificaat VHF marifonie: bewijsstukken van een met goed  gevolg afgelegd examen als bedoeld in artikel 30;\n\nmarifoon: een zend- en ontvanginrichting ten behoeve van mondelinge maritieme VHF- en UHF-radiocommunicatie;\n\nradiotelegraaf: een zend- en ontvanginrichting ten behoeve van maritieme MF- en HF-radiocommunicatie door middel van morsetekens of telegrafie bestemd voor de automatische ontvangst;\n\nradiotelefoon: een zend- en ontvanginrichting ten behoeve van maritieme telecommunicatie via de ether door middel van spraak;\n\nkuststation: een op een vaste plaats opgestelde zend- en ontvanginrichting bestemd voor zowel maritieme radiocommunicatie als openbaar verkeer en dat is aangesloten op de openbare telecommunicatie-infrastructuur;\n\nbeperkt kuststation: een kuststation dat niet is aangesloten op de openbare telecommunicatie-infrastructuur;\n\nportofoon: een draagbare zend- en ontvanginrichting ten behoeve van maritieme VHF-radiocommunicatie;\n\nscheepsstation: een zend- en ontvanginrichting aan boord van een schip bestaande uit een marifoon-, een radiotelefooninstallatie, radiotelegraafinstallatie, een EPIRB, SART alsmede een satellietsysteem;\n\nscheepssatellietstation: een zend- en ontvanginrichting aan boord van een schip, geschikt voor deelname aan het nood-, spoed- en veiligheidsverkeer alsmede aan algemeen communicatieverkeer door middel van een satellietsysteem;\n\nsatellietsysteem: een door een organisatie beheerd communicatiesysteem waarbij gebruik gemaakt wordt van satellietverbindingen;\n\nEPIRB: Emergency Position Indication Radio Beacon;\n\nSART: Search and Rescue Radio Transponder;\n\nINMARSAT: International Maritime Satellite Organization;\n\nPOSS: Polar Orbiting Satellite Service;\n\nGMDSS: Global Maritime Distress and Safety System;\n\nDSC: Digital Selective Calling;\n\nDPT: Direct Printing Telegraphy;\n\nzeegebieden: de internationaal afgebakende gebieden van de zee ten behoeve van de scheepvaartcommunicatie, onderschei-denlijk aangeduid als A1, A2, A3 en A4;\n\naa. zeegebied A1: een gebied binnen het VHF radiotelefonie bereik van ten minste een kuststation of kustwachtpost waarin een ononderbroken DSC-alarmering beschikbaar is;\nab. zeegebied A2: een gebied, met uitzondering van het zeegebied A1, binnen het MF radiotelefonie bereik van ten minste een kuststation of kustwachtpost, waarin ononderbroken DSC-alarmering beschikbaar is;\nac. zeegebied A3: een gebied, met uitzondering van de zeegebieden A1 en A2, binnen het bereik van een geostationaire INMARSAT-satelliet waarin ononderbroken alarmering beschikbaar is;\nad. zeegebied A4: een gebied liggende buiten de zeegebieden A1, A2 en A3.",
+   "path": [
+    "§ 1. Definities"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-2",
+   "title": "Artikel 2",
+   "number": "2",
+   "text": "Ter zake van telecommunicatievoorzieningen ten behoeve van de scheepvaart gelden, onverminderd de regels gesteld bij en krachtens artikel 101 van het Schepenbesluit 1965 (P.B. 1965, no. 169), bij en krachtens het Vissersvaartuigenbesluit (P.B. 1989, no. 99) voor zover betrekking hebbende op maritieme radiocommunicatie alsmede, tenzij anders bepaald, gesteld bij en krachtens het Landsbesluit radio-elektrische inrichtingen (P.B.1998, no.18), de navolgende bepalingen.",
+   "path": [
+    "§ 2. Algemene bepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-3",
+   "title": "Artikel 3",
+   "number": "3",
+   "text": "1. De geldigheidsduur van machtigingen voor de in dit besluit bedoelde radio-elektrische zend- en ontvanginrichtingen bedraagt 5 jaren.\n\n2. In afwijking van het bepaalde in het eerste lid kan in geval van een registratie van een schip in de Nederlandse Antillen, na overlegging van een lijst met gegevens inzake het schip en de aan boord van dat schip aanwezige apparatuur, door de Directeur of het Hoofd van de Scheepvaart Inspectie een voorlopige machtiging worden afgegeven voor de duur van de reis naar het land waar de registratie zal geschieden of voor ten hoogste 3 maanden.\n\n3. In afwijking van het bepaalde in het eerste lid, kan door de Directeur of het Hoofd van de Scheepvaart Inspectie een voorlopige machtiging worden afgegeven voor de duur van de reis in het geval het schip tijdelijk wenst te varen buiten het zeegebied waarvoor het beschikt over een machtiging overeenkomstig het eerste lid. Een zodanige machtiging dient te worden aangevraagd vóór het tijdstip van aanvang van de desbetreffende reis.\n\n4. Het Hoofd van de Scheepvaart Inspectie stelt de Directeur in kennis van de door hem verleende voorlopige machtigingen, bedoeld in het tweede en derde lid.\n\n5. Onverminderd het bepaalde in artikel 15, achtste lid, van de landsverordening wordt een machtiging vóór de afloop van de in het eerste lid bedoelde geldigheidsduur ingetrokken indien:\nde zend- en ontvanginrichting is verwijderd of het schip waarop de zend- en ontvanginrichting zich bevindt uit de vaart is genomen;\n\nde zend- en ontvanginrichting of het schip waarop de zend- en ontvanginrichting zich bevindt in andere handen is overgegaan; dan wel\n\nde zeebrief van het desbetreffende schip ingevolge de artikelen 22 en 23 van het Neder-lands-Antilliaans zeebrievenbesluit (P.B. 1993, no. 79) is vervallen onderscheidenlijk ingetrokken.\n\n\n6. Bij de machtiging of de voorlopige machtiging wordt een bijlage gevoegd waarop de apparatuur is vermeld waarvoor het geldt.",
+   "path": [
+    "§ 2. Algemene bepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-4",
+   "title": "Artikel 4",
+   "number": "4",
+   "text": "1. De bediening van de in dit landsbesluit bedoelde zend- en ontvanginrichtingen door anderen dan de houder van een eerste klasse radio elektronisch certificaat of een tweede klasse radio elektronisch certificaat dan wel een algemeen certificaat maritieme radiocommunicatie als bedoeld in onderscheidenlijk de artikelen 3890B, 3890C en 3890D van het radioreglement, is, behoudens in de gevallen waarin is aangegeven dat de bediening ook mag geschieden door de houder van een beperkt certificaat maritieme radiocommunicatie als bedoeld in artikel 3890E van het radioreglement of de houder van een certificaat VHF marifonie als bedoeld in de artikelen 3887 of 3945 van het radioreglement of een ander al dan niet onder toezicht van een certificaathouder, verboden.\n\n2. Ten bewijze dat de houder van een der in het eerste lid bedoelde certificaten bevoegd is tot het bedienen van de in dat certificaat bedoelde zendinrichting, dient de houder steeds desgevraagd dit certificaat aan te kunnen tonen.",
+   "path": [
+    "§ 2. Algemene bepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-5",
+   "title": "Artikel 5",
+   "number": "5",
+   "text": "1. Zodra een zend- of ontvanginrichting als bedoeld in artikel 3, eerste lid, voor gebruik gereed is, stelt de machtiginghouder de Directeur daarvan in kennis ten einde de keuring, bedoeld in artikel 38, eerste lid, onderscheidenlijk 69, eerste lid, van het Landsbesluit radio-elektrische inrichtingen, te kunnen doen plaatsvinden.\n\n2. Het bewijs van goedkeuring, bedoeld in de in het eerste lid genoemde artikelleden van het Landsbesluit radio-elektrische inrichtingen, wordt onverwijld na de afgifte daarvan in afschrift gezonden aan de Scheepvaart Inspectie Nederlandse Antillen.",
+   "path": [
+    "§ 2. Algemene bepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-6",
+   "title": "Artikel 6",
+   "number": "6",
+   "text": "1. In afwijking van artikel 38, tweede lid, onderscheidenlijk 69, tweede lid, van het Landsbesluit radio-elektrische inrichtingen kan de aldaar bedoelde keuring op schepen die niet vanuit een Nederlands-Antilliaanse haven werkzaam zijn, worden verricht door instanties die daarvoor door de Minister zijn erkend.\n\n2. In een in het eerste lid bedoeld geval mag de zend- en ontvanginrichting in gebruik worden genomen indien de certificaten, bedoeld in artikel 3 van de Schepenwet (P.B. 1953, no. 89), zijn afgegeven.\n\n3. Zo spoedig mogelijk na kennisgeving van de verlening van de in het tweede lid bedoelde certificaten door de overlegging van een kopie van deze certificaten aan de Directeur, wordt het in artikel 38, eerste lid, onderscheidenlijk artikel 69, eerste lid, bedoelde bewijs van goedkeuring afgegeven.",
+   "path": [
+    "§ 2. Algemene bepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-7",
+   "title": "Artikel 7",
+   "number": "7",
+   "text": "1. De zendinrichting van vaartuigen waarop het Schepenbesluit of het Vissersvaartuigenbesluit van toepassing zijn, dienen te voldoen aan de voorschriften welke zijn opgenomen in Bijlage V behorende bij het Schepenbesluit of in de desbetreffende bepalingen van het Vissersvaartuigenbesluit.\n\n2. De zendinrichting van jachten en andere vaartuigen waarop het Schepenbesluit of het Vissersvaartuigenbesluit niet van toepassing zijn en die varen in het zeegebied A1, binnen het bereik van een VHF kuststation en die belast zijn met reddingswerkzaamheden op zee, vaartuigen die passagiers of vracht vervoeren en vaartuigen die buitengaats hun werkzaamheden verrichten zijn uitgerust overeenkomstig de eisen gesteld in artikel 10 van Bijlage V behorende bij het Schepenbesluit.\n\n3. Vaartuigen en vissersboten waarop het Vissersvaartuigenbesluit niet van toepassing is noch het tweede lid, en die uitsluitend in het zeegebied A1 hun werkzaamheden verrichten dienen uitgerust te zijn met een VHF installatie.\n\n4. De zendinrichtingen van jachten en andere vaartuigen waarop het Schepenbesluit of het Vissersvaartuigenbesluit niet van toepassing is, die varen in zeegebied A1 en A2, binnen het bereik van een MF kuststation en die belast zijn met reddingswerkzaamheden op zee, vaartuigen die passagiers of vracht vervoeren, dienen uitgerust te zijn overeenkomstig artikel 11 van Bijlage V behorende bij het Schepenbesluit of de op maritieme radiocommunicatie betrekking hebbende voorschriften van het Vissersvaartuigenbesluit.\n\n5. De kapitein of de eigenaar van een vaartuig is verplicht bij het daarvoor in aanmerking komende havenkantoor melding te doen  van ieder vertrek buitengaats en iedere aankomst vanuit zee. Gedurende de vaart behoort het vaartuig enkele keren per dag verbinding te onderhouden met het daarvoor in aanmerking komende kuststation of indien het jachten betreft met de daarvoor in aanmerking komende jachthaven.",
+   "path": [
+    "§ 2. Algemene bepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-8",
+   "title": "Artikel 8",
+   "number": "8",
+   "text": "1. Alvorens te gaan zenden overtuigt de machtiginghouder zich ervan dat de radiocommunicatie van medegebruikers van de betreffende frequentie niet zal worden gehinderd.\n\n2. Een zendinrichting mag niet onnodig zijn ingeschakeld. Berichten worden zo kort mogelijk gehouden.\n\n3. Aan uitzendingen met betrekking tot noodgevallen wordt voorrang verleend boven andere uitzendingen.",
+   "path": [
+    "§ 2. Algemene bepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-9",
+   "title": "Artikel 9",
+   "number": "9",
+   "text": "1. Indien een zendinrichting wordt gebruikt ten behoeve van het nood-, spoed- en veiligheidsverkeer worden voor de afwikkeling van dat radioverkeer de procedures -voor zover van toepassing- in acht genomen die zijn beschreven in de hoofdstukken IX en IX N van het radioreglement.\n\n2. Het handboek waarin deze procedures zijn opgenomen, dient bij de zendinrichting aanwezig te zijn.",
+   "path": [
+    "§ 2. Algemene bepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-10",
+   "title": "Artikel 10",
+   "number": "10",
+   "text": "Bij het begin en bij het einde van elke uitzending dient de machtiginghouder de internationaal vastgestelde roepletters dan wel identificatiecode ten minste eenmaal uit te zenden. Is de uitzending opgebouwd uit kortdurende uitzendingen dan wordt deze reeks kortdurende uitzendingen aangemerkt als één uitzending.\n\nBij het spellen van de roepletters of identificatiecode wordt gebruik gemaakt van het volgende spellingsalfabet:\n\nLetter\tRadiotelefonie\tRadiotelegrafie\nA\tAlfa  (Al-fa)\t.-\nB\tBravo  (Bra-vo)\t-...\nC\tCharlie  (Tj/Sjar-lie)\t-.-.\nD\tDelta  (Del-tah)\t-..\nE\tEcho  (Ek-ko)\t.\nF\tFoxtrot  (Foks-trot)\t..-.\nG\tGolf  (Golf)\t--.\nH\tHotel  (Ho-tel)\t....\nI\tIndia  (In-di-ah)\t..\nJ\tJuliett  (Djoe-li-et)\t.---\nK\tKilo  (Kie-lo)\t-.-\nL\tLima  (Lie-mah)\t.-..\nM\tMike  (Maik)\t--\nN\tNovember  (No-vem-ber)\t \t-.\nO\tOscar  (Os-kar)\t---\nP\tPapa  (Pah-pah)\t.--.\nQ\tQuebec  (Kwie-bek)\t--.-\nR\tRomeo  (Ro-mi-o)\t.-.\nS\tSierra  (Sie-er-rah)\t...\nT\tTango  (Tang-go)\t-\nU\tUniform  (Joe-ni-form)\t..-\nV\tVictor  (Vik-tor)\t...-\nW\tWhiskey  (Wis-kie)\t.--\nX\tX-ray  (Eks-ree)\t-..-\nY\tYankee  (Jeng-kee)\t-.--\nZ\tZulu  (Zoe-loe)\t--..\nKomma \tDecimal  (Dee-sie-maal)\t--..-\nPunt\tStop  (Stop)\t.-.-.-\nDubbelepunt\t[:]\t---...\nVraagteken\t[?]\t..--..\nApostrophe\t[']\t.---.\nScheidingsteken\t[-]\t-....-\nDeelteken\t[: of /]\t-..-.\nLinker-haak\t[(]\t-.--.\nRechter-haak\t[)]\t-.--.-\nAanhalingstekens\t[\" \"]\t.-..-.\nIs-gelijk-teken\t[=]\t-...-\nOptelteken \t[+]\t.-.-.\nVermenigvuldigteken\t[x]\t-..-\nBegrepen\t\t...-.\nFoutteken (acht punten of meer)\t\t........\nUitnodiging om te zenden\t\t-.-\nStartsignaal(bij begin elke uitzending)\t\t-.-.-\nWachtteken\t\t.-...\nEindeteken\t\t...-.-\n3.Indien in een identificatiecode cijfers zijn opgenomen, wordt gebruik gemaakt van de volgende cijfer aanduidingen:\nCijfer\tRadiotelefonie\tRadiotelegrafie\n0\tNadazero    (Nah-dah-zi-roh)\t-----\n1\tUnaone      (Oe-nah-wun)\t.----\n2\tBissotwo    (Bies-soh-toh)\t..---\n3\tTerrathree  (Ter-rah-trie)\t...--\n4\tKartefour   (Kar-tee-for)\t....-\n5\tPantafive   (Pan-tah-faiv)\t.....\n6\tSoxisix     (Sok-sie-siks)\t----.\n7\tSetteseven  (Set-tee-sevun)\t---..\n8\tOktoeight   (Okt-too-eejt)\t--...\n9\tNovenine    (No-vee-nain)\t-....",
+   "path": [
+    "§ 2. Algemene bepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-11",
+   "title": "Artikel 11",
+   "number": "11",
+   "text": "1. De machtiginghouder mag een zendinrichting gedurende korte tijd testen en neemt daarbij de internationale voorschriften in acht.\n\n2. Tijdens het testen van de zendinrichting dient het woord \"test\" te worden uitgesproken, gevolgd door de roepletters. Bij het spellen wordt gebruik gemaakt van het in artikel 10, tweede lid, opgenomen spellingsalfabet.",
+   "path": [
+    "§ 2. Algemene bepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-12",
+   "title": "Artikel 12",
+   "number": "12",
+   "text": "1. De machtiginghouder is bevoegd de zend- en ontvanginrichting te gebruiken ten dienste van de veiligheid van de scheepvaart dan wel ten dienste van het al dan niet openbaar verkeer.\n\n2. Voor de afwikkeling van het radio maritieme verkeer of openbaar berichtenverkeer dienen de procedures in acht genomen te worden zoals aangegeven in bijlage 1 behorende bij dit landsbesluit.\n\n3. De machtiginghouder is bevoegd:\nradiotelegrammen te wisselen met de voor het openbaar radioverkeer bestemde stations, alsook met de niet voor het openbaar verkeer bestemde stations, voor zover hieruit geen belemmering voor het openbaar radioverkeer ontstaat. Beide bevoegdheden zijn gegeven behoudens de bijzondere bepalingen welke voor enige dezer stations mochten gelden;\n\ntelefoongesprekken te voeren door tussenkomst van de voor het openbaar radioverkeer bestemde stations met telefonische aansluitingen op de telecommunicatie-infrastructuur, alsook met de niet voor het openbaar verkeer bestemde stations, een en ander onder dezelfde voorwaarden als in onderdeel a genoemd.",
+   "path": [
+    "§ 2. Algemene bepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-13",
+   "title": "Artikel 13",
+   "number": "13",
+   "text": "1. De machtiginghouder is verplicht de Directeur onverwijld schriftelijk in kennis te stellen van:\nelke wijziging in of vervanging van een zend- en ontvanginrichting; en\n\nelke verandering van het correspondentie-adres.\n\n\n2. Zodra een zend- of ontvanginrichting wordt verwijderd of een schip waarop een zend- of ontvanginrichting aanwezig is, uit de vaart wordt genomen dan wel de zend- of ontvanginrichting of het schip waarop een zodanig inrichting aanwezig is, in andere handen overgaat, is de machtiginghouder respectievelijk de eigenaar van het schip verplicht de Directeur daarvan onverwijld in kennis te stellen.\n\n3. Bij wijziging of vervanging als bedoeld in het eerste lid, onderdeel a, ontvangt de machtiginghouder, tegen betaling van een door de Minister te bepalen vergoeding, een nieuwe bijlage. Deze bijlage treedt in de plaats van de bijlage, bedoeld in artikel 3, zesde lid.\n\n4. De machtiginghouder is verplicht zo spoedig mogelijk na ontvangst van de nieuwe bijlage de oude bijlage te zenden aan de Directeur.\n\n5. Ten aanzien van wijzigingen en vervangingen als bedoeld in het eerste lid, onderdeel a, zijn de artikelen 5 en 6 van overeenkomstige toepassing.",
+   "path": [
+    "§ 3. Overige verplichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-14",
+   "title": "Artikel 14",
+   "number": "14",
+   "text": "De machtiginghouder onderscheidenlijk de gezagvoerder van een schip is verplicht het geheim te bewaren van alle berichten welke door middel van de inrichting te zijner kennis komen, voor zover niet voor hem of een der opvarenden bestemd.",
+   "path": [
+    "§ 3. Overige verplichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-15",
+   "title": "Artikel 15",
+   "number": "15",
+   "text": "1. De machtiginghouder is gehouden de marifoonkanalen te gebruiken overeenkomstig de in bijlage 2 behorend bij dit landsbesluit gegeven bestemming.\n\n2. Indien de machtiginghouder toestemming is verleend de marifoon te gebruiken op andere marifoonkanalen dan die welke zijn genoemd in bijlage 2 bij dit landsbesluit mag de machtiginghouder deze kanalen uitsluitend gebruiken voor radiocommunicatie met gebruikers van marifonen die bevoegd zijn met de machtiginghouder op deze kanalen radioverbindingen te maken.\n\n3. Elk ander gebruik van de marifoonkanalen dan ten behoeve van de communicatie met en tussen schepen is verboden.\n\n4. De marifoon wordt bediend door een certificaathouder.\n\n5. Het vermogen van de marifoon bedraagt ten hoogste 25 watt.\n\n6. De uitvoering van de marifoon moet zodanig zijn dat het vermogen verlaagd kan worden tot 1 watt.",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-16",
+   "title": "Artikel 16",
+   "number": "16",
+   "text": "De machtiginghouder mag de marifoon tijdelijk aanwezig hebben op een andere plaats dan in de beschikking staat aangegeven, mits de machtiginghouder passende maatregelen treft ter voorkoming van het gebruik van de marifoon.\nII. Draagbare maritieme VHF-radiocommunicatie-apparatuur",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-17",
+   "title": "Artikel 17",
+   "number": "17",
+   "text": "Een portofoon mag alleen worden gebruikt voor uitwisseling van nautische informatie met en tussen schepen.",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-18",
+   "title": "Artikel 18",
+   "number": "18",
+   "text": "De bediening van een portofoon mag ook geschieden door de houder van een beperkt certificaat maritieme radiocommunicatie of een certificaat VHF marifonie.\nIII. Maritieme MF- en HF-radiocommunicatie",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-19",
+   "title": "Artikel 19",
+   "number": "19",
+   "text": "Alle uitzendingen van een scheepsstation worden onmiddellijk gestaakt zodra een kuststation of een  kustwachtpost dit verzoekt.",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-20",
+   "title": "Artikel 20",
+   "number": "20",
+   "text": "De machtiginghouder mag uitsluitend gebruik maken van de kanalen, de frequenties, het zendvermogen en klasse van uitzending zoals staat aangegeven op het bewijs van goedkeuring.",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-21",
+   "title": "Artikel 21",
+   "number": "21",
+   "text": "Het is, behoudens in door de Minister te bepalen gevallen, verboden een scheepsstation te gebruiken buiten de toegestane frequenties die zijn aangegeven in de bij dit landsbesluit behorende bijlage 2, alsmede indien het scheepsstation storing veroorzaakt.\nIV. Kuststation en beperkt kuststation",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-22",
+   "title": "Artikel 22",
+   "number": "22",
+   "text": "De machtiginghouder mag een kuststation of beperkt kuststation uitsluitend gebruiken voor radiocommunicatie met opvarenden van schepen binnen het op de machtiging aangegeven werkingsgebied, dan wel voor radiocommunicatie met opvarenden van schepen toebehorend aan of varend in opdracht van de machtiginghouder.\n\nDe machtiginghouder is mede bevoegd radioverbindingen tot stand te brengen met opvarenden van schepen voor:\nhet aannemen en bevestigen van bestellingen inzake de bevoorrading van schepen;\n\nalgemeen gespreksverkeer.\n\n\nHet is verboden radioverbindingen tot stand te brengen tussen (beperkte) kuststations met de daarbij behorende ontvanginrichtingen behoudens ontheffing van de Minister.\n\nElk ander gebruik van de kuststations is verboden.\n\nV. Scheepssatellietstations",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-23",
+   "title": "Artikel 23",
+   "number": "23",
+   "text": "De machtiginghouder is uitsluitend bevoegd het scheepssatellietstation te gebruiken voor nood-, spoed- en veiligheidsverkeer en algemeen communicatieverkeer door middel van een satellietsysteem.",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-24",
+   "title": "Artikel 24",
+   "number": "24",
+   "text": "1. Voor zover de afwikkeling van het berichtenverkeer geschiedt door middel van een satellietsysteem, worden de door de organisatie die het satellietsysteem beheert voorgeschreven procedures in acht genomen.\n\n2. De voorgeschreven procedures worden als bijlage bij de machtiging verstrekt.",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-25",
+   "title": "Artikel 25",
+   "number": "25",
+   "text": "Behoudens voor zover het scheepssatellietstation wordt gebruikt voor nood-, spoed- en veiligheidsverkeer, mag de bediening ervan ook geschieden door degenen die niet in het bezit zijn van een algemeen certificaat maritieme radiocommunicatie.\nVI. Zend- en ontvanginrichtingen ten behoeve van het nautisch onderwijs",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-26",
+   "title": "Artikel 26",
+   "number": "26",
+   "text": "1. De machtiginghouder mag een zendinrichting uitsluitend gebruiken ten behoeve van het verkrijgen van praktische ervaring met het tot stand brengen van radioverbindingen door cursisten.\n\n2. Het is de machtiginghouder verboden andere radioverbindingen tot stand te brengen dan met gebruikers van zendinrichtingen van andere nautische onderwijsinstellingen.\n\n3. In afwijking van het bepaalde in het tweede lid is radiocommunicatie met een kuststation, een beperkt kuststation of enig ander maritiem station geoorloofd met toestemming van dat station.",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-27",
+   "title": "Artikel 27",
+   "number": "27",
+   "text": "1. De machtiginghouder is slechts bevoegd de zendinrichting te gebruiken op de maritieme frequenties, genoemd in het radioreglement ten behoeve van UHF-, VHF-, MF- en HF- radiocommunicatie met inbegrip van DSC en DPT.\n\n2. De machtiginghouder mag de zendinrichting slechts doen gebruiken door daartoe door hem aangewezen docenten die in het bezit zijn van een geldig algemeen certificaat voor maritieme radiocommunicatie als bedoeld in artikel 55 van het radioreglement. Mits onder toezicht van deze docenten, mogen de zendinrichtingen tevens door cursisten worden gebruikt.",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-28",
+   "title": "Artikel 28",
+   "number": "28",
+   "text": "1. Gebruik van een zendinrichting buiten de lesuren is verboden.\n\n2. De machtiginghouder dient passende maatregelen te treffen ter voorkoming van onbevoegd gebruik van de zendinrichting.",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-29",
+   "title": "Artikel 29",
+   "number": "29",
+   "text": "De MF/HF zendinrichting dient zodanig te zijn ingericht dat:\nhet hoogfrequent uitgangsvermogen de volgende waarden niet mag overschrijden:\n\n\n1o. enkelzijband telefonie: 100 Watt;\n2o. telegrafie/telex/DSC/DPT: 100 Watt.\nde uitzending van het telefonie-alarm is geblokkeerd en  uitsluitend in de audio-test-mode mag plaatsvinden;\n\nde uitzending van DSC-berichten, anders dan in de categorie \"routine\" niet mogelijk is.\nHet zender-uitgangsvermogen dient te worden gereduceerd tot het minimum vermogen noodzakelijk voor de totstandkoming en instandhouding van de gewenste verbinding.\n\nHet zendvermogen voor zenders werkende in de VHF marifonie band werkende in de frequenties zoals genoemd in bijlage 2 bedraagt ten hoogste 25 watt.\n\nDe in het derde lid bedoelde zenders dienen zodanig uitgevoerd te zijn dat het uitgangsvermogen verlaagd kan worden tot 1 watt.",
+   "path": [
+    "§ 4. Bijzondere voorschriften"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-30",
+   "title": "Artikel 30",
+   "number": "30",
+   "text": "Ter verkrijging van een algemeen certificaat maritieme radiocommunicatie, beperkt certificaat maritieme radiocommunicatie of een certificaat VHF marifonie, voor de bediening van zendinrichtingen ten behoeve van de scheepvaart, kan de Minister categorieën van examens vaststellen naargelang de aard van de bevoegdheden die aan het desbetreffende certificaat van bediening zullen zijn verbonden. Examens voor de eerste en tweede klasse radio elektronische certificaten als bedoeld in onderscheidenlijk de artikelen 3890 B en 3890 C van het radioreglement worden niet in de Nederlandse Antillen afgenomen.",
+   "path": [
+    "§ 5. Examens"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-31",
+   "title": "Artikel 31",
+   "number": "31",
+   "text": "1. Een examen wordt afgenomen door een bij landsbesluit in te stellen commissie.\n\n2. Een in het eerste lid bedoeld examen kan bestaan uit een onderzoek naar radio-technische kennis, vaardigheid met betrekking tot het gebruik van de zendinrichting, kennis van de bij of krachtens dit besluit gegevens regels en van de aan de machtiging verbonden voorschriften alsmede uit een onderzoek naar specifieke kennis ten behoeve van de maritieme radiocommunicatie, waaronder het GMDSS.\n\n3. Door of vanwege de Minister kan aan daartoe in aanmerking komende personen geheel of gedeeltelijk ontheffing van het examen worden verleend indien op een andere door de Minister te bepalen wijze aan de exameneisen is voldaan.\n\n4. De Minister kan nadere regels vaststellen met betrekking tot de aan te wijzen instanties als bedoeld in het eerste lid, de exameneisen en de wijze waarop het examen wordt afgelegd.\n\n5. Het examen wordt afgenomen in de Nederlandse taal. Desgewenst kan het examen in de Engelse- of Papiamentse taal worden afgenomen.\n\n6. De vergoedingen met betrekking tot de toelating tot een examen dan wel een onderdeel daarvan alsmede met betrekking tot een geheel of gedeeltelijke ontheffing van het examen bedoeld in artikel 31, onderdeel a, van de landsverordening, dienen voorafgaande aan het examen respectievelijk de ontheffing te worden voldaan.\n\n7. Alvorens het certificaat in ontvangst te nemen legt de houder in handen van de Directeur of de voorzitter van de examencommissie de eed of gelofte van geheimhouding af, die is opgenomen in de bij dit landsbesluit behorende bijlage 3.\n\n8. Het certificaat geeft aan tot welke zendinrichting de houder bevoegd is. Het model voor dit certificaat wordt vastgesteld door de Minister.",
+   "path": [
+    "§ 5. Examens"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-32",
+   "title": "Artikel 32",
+   "number": "32",
+   "text": "Het is een strafbaar feit als bedoeld in artikel 35, vierde lid, van de landsverordening om een verbod als omschreven in de artikelen 4, 15, derde lid, 21, 22, derde en vierde lid, 26, tweede lid, en 28, eerste lid, te overtreden.",
+   "path": [
+    "§ 6. Strafbepaling"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-33",
+   "title": "Artikel 33",
+   "number": "33",
+   "text": "Het Landsbesluit radiotelefonie Pleziervaartuigen (P.B. 1966, no. 127) wordt ingetrokken.",
+   "path": [
+    "§ 9. Overgangs- en slotbepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-34",
+   "title": "Artikel 34",
+   "number": "34",
+   "text": "Dit besluit treedt in werking met ingang van een bij landsbesluit te bepalen tijdstip dat voor regels inzake het algemeen certificaat maritieme radiocommunicatie, bedoeld in de artikelen 30 en 31 verschillend kan worden gesteld.",
+   "path": [
+    "§ 9. Overgangs- en slotbepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144112-1-35",
+   "title": "Artikel 35",
+   "number": "35",
+   "text": "Dit besluit kan worden aangehaald als: Landsbesluit telecommunicatie scheepvaart.\n\n\nBijlage 1 behorende bij het Landsbesluit van de 14de oktober 1999 ter uitvoering van de artikelen 13 tot en met 16, 19, 31 en 33 van de Landsverordening op de telecommunicatievoorzieningen (P.B. 1995, no. 196) (Landsbesluit telecommunicatie scheepvaart).\n\n§1. Radiotelefonie\nAanroepprocedure radio maritiem verkeer/openbaar verkeer(*1):\nde roepnaam of andere identificatie van het op te roepen station (maximaal 3x)\n\nthis is (of Delta Echo)\n\nde roepnaam of andere identificatie van het roepende station (maximaal 3x)\n\n§2. Radiotelegrafie\nAanroepprocedure nautisch verkeer/openbaar verkeer(*1):\nde roepnaam van het op te roepen station (maximaal 3x)\n\nhet woord DE\n\nde roepnaam van het roepende station (maximaal 3x)\n\nde letter K\n\nBovenstaande aanroep mag tweemaal gezonden worden met een tussenruimte van minimaal een minuut. De aanroep mag daarna niet binnen drie minuten worden herhaald.\n§3. Nood-, spoed- en veiligheidsverkeer\n1.Noodverkeer\nAlgemeen:\nDe noodoproep heeft absolute voorrang boven alle andere uitzendingen.\n\nAlle stations die een noodoproep ontvangen dienen onmiddellijk alle uitzendingen te staken welke het noodverkeer kunnen hinderen en te luisteren op de frequentie waarop de noodoproep werd uitgezonden.\n\nReçu zal niet worden gegeven voordat het noodbericht dat volgt is uitgezonden.\n\nAlleen de gezagvoerder is bevoegd bevel te geven tot het gebruik van de noodoproep en het noodbericht.\n\nNoodseinen:\nIn het radio maritiem verkeer wordt van de volgende noodsein gebruik gemaakt:\nradiotelefonie: M A Y D A Y (3x), uitgesproken in het frans als M'AIDER.\n\nradiotelegrafie: S O S\n\nradiotelex: geen noodsein voor alerting.\n\nDSC: \"Distress\" optie selecteren.\n\nINMARSAT terminal:\ntelex: SOS\n\ntelefoon: M A Y D A Y\n\nDit geeft aan dat een schip, luchtvaartuig of ander middel van vervoer in ernstig en dreigend gevaar verkeert en onmiddellijk hulp nodig heeft.\nDe radiotelefonie noodprocedure bestaat uit:\nhet alarmsein (wanneer mogelijk)\n\nde noodoproep\n\nhet noodbericht\n\nhet noodverkeer\n\neinde noodverkeer\n\nDe radiotelegrafie noodprocedure bestaat uit:\nhet alarmsein\n\nde noodoproep (indien mogelijk gevolgd door twee minuten tussenruimte, waarna nogmaals de noodoproep volgt)\n\nhet noodbericht\n\ntwee peilstrepen van tien tot vijftien seconden elk\n\nde roepnaam van het in nood verkerende station\n\nAlarmsein:\nHet alarmsein bestaat uit twee, elkaar voortdurend afwisselende audio frequente tonen van 1300 en 2200 Hz. Het alarmsein wordt minimaal 30 seconden tot maximaal 1 miniuut uitgezonden.\nNoodoproep (radiotelefonie):\nM A Y D A Y (3x)\n\nthis is (of Delta Echo)\n\nroepnaam of andere identificatie van het station (3x)\n\nNoodoproep (radiotelegrafie):\nS O S (3x)\n\nD E\n\nroepnaam van het station (3x)\n\nNoodbericht (radiotelefonie):\nM A Y D A Y\n\nde naam of andere identificatie van het in nood verkerende station\n\npositie\n\naard ongeval en aard gevraagde hulp\n\noverige mededelingen die de hulpverlening kunnen bespoedigen\n\nNoodbericht (radiotelegrafie):\nS O S\n\nde naam of andere identificatie van het in nood verkerende station\n\npositie\n\naard van het ongeluk en aard van de gevraagde hulp\n\noverige mededelingen die de hulpverlening kunnen bespoedigen\n\nBevestiging van ontvangst (reçu)\nSchepen die een noodbericht ontvangen van een ander station dat zich in de nabijheid be-vindt, moeten onmiddellijk reçu geven.\n\nIn gebieden waar betrouwbare verbindingen met één of meerdere kuststations mogelijk zijn, zullen schepen enige tijd moeten wachten teneinde een kuststation eerst in de gelegenheid te stellen reçu te geven.\n\nReçu (radiotelefonie):\nM A Y D A Y\n\nde roepnaam of andere identificatie van het station dat het noodbericht uitzond (3x)\n\nthis is (of Delta Echo)\n\nde roepnaam of andere identificatie van het station dat het reçu geeft (3x)\n\nreceived (of Romeo Romeo Romeo)\n\nM A Y D A Y\n\nReçu (radiotelegrafie):\nS O S\n\nde roepnaam van het station dat het noodbericht uitzond (3x)\n\nD E\n\nde roepnaam van het station dat het recu geeft (3x)\n\nR R R\n\nS O S\n\nAanvullend reçu:\nnaam van het schip\n\npositie\n\nsnelheid waarmee het zich naar het in nood verkerend schip begeeft\n\nvermoedelijke tijd van aankomst\n\nIeder station in de nabijheid van het in nood verkerend station mag - indien nodig - een ander station het zwijgen opleggen:\nRadiotelefonie:\n-SILENCE DISTRESS gevolgd door de eigen roepnaam\nRadiotelegrafie:\n-QRT DISTRESS gevolgd door de eigen roepnaam\nDoor het in nood verkerende station of door het station dat de leiding van het noodverkeer heeft zal voor dit doel gebruikt worden:\nRadiotelefonie:\n-SILENCE MADAY gevolgd door de eigen roepnaam\nRadiotelegrafie:\n-QRT SOS\nElk station dat kennis heeft van noodverkeer en zelf het station in nood niet kan assisteren zal het noodverkeer volgen totdat hulpverlening gegarandeerd is.\nTotdat het bericht ontvangen is dat normaal werken kan worden hervat, is het alle stations die kennis hebben van het noodverkeer en hieraan niet deelnemen verboden te zenden op de frequenties waarop het noodverkeer plaatsvindt.\nWanneer het noodverkeer op een frequentie geëindigd is zal het schip dat de leiding van dit noodverkeer heeft gehad, op deze frequentie de volgende, aan allen gerichte mededeling uitzenden, aangevende dat de normale werkzaamheden mogen worden hervat:\nRadiotelefonie:\nM A Y D A Y\n\nhello all stations (3x)\n\nthis is (of Delta Echo)\n\nde roepnaam of andere identificatie van het station dat het bericht uitzendt\n\nde tijd van aanbieding van het bericht\n\nde naam en roepnaam van het station dat in nood verkeerde\n\nSILENCE FINI\n\nRadiotelegrafie:\nS O S\n\nC Q (3x)\n\nD E\n\nde roepnaam van het station dat het bericht uitzendt\n\nde tijd van aanbieding van het bericht\n\nde naam en roepnaam van het station dat in nood verkeerde\n\nQ U M\n\nWanneer het noodverkeer op een frequentie nog gaande is doch het niet langer noodzakelijk wordt geacht een absoluut stilzwijgen te handhaven zal het schip dat de leiding van het noodverkeer heeft, op deze frequentie de volgende aan allen gerichte mededeling uitzenden, aangevende dat op deze frequentie beperkt verkeer kan worden hervat:\nRadiotelefonie:\nM A Y D A Y\n\nhello all stations (3x)\n\nthis is (of Delta Echo)\n\nde roepnaam of andere identificatie van het station dat het bericht uitzendt\n\nde tijd van aanbieding van het bericht\n\nde naam en roepnaam van het station dat in nood verkeert\n\nPRUDENCE\n\nRadiotelegrafie:\nS O S\n\nC Q (3x)\n\nD E\n\nde roepnaam van het station dat het bericht uitzendt\n\nde tijd van aanbieding van het bericht\n\nde naam en roepnaam van het station dat in nood verkeert\n\nQ U Z\n\nEen scheepsstation of een kuststation dat bemerkt dat een station in nood verkeert, zal in een van de volgende gevallen een noodbericht heruitzenden:\nwanneer het station dat in nood verkeert zelf niet in gelegenheid is een noodbericht uit te zenden;\n\nwanneer de gezagvoerder van een schip, luchtvaartuig of ander middel van vervoer dat zelf niet in nood verkeer, of de verantwoordelijke persoon van het kuststation besluit dat meer hulpverlening noodzakelijk is;\n\nwanneer een station, dat zelf niet in de gelegenheid is hulp te verlenen, een noodbericht heeft gehoord waarvan de ontvangst niet door andere stations is bevestigd.\n\nDe heruitzending van het noodbericht wordt altijd voorafgegaan door de volgende oproep:\nRadiotelefonie:\nM A Y D A Y  R E L A Y  (3X)\n\nthis is (of Delta Echo)\n\nde roepnaam of andere identificatie van het station dat het bericht uitzendt (3x)\n\nRadiotelegrafie:\nDDD  SOS   SOS  SOS  DDD\n\nDE\n\nde roepnaam van het station dat het bericht uitzendt (3x)\nSpoedverkeer\n\n\nAlgemeen:\nHet spoedsein heeft absolute voorrang boven alle andere uitzendingen, uitgezonderd het noodverkeer\n\nStations welke een spoedsein ontvangen dienen ten minste drie minuten uit te luisteren. Indien na afloop hiervan geen spoedbericht is gehoord, zullen zij van de ontvangst van het spoedsein, indien mogelijk, mededeling doen aan een kuststation.\n\nAlleen de gezagvoerder is bevoegd bevel te geven tot het gebruik van het spoedsein.\n\nSpoedseinen:\nradiotelefonie:\n-PAN PAN (3x), uitgesproken in het frans als \"panne\"\nradiotelegrafie:\n-XXX XXX XXX\nradiotelex:\n-URG+ in het automatisch radiotelex verkeer\nDSC/INMARSAT SATCOM:\n-selecteer \"URGENT PRIORITY\"\nDit geeft aan dat het station een zeer dringend bericht zal overbrengen betreffende de veiligheid van een schip, een luchtvaartuig of ander middel van vervoer of de veiligheid van een persoon.\nHet spoedsein mag voorafgegaan worden door het alarmsein uitsluitend in geval van \"Man over boord\" indien de hulp van andere schepen is gewenst en deze hulp niet voldoende kan worden verkregen met gebruik van het spoedsein alleen.\nHet spoedsein en spoedbericht dienen te worden uitgezonden op een of meerdere internationale noodfrequenties.\nHet spoedbericht dient echter op een werkfrequentie uitgezonden te worden in geval van:\neen lang bericht of een radiomedisch advies;\n\nherhaling van een spoedbericht indien men zich in een gebied van druk radioverkeer bevindt.\n\nEen aanduiding dienaangaande dient aan het einde van de oproep te worden vermeld.\n3.Veiligheidsverkeer\nAlgemeen:\nVeiligheidsverkeer dient te worden voorafgegaan door het veiligheidssein\n\nStations welke het veiligheidssein ontvangen zullen het veiligheidsbericht uitluisteren tenzij dit bericht niet of niet meer voor hen van belang is.\n\nHet veiligheidssein is:\nradiotelefonie:\n-SÉCURITÉ (3X) uitgesproken in het frans als SÉCURITÉ\nradiotelegrafie:\n-TTT TTT TTT\nradiotelex:\n-na verkregen verbinding het commando \"URG+\"\nDSC/INMARSAT SATCOM:\n-selecteer de SAFTY PRIORITY\nHet veiligheidssein geeft aan dat het station een bericht zal overbrengen waarvan de inhoud een belangrijke waarschuwing bevat ter zake van de meteorologische omstandigheden en/of navigatie.\nHet veiligheidssein en de oproep dienen uitgezonden te worden op een of meerdere internationale noodfrequenties.\nHet veiligheidsbericht dient echter uitgezonden te worden:\ndoor kuststations op een werkfrequentie van het station:\n\ndoor scheepsstations op een frequentie voor schip-tot-schip-verkeer.\n\nIn de oproep wordt de desbetreffende frequentie vermeld.\n\n\nBijlage 2 behorende bij het Landsbesluit van de 14de oktober 1999 ter uitvoering van de artikelen 13 tot en met 16, 19, 31 en 33 van de Landsverordening op de telecommunicatievoorzieningen (P.B. 1995, no. 196) (Landsbesluit telecommunicatie scheepvaart).\n\nOVERZICHT KANALEN/FREQUENTIES EN HUN BESTEMMINGEN\nZendfrequenties in MHz\nKanalen\tSchip\tWal\tBestemming Nederlandse Antillen\n\t60\t156.025\t160.625\tWerkkanaal\n01\t156.050\t160.650\tWerkkanaal\n\t61\t156.075 \t160.675\tWerkkanaal\n02\t156.100\t160.700\tWerkkanaal\n\t62\t156.125\t160.725\tWerkkanaal\n03\t156.150\t160.750\tWerkkanaal\n\t63\t156.175\t160.775\tWerkkanaal\n04\t156.200\t160.800\tWerkkanaal\n\t64\t156.225\t160.825\tWerkkanaal\n05\t156.250\t160.850\tWerkkanaal\n\t65\t156.275\t160.875\tWerkkanaal\n06\t156.300\t156.300\tOpsporing, redding en bestrijding,\n\t\t\t\tschip tot schip verkeer\n\t66\t156.325\t160.925\tWerkkanaal\n07\t156.350\t160.950\tWerkkanaal\n\t67\t156.375\t156.375\tWerkkanaal\n08\t156.400\t156.400\tSchip tot schip verkeer\n\t68\t156.425\t156.425\tWerkkanaal\n09\t156.450\t156.450\tWerkkanaal\n\t69\t156.475\t156.475\tMarinakanaal\n10\t156.500\t156.500\tWerkkanaal\n\t70\t156.525\t156.525\tDigital selcal nood- en veiligheid\n11\t156.550\t156.550\tWerkkanaal\n\t71\t156.575\t156.575\tWerkkanaal\n12\t156.600\t156.600\tHavenoperaties\n\t72\t156.625\t156.625\tSchip tot schip verkeer\n13\t156.650\t156.650\tWerkkanaal, havenoperaties\n\t73\t156.675\t156.675\tWerkkanaal\n14\t156.700\t156.700\tVerkeersbegeleiding\n\t74\t156.725\t156.725\tWerkkanaal, verkeersbegeleiding\n15\t156.750\t156.750\tMarinakanaal, havenoperaties, werkkanaal\n\t75\t156.775\t156.775\tBeschermband\n16\t156.800\t156.800\tNood, spoed, veiligheid en aanroepkanaal\n\t76\t156.825\t156.825\tBeschermband\n17\t156.850\t156.850\tWerkkanaal, havenverkeer\n\t77\t156.875\t156.875\tWerkkanaal\n18\t156.900\t161.500\tHavenoperaties, werkkanaal\n\t78\t156.925\t161.525\tWerkkanaal\n19\t156.950\t161.550\tWerkkanaal, marinakanaal\n\t79\t156.975\t161.575\tMarinakanaal\n20\t157.000\t161.600\tMarinakanaal\n\t80\t157.025\t161.625\tWerkkanaal, marinakanaal\n21\t157.050\t161.650\tMarinakanaal\n\t81\t157.075\t161.675\tMarinakanaal\n22\t157.100\t161.700\tMarinakanaal\n\t82\t157.125\t161.725\tWerkkanaal, marinakanaal\n23\t157.150\t161.750\tOpenbaar verkeer, werkkanaal\n\t83\t157.175\t161.775\tOpenbaar verkeer, werkkanaal\n24\t157.200\t161.800\tOpenbaar verkeer, werkkanaal\n\t84\t157.225\t161.825\tOpenbaar verkeer\n25\t157.250\t161.850\tOpenbaar verkeer, werkkanaal\n\t85\t157.275\t161.875\tOpenbaar verkeer\n26\t157.300\t161.900\tOpenbaar verkeer\n\t86\t157.325\t161.925\tOpenbaar verkeer\n27\t157.350\t161.950\tOpenbaar verkeer\n\t87\t157.375\t161.975\tOpenbaar verkeer\n28\t157.400\t162.000\tOpenbaar verkeer, werkkanaal\n\t88\t157.425\t162.025\tOpenbaar verkeer, werkkanaal\nOnder bovengenoemde bestemmingen wordt verstaan:\nBeschermband: beschermband van kanaal 16 waarop in overkeer [bedoeld zal zijn: radioverkeer] in principe niet is toegestaan;\n\nDigitaal selcal nood- en veiligheid: radioverkeer in het kader van het oproepen van het nood- en veiligheidssysteem door middel van digitaal selectieve oproep;\n\nHavenoperaties: radioverkeer inzake het geven van mededelingen aan en het ontvangen van havenautoriteiten met betrekking tot de veiligheid van scheepsbewegingen;\n\nMarinakanaal: kanaal ten behoeve van communicatie inzake jachthavenbeheer;\n\nNoodverkeer: radioverkeer in het kader van hulpverlening in verband met ernstig en dreigend gevaar voor een schip of personen waarbij onmiddellijk hulp wordt verlangd;\n\nOpenbaar verkeer: radioverkeer tussen schepen en kuststations in het kader van de openbare telegraaf- en telefoondienst;\n\nOpsporing, redding en bestrijding: radioverkeer betreffende het leiden en uitvoeren van opsporings- en reddingsacties, alsmede het bestrijden van verontreinigingen van het wateroppervlakte;\n\nSchip-tot-schipverkeer: radioverkeer tussen personen aan boord van de schepen onderling betreffende de veiligheid van een schip of personen;\n\nSpoedverkeer:\tdringend radioverkeer betreffende de veiligheid van een schip, luchtvaartuig of ander vervoermiddel, dan wel van een persoon;\n\nVerkeersbegeleiding: radioverkeer ten behoeve van het geven van mededelingen aan en het ontvangen van aanwijzingen ten behoeve van de afwikkeling van radioverkeer met uitzondering van sociaal verkeer;\n\nVeiligheidsverkeer: radioverkeer houdende belangrijke waarschuwingen betreffende de navigatie of meteorologische zaken;\n\nWerkkanaal: kanaal ten behoeve van de afwikkeling van radioverkeer met uitzondering van sociaal verkeer.\n\n\n\nBijlage 3 behorende bij het Landsbesluit van de 14de oktober 1999 ter uitvoering van de artikelen 13 tot en met 16, 19, 31 en 33 van de Landsverordening op de telecommunicatievoorzieningen (P.B. 1995, no. 196) (Landsbesluit telecommunicatie scheepvaart).\n\nDe EED of GELOFTE:\nIk,......................., geboren de.............. te.............. zweer/beloof, dat ik de berichten, welke mij bij de uitvoering van de mij opgedragen werkzaamheden terzake van de maritieme telecommunicatie ter kennis komen, aan niemand, wie het ook zijn moge, zal openbaren, dan aan de bevoegde autoriteit aan wie ik volgens wettelijke regelingen verplicht ben zulks te doen. En dat ik alle overtredingen van wettelijke regelingen in de Nederlandse Antillen geldig en van de wettelijke internationale voorschriften met betrekking tot de verreberichtgeving, alsmede van de voorwaarden, waaronder de machtiging aan de eigenaar van het vaartuig is verleend die mij ter kennis komen naar waarheid aan de bevoegde autoriteiten zal rapporteren.\nZo waarlijk helpe mij God Almachtig / Dat beloof ik.\nDeze eed is door mij...................in mijn functie van........... afgenomen heden, de..............\n________________________________\nVoor het Bureau Telecommunicatie,\n____________________\nDe certificaathouder,",
+   "path": [
+    "§ 9. Overgangs- en slotbepalingen"
+   ]
+  }
+ ]
+}

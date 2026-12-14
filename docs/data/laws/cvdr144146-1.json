@@ -1,0 +1,91 @@
+{
+ "law_info": {
+  "name": "Landsbesluit elektronische handtekeningen, certificaten en certificatiedienstverleners",
+  "official_title": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN, van de 19de juni 2001 ter uitvoering van artikel 7, derde lid, van de Landsverordening overeenkomsten langs elektronische weg (P.B. 2000, no. 168) strekkende tot het stellen van eisen aan elektronische handtekeningen, certificatiedienstverleners en door hen af te geven certificaten",
+  "slug": "cvdr144146-1",
+  "citation": "Archief · CVDR144146_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR144146/1",
+  "archive": true,
+  "subject": "bestuur en recht",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "220be3603f9dc3b34ffddd5303eed1ce85c926b5f36374184ca808a08e83cecb",
+  "article_count": 8,
+  "category": "Bestuur en recht"
+ },
+ "articles": [
+  {
+   "id": "cvdr144146-1-1",
+   "title": "Artikel 1",
+   "number": "1",
+   "text": "Aan een elektronische handtekening worden de volgende eisen gesteld:\nzij is uniek en met uitsluiting van anderen verbonden aan de persoon die zich ervan bedient;\n\nzij kan te allen tijde worden geverifieerd;\n\nzeggenschap erover berust met uitsluiting van anderen bij de persoon die zich ervan bedient;\n\nzij is zodanig aan elektronische gegevens gekoppeld dat indien deze gegevens worden gewijzigd, de elektronische handtekening ongeldig wordt.",
+   "path": [
+    "§ 1. Elektronische handtekening"
+   ]
+  },
+  {
+   "id": "cvdr144146-1-2",
+   "title": "Artikel 2",
+   "number": "2",
+   "text": "1. Voor het aanmaken van elektronische handtekeningen worden de volgende veilige middelen geëist:\nGewaarborgd is ten minste dat via passende technieken en procedures:\nde gegevens voor het aanmaken van handtekeningen in de praktijk slechts één keer kunnen voorkomen en de vertrouwelijkheid daarvan redelijkerwijs gegarandeerd is;\n\nde gegevens voor het aanmaken van handtekeningen, met redelijke zekerheid, niet kunnen worden afgeleid en dat de handtekening beschermd is tegen vervalsing met de thans beschikbare technieken;\n\nde gegevens voor het aanmaken van handtekeningen door de legitieme ondertekenaar op betrouwbare wijze kunnen worden beschermd tegen gebruik door anderen.\n\n\nDe te ondertekenen gegevens mogen niet worden gewijzigd en niet mag worden belet dat deze gegevens vóór de ondertekening aan de ondertekenaar worden voorgelegd.\n\n\n2. Voordat tot de aanmaak van een elektronische handtekening wordt overgegaan, wordt de ondertekenaar adequaat voorgelicht over de risico’s die aan de gekozen techniek zijn verbonden, zulks mede in vergelijking tot andere technieken.",
+   "path": [
+    "§ 1. Elektronische handtekening"
+   ]
+  },
+  {
+   "id": "cvdr144146-1-3",
+   "title": "Artikel 3",
+   "number": "3",
+   "text": "Tijdens het proces voor het verifiëren van elektronische handtekeningen worden met het oog op de veiligheid met redelijke zekerheid gewaarborgd dat:\nde voor het verifiëren van een handtekening gebruikte gegevens overeenstemmen met de gegevens die de verifieerde te zien krijgt;\n\nde handtekening op betrouwbare wijze wordt geverifieerd en het resultaat daarvan correct wordt weergegeven;\n\nde verifieerder, zo nodig, op betrouwbare wijze de inhoud van de ondertekende gegevens kan vaststellen;\n\nde authenticiteit en geldigheid van het certificaat dat bij het verifiëren van de handtekening vereist is, op betrouwbare wijze worden gecontroleerd;\n\nhet resultaat van de verificatie en de identiteit van de ondertekenaar correct worden weergegeven;\n\nhet gebruik van een pseudoniem duidelijk wordt aangegeven;\n\nelke wijziging die invloed heeft op de beveiliging kan worden opgespoord.",
+   "path": [
+    "§ 1. Elektronische handtekening"
+   ]
+  },
+  {
+   "id": "cvdr144146-1-4",
+   "title": "Artikel 4",
+   "number": "4",
+   "text": "1. Onverminderd eisen ter zake van vestiging en uitoefening van een bedrijf in de Nederlandse Antillen mogen certificatiedienstverleners in de Nederlandse Antillen hun diensten slechts aanbieden indien zij als zodanig zijn erkend.\n\n2. De erkenning, bedoeld in het eerste lid, geschiedt door de Minister van Justitie.\n\n3. De erkenning wordt verleend indien wordt voldaan aan de in artikel 5 opgenomen eisen.\n\n4. Een erkenning kan worden doorgehaald op verzoek van de erkende dan wel indien niet lager wordt voldaan aan de in artikel 5 gestelde eisen.\n\n5. en erkenning wordt niet eerder doorgehaald dan na de erkende gedurende een periode van ten hoogste twee weken in staat te hebben gesteld alsnog aan de in artikel 5 gestelde eisen te voldoen.\n\n6. De Minister van Justitie houdt een register bij waarin alle erkenningen en doorhalingen van erkenningen zijn opgenomen. Een ieder heeft kosteloos inzage in het register.",
+   "path": [
+    "§ 2. Certificatiedienstverleners"
+   ]
+  },
+  {
+   "id": "cvdr144146-1-5",
+   "title": "Artikel 5",
+   "number": "5",
+   "text": "Aan certificatiedienstverleners worden de navolgende eisen gesteld:\nzij kunnen aantonen te voldoen aan eisen van betrouwbaarheid ter zake van het aanbieden van certificatiediensten;\n\nzij dragen zorg voor een snelle en veilige dienstverlening zowel bij het afgeven van een certificaat als bij intrekking daarvan;\n\nzij dragen zorg voor de naleving van het in artikel 6 bepaalde;\n\nzij dragen ervoor zorg dat datum en tijdstip van afgifte of intrekking van een certificaat precies kunnen worden vastgesteld;\n\nzij verifiëren met daartoe geschikte middelen en overeenkomstig de wetgeving van het land waar de certificaatdienstverlener is gevestigd, de identiteit en in voorkomend geval de specifieke attributen van de persoon aan wie een certificaat wordt afgegeven;\n\nzij hebben personeel in dienst dat beschikt over deskundige kennis, ervaring en kwalificaties die noodzakelijk zijn voor de aangeboden diensten, met name competentie op het gebied van beheer, alsmede over expertise inzake technologie voor elektronische handtekeningen, en dat bekend is met goede beveiligingsprocedures;\n\nzij passen adequate procedures en processen op het gebied van administratie en beheer toe die voldoen aan algemeen erkende normen;\n\nzij maken gebruik van betrouwbare systemen en producten die beschermd zijn tegen wijziging en die de technische en cryptografische veiligheid garanderen van de processen die zij ondersteunen;\n\nzij nemen maatregelen tegen het vervalsen van certificaten, wanneer de certificatiedienstverlener gegevens voor het aanmaken van handtekeningen genereert, die de vertrouwelijkheid van dat proces garanderen;\n\nzij houden voldoende financiële middelen tot hun beschikking om in overeenstemming met de eisen van het bij of krachtens de Landsverordening overeenkomsten langs elektronische weg te kunnen functioneren, met name met oog op de gevolgen van aansprakelijkheid wegens schade;\n\nzij leggen al dan niet op elektronische wijze gedurende een gepaste periode alle relevante informatie met betrekking tot een certificaat vast, met name om ten behoeve van gerechtelijke procedures de certificatie te kunnen bewijzen;\n\nzij zien af van het opslaan of kopiëren van gegevens voor het aanmaken van elektronische handtekeningen van de personen aan wie de certificatiedienstverlener sleutelbeheersdiensten heeft aangeboden;\n\nzij brengen, alvorens een contractuele verbintenis aan te gaan met een persoon die een certificaat ter ondersteuning van zijn elektronische handtekening wenst, deze met behulp van een duurzaam communicatiemiddel op de hoogte van de exacte voorwaarden voor het gebruik van het certificaat, met inbegrip van eventuele beperkingen inzake dit gebruik, het bestaan van een vrijwillige accreditatie en de procedures voor klachtenbehandeling en geschillenbeslechting. Deze informatie moet schriftelijk en in gemakkelijk te begrijpen taal worden opgesteld; eventueel kan zij langs elektronische weg worden toegezonden. Relevante delen van die informatie dienen op verzoek eveneens te worden meegedeeld aan derden die op het certificaat vertrouwen;\n\nzij maken gebruik van betrouwbare systemen voor de opslag van certificaten in verfieerbare vorm, zodat:\n\nalleen bevoegde personen gegevens kunnen invoeren en wijzigen;\n\nde authenticiteit van de informatie kan worden gecontroleerd;\n\nde certificaten uitsluitend publiekelijk beschikbaar zijn in die gevallen waarvoor de certificaathouder toestemming heeft gegeven; en\n\nelke technische wijziging die de bovengenoemde beveiligingsvoorschriften in gevaar kan brengen, voor de gebruiker duidelijk is.",
+   "path": [
+    "§ 2. Certificatiedienstverleners"
+   ]
+  },
+  {
+   "id": "cvdr144146-1-6",
+   "title": "Artikel 6",
+   "number": "6",
+   "text": "1. Door certificaatdienstverleners af te geven certificaten bevatten de navolgende gegevens:\nde identificatie en het land van vestiging van de afgevende certificatiedienstverlener;\n\nde naam van de ondertekenaar of een als zodanig geïdentificeerd pseudoniem;\n\nruimte voor een specifiek attribuut van de ondertekenaar, dat indien nodig afhankelijk van het doel van het certificaat, kan worden vermeld;\n\ngegevens voor het verifiëren van de handtekening die overeenstemmen met de gegevens voor het aanmaken van de handtekening die onder controle van de houder staan;\n\nhet begin en einde van de geldigheidsduur van het certificaat;\n\nde identiteitscode van het certificaat;\n\nde geavanceerde elektronische handtekening van de afgevende certificatie-dienstverlener;\n\nvoor zover van toepassing: beperkingen betreffende het gebruik van het certificaat, waaronder mogelijke begrenzing van de waarde die is gemoeid met de overeenkomsten waarvoor het certificaat kan worden gebruikt.\n\n\n2. Op een gemotiveerd verzoek van een certificatiedienstverlener kan de Minister hem ter zake van één of meer van de in het eerste lid voorgeschreven vermeldingen ontheffing verlenen. Aan een dergelijke ontheffing kunnen voorwaarden worden verbonden en een zodanig ontheffing kan onder beperkingen worden verleend.",
+   "path": [
+    "§3. Certificaten"
+   ]
+  },
+  {
+   "id": "cvdr144146-1-7",
+   "title": "Artikel 7",
+   "number": "7",
+   "text": "Dit landsbesluit treedt in werking met ingang van de eerste dag van de tweede maand na de datum van uitgifte van het Publicatieblad waarin het wordt geplaatst.",
+   "path": [
+    "§3. Certificaten"
+   ]
+  },
+  {
+   "id": "cvdr144146-1-8",
+   "title": "Artikel 8",
+   "number": "8",
+   "text": "Dit landsbesluit kan worden aangehaald als: Landsbesluit elektronische handtekeningen, certificaten en certificatiedienstverleners.",
+   "path": [
+    "§3. Certificaten"
+   ]
+  }
+ ]
+}

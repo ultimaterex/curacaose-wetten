@@ -8,7 +8,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2371717a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><path d='m4.93 4.93 4.24 4.24'/><path d='m14.83 9.17 4.24-4.24'/><path d='m14.83 14.83 4.24 4.24'/><path d='m9.17 14.83-4.24 4.24'/><circle cx='12' cy='12' r='4'/></svg>">
   
   <!-- Precompiled AOT Tailwind CSS + Custom Typography (Instant FCP, Zero Runtime Tax) -->
-  <link rel="stylesheet" href="style.css?v=5.1">
+  <link rel="stylesheet" href="style.css?v=6.0">
 
   <!-- Lucide Icons (Static UI icons) -->
   <script src="lucide.js"></script>
@@ -72,7 +72,7 @@
 
             <!-- Right Controls -->
       <div class="flex items-center gap-2">
-        <!-- Bulletproof SVG Theme Toggle -->
+        <button class="action" id="mcp-open" aria-haspopup="dialog">AI / MCP</button>
         <button id="theme-toggle" type="button" class="p-2 text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800/80 transition-colors" title="Toggle theme">
           <!-- Sun Icon (Shown in Dark Mode) -->
           <svg class="w-5 h-5 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -174,7 +174,7 @@
               Curaçaose wet- en regelgeving
             </h1>
             <p class="text-zinc-600 dark:text-zinc-400 text-xs sm:text-sm leading-relaxed max-w-xl">
-              Doorzoek geconsolideerde teksten uit het Publicatieblad van Curaçao. De collectie is onvolledig en latere wijzigingen kunnen ontbreken. Controleer altijd de officiële PDF.
+              Doorzoek publicaties van Curaçao en raadpleeg het historisch archief. De collectie is onvolledig. Controleer de officiële bron en latere wijzigingen. <a class="underline" href="#/about">Bekijk de dekking →</a>
             </p>
           </div>
           <div class="absolute -right-8 -bottom-8 opacity-[0.04] text-zinc-900 dark:text-white pointer-events-none">
@@ -185,7 +185,7 @@
         <!-- Quick Stats & Search Suggestions -->
         <div class="space-y-3">
           <h2 class="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
-            Veelgezochte onderwerpen
+            Zoeksuggesties
           </h2>
           <div class="flex flex-wrap gap-2" id="quick-search-tags">
             <button class="px-3 py-1.5 text-xs bg-white dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 rounded-full transition-all duration-150 flex items-center gap-1.5 text-zinc-700 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white shadow-xs active:scale-95" data-search="arbeidsovereenkomst">
@@ -209,15 +209,16 @@
           </div>
         </div>
 
-        <input id="catalog-filter" type="search" placeholder="Filter op titel of publicatienummer…" aria-label="Filter de catalogus">
+        <div class="filterbar"><select id="category" aria-label="Rechtsgebied"><option value="">Alle rechtsgebieden</option></select>
+<select id="version" aria-label="Collectie"><option value="">Alle collecties</option><option value="pb">Publicaties Curaçao</option><option value="archive">Archief 2010</option></select>
+<input id="catalog-filter" type="search" placeholder="Filter op titel of publicatienummer…" aria-label="Filter de catalogus"></div>
         <div class="space-y-4">
           <div class="flex items-center justify-between">
             <h2 class="text-lg font-bold text-zinc-900 dark:text-zinc-100">Alle publicaties</h2>
             <span class="text-xs text-zinc-500 dark:text-zinc-400" id="catalog-count-label"></span>
           </div>
           <div id="home-laws-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <!-- Rendered by app.js with smooth hover lifts -->
-          </div>
+            </div><button class="action" id="more">Meer publicaties</button>
         </div>
 
       </section>
@@ -323,19 +324,18 @@
           </div>
         </div>
 
-        <!-- Zoekresultaten List -->
+        <label class="text-sm"><input type="checkbox" id="archive-search"> Ook historische CVDR-teksten uit 2010 doorzoeken</label> <span id="archive-state" class="text-xs"></span>
         <div id="search-results-list" class="space-y-4">
-          <!-- Rendered search result cards -->
-        </div>
+          </div><button id="more-results" class="action" hidden>Meer resultaten</button>
 
       </section>
 
       <!-- VIEW 4: ABOUT VIEW -->
       <section id="about-view" class="hidden max-w-3xl mx-auto space-y-6 bg-white dark:bg-[#18181b] p-8 rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-xs animate-view-fade">
-        <h1 class="text-2xl font-bold text-zinc-900 dark:text-white">Over Curaçaose Wetten</h1>
+        <h1 class="text-2xl font-bold text-zinc-900 dark:text-white">Over Curaçaose Wetten</h1><div id="coverage">Dekking laden…</div>
         <div class="prose dark:prose-invert text-sm text-zinc-600 dark:text-zinc-300 space-y-4 leading-relaxed">
           <p>
-            Deze onafhankelijke verzameling bevat geconsolideerde teksten (GT) uit het Publicatieblad. Het jaartal en nummer verwijzen naar de gepubliceerde versie. De tekst is automatisch uit de bijlage gehaald. Artikelgrenzen, voetnoten en tabellen kunnen afwijken. Gebruik de PDF bij elke regeling om de oorspronkelijke tekst te controleren.</p>
+            De indeling naar rechtsgebied is automatisch bepaald. Publicaties kunnen naast eerdere versies staan. De lezer toont de oorspronkelijke versie per bron en verwerkt geen wijzigingen in de tekst. Automatische herkenning van koppen, artikelen, tabellen en voetnoten kan fouten bevatten. Bijlagen of toelichtingen kunnen ontbreken. Controleer de officiële bron.</p>
 <p>De zoekopdracht wordt in je browser uitgevoerd. Via de inhoudsopgave kun je een artikel openen en de link delen.</p>
 <p>Voor historische arbeidswetgeving is er ook het <a class="underline" href="https://soaw.info/wettxt/index.htm">SOAW-archief van de Nederlandse Antillen</a>. Volgens de beheerder is dit archief verouderd. Deze teksten vallen buiten de zoekresultaten.</p>
 <p><a class="underline" href="https://github.com/ultimaterex/curacaose-wetten/tree/main/markdown">Download de teksten in Markdown</a></p>
@@ -350,13 +350,28 @@
   </div>
 
 
-  <!-- Toast Notification -->
+  <dialog id="mcp" aria-labelledby="mcp-title">
+<form method="dialog"><button aria-label="Sluiten" style="float:right">✕</button></form>
+<h2 id="mcp-title">Curaçaose Wetten via MCP</h2>
+<p>Gebruik de lokale MCP-server in Claude Desktop, Cursor of een andere MCP-client. Installeer Node.js 20 of hoger en Git. Voeg deze server toe aan je configuratie en herstart de client.</p>
+<pre id="config">{
+  "mcpServers": {
+    "curacaose-wetten": {
+      "command": "npx",
+      "args": ["-y", "github:ultimaterex/curacaose-wetten"]
+    }
+  }
+}</pre>
+<button class="action" id="copy-config">Kopieer configuratie</button>
+<p>Zoek in wetgeving, bekijk de structuur of open een artikel met bronvermelding. De gegevens horen bij de geïnstalleerde versie. Controleer de officiële tekst en latere wijzigingen.</p>
+<a class="underline" href="https://github.com/ultimaterex/curacaose-wetten/tree/main/mcp">Handleiding en tools ↗</a>
+</dialog>
   <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-zinc-900 dark:bg-zinc-800 border border-zinc-800 dark:border-zinc-700 text-zinc-100 text-xs px-4 py-2.5 rounded-xl shadow-2xl flex items-center gap-2">
     <svg class="w-4 h-4 text-emerald-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
     <span id="toast-message">Copied to clipboard</span>
   </div>
 
   <!-- Main JavaScript App with cache buster -->
-  <script src="app.js?v=5.1"></script>
+  <script src="app.js?v=6.0"></script>
 </body>
 </html>

@@ -1,0 +1,40 @@
+{
+ "law_info": {
+  "name": "LANDSVERORDENING van de 13de september 2005 houdende wijziging van de Grondbelastingverordening 1908 (P.B. 1908, no. 27)",
+  "official_title": "LANDSVERORDENING van de 13de september 2005 houdende wijziging van de Grondbelastingverordening 1908 (P.B. 1908, no. 27)",
+  "slug": "cvdr143639-1",
+  "citation": "Archief · CVDR143639_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR143639/1",
+  "archive": true,
+  "subject": "financiën en economie",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "81e5326aedff4d6f3cd740c892d5da63f89b18103bc4534febbf361470cb2186",
+  "article_count": 3,
+  "category": "Belastingen"
+ },
+ "articles": [
+  {
+   "id": "cvdr143639-1-1",
+   "title": "Artikel I",
+   "number": "I",
+   "text": "[wijzigt de Grondbelastingverordening 1908]",
+   "path": []
+  },
+  {
+   "id": "cvdr143639-1-2",
+   "title": "Artikel II",
+   "number": "II",
+   "text": "Op de belastbare waarde van alle eigendommen wordt over het belastingjaar 2002 een reductie van 25% en over het belastingjaar 2003 een reductie van 15% toegepast.",
+   "path": []
+  },
+  {
+   "id": "cvdr143639-1-3",
+   "title": "Artikel III",
+   "number": "III",
+   "text": "Deze landsverordening treedt in werking met ingang van de datum na die van haar afkondiging en werkt terug voor wat betreft artikel I, onder A, B, C, en D voor alle aanslagen die betrekking hebben op het vijfjarige tijdvak 2002 tot en met 2006.",
+   "path": []
+  }
+ ]
+}

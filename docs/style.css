@@ -14,3 +14,28 @@
 #reader-slug-badge{text-transform:none;letter-spacing:normal}
 #search-law-filter{max-width:min(65vw,360px)}
 @media(max-width:670px){header a[href="#/"] span,header a[href*="github"]{display:none}header>div{gap:4px!important}#global-search-input{padding-right:6px}#reader-law-title{overflow-wrap:anywhere}#reader-articles-count{display:none}}
+.action,#category,#version {border:1px solid #8886;border-radius:10px;padding:9px 12px;background:transparent;font-size:13px;font-weight:600;cursor:pointer}
+.action:hover {background:#7388a626}
+.action[hidden]{display:none}
+.action#more,.action#more-results{margin-top:18px}
+.filterbar {display:flex;gap:10px;flex-wrap:wrap}
+.filterbar select{min-width:0;max-width:100%;text-overflow:ellipsis}
+.filterbar input{flex:1 1 240px}
+.dark select option{background:#18181b;color:white}
+.heading,#coverage h2,dialog h2{font-size:18px;font-weight:700;margin:22px 0 10px}
+.heading:not(.depth-0){font-size:15px;font-weight:600}
+.notice{padding:14px;background:#b98b1714;border-left:3px solid #c39d38;line-height:1.65}
+#coverage,dialog{font-size:14px;line-height:1.65}
+#coverage a{text-decoration:underline;text-underline-offset:3px}
+#coverage li{margin:12px 0}
+#coverage summary{cursor:pointer;font-weight:600}
+#coverage details{padding:12px 0;border-bottom:1px solid #8885}
+dialog{margin:auto;padding:24px;max-width:min(94vw,570px);border-radius:18px;color:inherit;background:white}
+.dark dialog{background:#18181b;color:#eee}
+dialog::backdrop{background:#09152cb8}
+dialog h2{margin-top:0}
+dialog pre{background:#8882;overflow:auto;font-size:12px;padding:14px;border-radius:10px;margin:16px 0}
+dialog p{margin:12px 0}
+#reader-toc-links a{white-space:normal}
+#main-content{overflow-wrap:anywhere}
+@media(max-width:670px){#mcp-open{font-size:11px;white-space:nowrap;padding:7px}#category,#version{width:100%}#reader-slug-badge{white-space:normal}#global-search-input{padding-left:28px}}

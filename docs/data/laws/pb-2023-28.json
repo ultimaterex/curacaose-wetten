@@ -5,38 +5,45 @@
   "citation": "P.B. 2023, no. 28 (GT)",
   "source": "https://gobiernu.cw/wp-content/uploads/2023/04/28.-GT-Besluit-origine-certificaat-van-Curacao-1.pdf",
   "article_count": 5,
-  "sha256": "88762374522040c8239f233726a3c7a95806a059a32a4fba7ba04c670b394e7f"
+  "sha256": "88762374522040c8239f233726a3c7a95806a059a32a4fba7ba04c670b394e7f",
+  "category": "Overig",
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  "articles": [
   {
    "id": "pb-2023-28-0",
    "title": "Inleiding",
    "text": "BIJLAGE behorende bij het Landsbesluit van de 8ste maart 2023, no. 23/523, houdende vaststelling van de geconsolideerde tekst van het Besluit origine-certificaat van de Nederlandse Antillen3 Geconsolideerde tekst van het Besluit origine-certificaat van de Nederlandse Antillen (P.B. 1987, no. 109), zoals deze luidt na in overeenstemming te zijn gebracht met de aanwijzingen van de Algemene overgangsregeling wetgeving en bestuur Land Curaçao (A.B. 2010, no. 87, bijlage a). -----",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-28-1",
    "title": "Artikel 1",
    "text": "Een origine-certificaat voor op Curaçao gefabriceerde producten wordt vastgesteld overeenkomstig het in de bijlage van dit landsbesluit opgenomen model, onder de benaming “Certificate of origin of Curaçao”.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-28-2",
    "title": "Artikel 2",
    "text": "Het origine-certificaat kan slechts worden afgegeven wanneer het producten betreft: \na. die geheel op Curaçao zijn voortgebracht; \nb. waarvan de bestanddelen zijn ingevoerd, doch die hier te lande een substantiële bewerking hebben ondergaan. Van een substantiële bewerking is sprake wanneer de lokaal toegevoegde waarde minstens 20% bedraagt van de af-fabrieksprijs; in bijzondere gevallen kan de Minister van Economische Ontwikkeling hiervan afwijken.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-28-3",
    "title": "Artikel 3",
    "text": "Het origine-certificaat wordt op schriftelijk verzoek afgegeven door de Sector-directeur Buitenlandse Economische Samenwerking of een door deze bij beschikking aan te wijzen onder hem ressorterende ambtenaar. Een afschrift van bedoeld certificaat wordt aan de Minister van Economische Ontwikkeling toegezonden.",
-   "page": 2
+   "page": 2,
+   "path": []
   },
   {
    "id": "pb-2023-28-4",
    "title": "Artikel 4",
    "text": "Dit landsbesluit kan worden aangehaald als “Besluit origine-certificaat van Curaçao”. *** 3 P.B. 1987, no. 109. BIJLAGE behorende bij het Landsbesluit h.a.m. van de 21ste augustus 1987 (P.B. 1987, no. 109) (No. 1836/JAZ). CERTIFICATE OF ORIGIN OF CURAÇAO EXPORTER (name, full address, country) Remarks CONSIGNEE (name, full address, country) (optional) TRANSPORT DETAILS (optional) item number marks & numbers number and kind of packages (1); description of goods gross weight(kg) or other measure (litres, cu.m, etc) invoices (optional) Certification of Director of the Foreign Economic Cooperation Division. It is hereby certified on the basis of control carried out, that the declaration by the exporter is correct. Declaration by the exporter. The undersigned hereby declares that the above details and statements are correct; that all these goods were produced in Curaçao and that they comply with the origin requirements specified for these goods. Place and date, signature and stamp. Place, date and signature of authorized signatory.",
-   "page": 2
+   "page": 2,
+   "path": []
   }
  ]
 }

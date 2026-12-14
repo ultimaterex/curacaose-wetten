@@ -1,0 +1,117 @@
+{
+ "law_info": {
+  "name": "Beschikking navigatie- en tele-communicatie-installaties",
+  "official_title": "MINISTERIELE BESCHIKKING MET ALGEMENE WERKING van de 1ste augustus 2007 ter uitvoering van artikel 113 van het Landsbesluit luchtverkeer 2005 (Beschikking navigatie- en telecommunicatie-installaties)",
+  "slug": "cvdr144507-1",
+  "citation": "Archief · CVDR144507_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR144507/1",
+  "archive": true,
+  "subject": "ruimtelijke ordening, verkeer en vervoer",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "432ea40dd928c1243f416334fbc08be671815ddb86535ba135a79c84a294d2ff",
+  "article_count": 14,
+  "category": "Ruimtelijke ordening, verkeer en vervoer"
+ },
+ "articles": [
+  {
+   "id": "cvdr144507-1-1",
+   "title": "Artikel 1",
+   "number": "1",
+   "text": "In deze beschikking wordt verstaan onder:\nADF: een automatische richtingzoeker aan boord van een luchtvaartuig om de richting naar een NDB te bepalen (automatic direction finder);\n\nDME: een installatie die aan boord van een luchtvaartuig de directe afstand bepaalt tussen een luchtvaartuig en een grondbaken (distance measuring equipment);\n\nELT: noodradiobaken met een zendfrequentie van 406 MHz. (emergency locator transmitter);\n\nMinister: Minister van Verkeer en Vervoer;\n\nNDB: een rondomstralend radiobaken op de grond met een vaste antenne (non directional beacon);\n\nradiaal: de richting vanuit een VOR-grondbaken ten opzichte van het magnetisch noorden ter plaatse van het grondbaken;\n\nRNAV: een navigatiesysteem dat luchtvaartuigen in staat stelt een route te volgen tussen twee willekeurige punten, binnen voorgeschreven nauwkeurigheidsgrenzen, zonder dat het nodig is om over specifieke navigatieinstallaties op de grond te vliegen (Area Navigation);\n\nRVSM luchtruim: het luchtruim vanaf FL290 tot en met FL410 waarin een reductie van de verticale separatie van 2000 naar 1000 voet tussen vliegtuigen wordt toegepast (reduced vertical separation minimum);\n\nSSR-transponder: een radarbeantwoordingssysteem met informatie over de identiteit en eventueel de hoogte van het luchtvaartuig (secondary surveillance radar-transponder);\n\nVOR: \teen op de grond geplaatst zendsysteem dat het mogelijk maakt om een vanuit het vliegtuig geselecteerde radiaal te onderscheppen of te volgen door middel van fasevergelijking (very high frequency omnidirectional range).",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-2",
+   "title": "Artikel 2",
+   "number": "2",
+   "text": "1. Voor het uitvoeren van een vlucht in het vluchtinformatiegebied Curaçao is een luchtvaartuig niet zijnde een staatsluchtvaartuig voor zover het betreft:\neen vliegtuig met turbine motoren met een maximaal toegelaten startmassa boven 15.000 kg of met een goedgekeurde configuratie voor meer dan 30 zitplaatsen voor passagiers, of\n\neen vliegtuig met turbine motoren met een maximaal toegelaten startmassa boven 5700 kg of met een goedgekeurde configuratie voor meer dan 19 zitplaatsen voor passagiers, uitgerust met een Airborne Collision Avoidance System van de tweede generatie (ACAS II), dat voldoet aan de eisen gesteld in bijlage 10, boek IV, van het Verdrag inzake de internationale burgerluchtvaart.\n\n\n2. Het eerste lid is voor een in dat lid bedoeld luchtvaartuig niet van toepassing indien de Directie Luchtvaart met betrekking tot dat luchtvaartuig een daartoe strekkende verklaring heeft afgegeven. De verklaring wordt meegevoerd tijdens de vlucht.",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-3",
+   "title": "Artikel 3",
+   "number": "3",
+   "text": "1. Voor het uitvoeren van een IFR-vlucht in het vluchtinformatiegebied Curaçao is een luchtvaartuig uitgerust met:\neen VHF-zend/ontvanginstallatie met kanaalafstanden van 8,33 kHz of 25 kHz, waarmee een voortdurende tweezijdige radioverbinding kan worden onderhouden met de betrokken luchtverkeersdiensten op de daartoe bestemde frequenties zoals gepubliceerd in de luchtvaartgids, en met kanaalafstanden van 8,33 kHz indien IFR-vluchten boven vliegniveau 195 worden uitgevoerd;\n\neen installatie die het mogelijk maakt een VOR te gebruiken, van welke installatie voor het uitvoeren van vluchten op vliegniveau 100 en hoger een dubbele uitvoering nodig is;\n\neen DME;\n\neen ADF;\n\neen SSR-transponder met mode S/ELS, die voldoet aan de eisen, bedoeld in bijlage 10, boek IV (Surveillance Radar and Collision Avoidance Systems) van het Verdrag inzake de internationale burgerluchtvaart; en\n\nindien in door de Minister daartoe aangewezen delen van het luchtruim wordt gevlogen: een SSR-transponder met mode S/EHS, die voldoet aan de eisen, bedoeld in bijlage 10, boek IV (Surveillance Radar and Collision Avoidance Systems) van het Verdrag inzake de internationale burgerluchtvaart.\n\n\n2. Het eerste lid, onderdelen a, b, c en d, is niet van toepassing voor staatsluchtvaartuigen, indien deze beschikken over een UHF-zend/ontvangstinstallatie en beschikken over een systeem met een gelijkwaardig veiligheidsniveau als de systemen genoemd in de onderdelen b, c en d.",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-4",
+   "title": "Artikel 4",
+   "number": "4",
+   "text": "Voor het uitvoeren van een IFR-vlucht of een gecontroleerde VFR-vlucht in het vluchtinformatiegebied Curaçao is een luchtvaartuig uitgerust met telecommunicatie-installaties die ten minste voldoen aan de eisen, gesteld in bijlage 10 van het Verdrag.",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-5",
+   "title": "Artikel 5",
+   "number": "5",
+   "text": "Voor het uitvoeren van een IFR-vlucht in het vluchtinformatiegebied Curaçao is een luchtvaartuig uitgerust met navigatie-installaties die ten minste voldoen aan de eisen, gesteld in bijlage 10 van het Verdrag.",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-6",
+   "title": "Artikel 6",
+   "number": "6",
+   "text": "Voor het uitvoeren van een IFR-vlucht in het RVSM-luchtruim in het vluchtinformatiegebied Curaçao is een luchtvaartuig niet zijnde een staatsluchtvaartuig uitgerust met navigatieapparatuur die voldoet aan de eisen gesteld in de “Beschikking implementatie reductie verticale separatie van 2000 naar 1000 voet”.",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-7",
+   "title": "Artikel 7",
+   "number": "7",
+   "text": "1. Voor het uitvoeren van een VFR-vlucht in het vluchtinformatiegebied Curaçao, behalve in gebieden met de classificatie G beneden 1500 voet AMSL  is een luchtvaartuig uitgerust met een SSR-transponder met mode S/ELS of 4096 code mogelijkheden in mode A met automatische hoogterapportering in mode C, die voldoet aan de eisen, bedoeld in bijlage 10, Boek IV (Surveillance Radar and Collision Avoidance Systems) van het Verdrag. Indien het eerste bewijs van luchtwaardigheid met betrekking tot het desbetreffende luchtvaartuig is afgegeven na 30 maart 2005 is het luchtvaartuig uitgerust met een SSR-transponder met mode S/ELS, die voldoet aan de eisen bedoeld in bijlage 10, Boek IV (Surveillance Radar and Collision Avoidance Systems) van het Verdrag.\n\n2. In uitzonderingsgebieden aangewezen als bijzondere gebieden kan de Minister ontheffing verlenen van het gestelde in het eerste lid.",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-8",
+   "title": "Artikel 8",
+   "number": "8",
+   "text": "Voor het uitvoeren van een vlucht in het vluchtinformatiegebied Curaçao en Sint Maarten TMA wordt een SSR-transponder als volgt gebruikt:\nwanneer het luchtvaartuig is voorzien van een bruikbare SSR-transponder schakelt de gezagvoerder deze in gedurende de gehele vlucht ongeacht of het luchtvaartuig zich binnen het luchtruim bevindt waar de SSR-transponder is voorgeschreven voor luchtverkeersleidingsdoeleinden;\n\nbehalve in geval van nood, bij verlies van tweezijdige radioverbinding of indien het luchtvaartuig is onderworpen aan wederrechtelijke inmenging, wordt door de gezagvoerder de hoogteuitlezing in mode C aangezet, en\n\n1° de mode A code geselecteerd die individueel is verstrekt door de betrokken luchtverkeersdienst waarmee contact wordt onderhouden, \n2° de transponder aangezet en de mode A code geselecteerd in overeenstemming met de regionale burgerluchtvaartovereenkomst, of\n3° bij afwezigheid van aanwijzingen van de betrokken luchtverkeersdienst en regionale burgerluchtvaartovereenkomst mode A code 2000 ingesteld, tenzij door de betreffende luchtverkeersdienst een andere opdracht is verstrekt.\nindien de luchtverkeersdienst vraagt de mogelijkheden van de aan boord aanwezige SSR-transponder te specificeren, geeft de gezagvoerder van het luchtvaartuig dit aan door de letters te gebruiken die voor dat doel zijn omschreven bij punt 10 van het vliegplanformulier bedoeld in artikel 1 van de Beschikking vliegplan;\n\nindien de luchtverkeersdienst middels de term `confirm squawk' vraagt om de geselecteerde code te bevestigen, verifieert de gezagvoerder de code op de SSR-transponder, stelt zo nodig de toegewezen code opnieuw in, en bevestigt de luchtverkeersdienst de geselecteerde code zoals weergegeven op de SSR-transponder;\n\nde bijzondere identificatiemogelijkheid SPI of IDENT wordt uitsluitend gebruikt op verzoek van de betrokken luchtverkeersdienst;\n\nindien een luchtverkeersdienst om informatie over de vlieghoogte vraagt tijdens mondelinge communicatie, verstrekt de gezagvoerder deze informatie door de vlieghoogte te melden die op zijn hoogtemeter wordt aangegeven en wel in de dichtstbijzijnde eenheid van 30 meter of 100 voet;\n\nin luchtvaartuigen die zijn uitgerust met een SSR-transponder met mode S met de mogelijkheid om het luchtvaartuig te identificeren, stelt de gezagvoerder die identificatie zodanig in dat deze correspondeert met de identificatie die is gespecificeerd onder punt 7 van het vliegplan of, als geen vliegplan wordt ingediend, het nationaliteits- en inschrijvingskenmerk van het luchtvaartuig;\n\nin geval van nood stelt de gezagvoerder de SSR-transponder in op mode A code 7700, tenzij tevoren een individuele identificatiecode is verstrekt en ingesteld en de gezagvoerder geen bijzondere reden aanwezig acht om mode A code 7700 alsnog in te stellen;\n\nbij verlies van tweezijdige radioverbinding met de betrokken luchtverkeersdienst tijdens een gecontroleerde vlucht stelt de gezagvoerder de transponder in op mode A code 7600;\n\nindien het luchtvaartuig is onderworpen aan wederrechtelijke inmenging, tracht de gezagvoerder de SSR-transponder in te stellen op mode A code 7500, tenzij de omstandigheden het gebruik van mode A code 7700 rechtvaardigen;\n\nindien een gezagvoerder mode A code 7500 heeft geselecteerd en de luchtverkeersdienst vraagt deze selectie te bevestigen, antwoordt hij afhankelijk van de omstandigheden bevestigend of helemaal niet.",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-9",
+   "title": "Artikel 9",
+   "number": "9",
+   "text": "Voor het uitvoeren van een IFR-vlucht in het vluchtinformatiegebied Curaçao en St. Maarten TMA wordt, tenzij door de betreffende luchtverkeersdienst een andere opdracht is verstrekt of afwijkende voorschriften van toepassing zijn door de aard van het luchtvaartuig of het doel van de vlucht, een SSR-transponder als volgt gebruikt:\nde SSR-transponder wordt onmiddellijk voorafgaande aan de opstijging in werking gesteld en in werking gehouden tot de landing;\n\nde SSR-transponder wordt ingesteld op de individuele identificatiecode die laatstelijk is verstrekt door de betrokken luchtverkeersdienst;\n\nzolang geen individuele identificatiecode is verstrekt, wordt mode A code 2000 ingesteld;\n\nindien voor het vertrek blijkt dat de SSR-transponder niet of niet goed werkt en niet voor vertrek kan worden hersteld, wordt:\n\n1º. de betrokken luchtverkeersdienst hierover zo spoedig mogelijk en bij voorkeur voorafgaand aan het indienen van het vliegplan ingelicht; en\n2º. een vliegplan ingediend met als bestemming het dichtstbijzijnde geschikte luchtvaartterrein waar herstel kan plaatsvinden, met vermelding van de staat van de SSR-transponder onder punt 10 van het vliegplanformulier;\nindien na het vertrek blijkt dat de SSR-transponder niet of niet goed werkt, rekening wordt gehouden met beperkingen bij de uitvoering van het vliegplan;\n\nna de landing al het mogelijke wordt verricht om de SSR-transponder te laten herstellen of vervangen voor de volgende vlucht;\n\nIndien herstel of vervanging ter plaatse niet mogelijk is, wordt:\n\n1º. de betrokken luchtverkeersdienst hierover zo spoedig mogelijk en bij voorkeur voorafgaand aan het indienen van het vliegplan ingelicht; en\n2º. een vliegplan ingediend met als bestemming het dichtstbijzijnde geschikte luchtvaartterrein waar herstel kan plaatsvinden, met vermelding van de staat van de SSR-transponder onder punt 10 van het vliegplanformulier.",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-10",
+   "title": "Artikel 10",
+   "number": "10",
+   "text": "1. Voor het uitvoeren van een VFR-vlucht in het vluchtinformatiegebied Curaçao zijn de volgende voorschriften voor het gebruik van een SSR-transponder van toepassing:\nhet gebruik van een SSR-transponder met de mode S of 4096 codemogelijkheden in mode A met automatische hoogterapportering in mode C is verplicht in het luchtruim met de classificatie A, B, C, D, E of F; en\n\nmode A code 7000 wordt ingesteld.\n\n\n2. De verplichtingen, bedoeld in het eerste lid, zijn niet van toepassing wanneer door de betreffende luchtverkeersdienst een andere opdracht is verstrekt of afwijkende voorschriften van toepassing zijn door de aard van het luchtvaartuig of het doel van de vlucht.",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-11",
+   "title": "Artikel 11",
+   "number": "11",
+   "text": "1. De Minister kent aan elk luchtvaartuig op aanvraag een 24-bit luchtvaartuigadres toe dat geregistreerd wordt in een gegevensbestand, aangehouden door de Directie Luchtvaart.\n\n2. Het digitale signaal van de ELT bevat, behoudens in uitzonderlijke gevallen, het 24-bit luchtvaartuigadres van het bijbehorende luchtvaartuig, ten behoeve van de identificatie.\n\n3. Gebruikers van luchtvaartuigen die ELT’s vervangen, plaatsen ELT’s die zijn gecodeerd met het 24-bit luchtvaartuigadres volgens de door de Directie Luchtvaart aangewezen protocollen.\n\n4. De toekenning van het 24-bit luchtvaartuigadres, bedoeld in het eerste lid, geschiedt door tussenkomst van de directeur van de Directie Luchtvaart. Bij de aanvraag wordt het registratiekenmerk, het type en het serienummer van het luchtvaartuig vermeld.\n\n5. De door de Minister toegekende 24-bit luchtvaartadressen, alsmede de wijzigingen daarin, worden in het gegevensbestand van de Kustwacht Nederlandse Antillen en Aruba opgenomen. Uitsluitend ELT’s die zijn geprogrammeerd op de in dit artikel bedoelde wijze worden in het gegevensbestand van de Kustwacht Nederlandse Antillen en Aruba  opgenomen.\n\n6. Voor luchtvaartuigen die een 24-bit luchtvaartuigadres voor andere doeleinden in gebruik hebben, wordt dit adres gebruikt voor de bij het luchtvaartuig behorende ELT’s.",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-12",
+   "title": "Artikel 12",
+   "number": "12",
+   "text": "Deze ministeriële beschikking wordt in het Publicatieblad geplaatst.",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-13",
+   "title": "Artikel 13",
+   "number": "13",
+   "text": "Deze ministeriële beschikking treedt in werking met ingang van de dag na die van de uitgifte van het Publicatieblad, waarin het geplaatst is.",
+   "path": []
+  },
+  {
+   "id": "cvdr144507-1-14",
+   "title": "Artikel 14",
+   "number": "14",
+   "text": "Deze ministeriële beschikking wordt aangehaald als: Beschikking navigatie- en tele-communicatie-installaties.",
+   "path": []
+  }
+ ]
+}

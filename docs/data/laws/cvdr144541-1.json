@@ -1,0 +1,40 @@
+{
+ "law_info": {
+  "name": "LANDSBESLUIT van de 28ste december 1964 no. 1 tot vaststelling van de officiële tijd voor de Benedenwindse Eilanden.",
+  "official_title": "LANDSBESLUIT van de 28ste december 1964 no. 1 tot vaststelling van de officiële tijd voor de Benedenwindse Eilanden.",
+  "slug": "cvdr144541-1",
+  "citation": "Archief · CVDR144541_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR144541/1",
+  "archive": true,
+  "subject": "algemeen",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "34d020b1d9526e929db42442a1b2e8af6b56f02a676f8fb740a75326fe4c15ba",
+  "article_count": 3,
+  "category": "Algemeen"
+ },
+ "articles": [
+  {
+   "id": "cvdr144541-1-1",
+   "title": "Artikel 1",
+   "number": "1",
+   "text": "Van de 1ste januari 1965 af als officiële tijd voor de Benedenwindse Eilanden wordt vastgesteld de tijd, welke vier uren verschilt met Greenwich Mean Time.",
+   "path": []
+  },
+  {
+   "id": "cvdr144541-1-2",
+   "title": "Artikel 2",
+   "number": "2",
+   "text": "De beschikking van de 21ste oktober 1937, no. 1769 (P.B. 1937, no. 111) tot vaststelling van de officiële tijd voor de Benedenwindse Eilanden vervalt.",
+   "path": []
+  },
+  {
+   "id": "cvdr144541-1-3",
+   "title": "Artikel 3",
+   "number": "3",
+   "text": "Dit landsbesluit in het Publicatieblad wordt opgenomen.",
+   "path": []
+  }
+ ]
+}

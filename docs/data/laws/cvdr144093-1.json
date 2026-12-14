@@ -1,0 +1,786 @@
+{
+ "law_info": {
+  "name": "Landsbesluit radio-elektrische inrichtingen",
+  "official_title": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN, van de 16de januari 1998 ter uitvoering van de artikelen 13 tot en met 16, 31 en 33 van de Landsverordening op de telecommunicatievoorzieningen (P.B. 1995, no. 196)",
+  "slug": "cvdr144093-1",
+  "citation": "Archief · CVDR144093_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR144093/1",
+  "archive": true,
+  "subject": "financiën en economie",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "d3e9ac78814404c36923e1bf70fb3ad1ab3f9623aa2b251886ac6ea4cfcbd562",
+  "article_count": 78,
+  "category": "Financiën en economie"
+ },
+ "articles": [
+  {
+   "id": "cvdr144093-1-1",
+   "title": "Artikel 1",
+   "number": "1",
+   "text": "In dit landsbesluit en de daarop berustende bepalingen wordt verstaan onder:\nlandsverordening: de Landsverordening op de telecommunicatie-voorzieningen (P.B. 1995, no. 196);\n\nMinister: de Minister van Verkeer en Vervoer;\n\nDirecteur: de Directeur van het Bureau Telecommunicatie;\n\ntoezichthoudende ambtenaar: de ambtenaar, bedoeld in artikel 31a, van de landsverordening;\n\nzendinrichting: radio-elektrische zendinrichting, bestaande uit één apparaat dan wel uit een samenstel van apparaten;\n\nontvanginrichting: radio-elektrische ontvanginrichting, bestaande uit één apparaat dan wel uit een samenstel van apparaten, niet uitsluitend bestemd voor de ontvangst van omroepprogramma's;\n\nvrijstelling van een machtiging: vrijstelling van het vereiste van een machtiging, bedoeld in artikel 15, tweede lid, onderdeel b, van de landsverordening;\n\nmachtiginghouder: degene aan wie machtiging is verleend ten aanzien van een zendinrichting of een ontvanginrichting;\n\nhouder\n\nmet betrekking tot zendinrichtingen of ontvanginrichtingen waarvoor een machtiging is verleend: de machtiginghouder, \ten\n\nmet betrekking tot zendinrichtingen of ontvanginrichtingen waarvoor het vereiste van een machtiging niet geldt dan wel ten aanzien waarvan vrijstelling van een machtiging is verleend: degene die deze inrichtingen aanlegt, aanwezig heeft of gebruikt;\n\n\nondernemer: degene die het vervaardigen, verhandelen, installeren of herstellen van zendinrichtingen of ontvang-inrichtingen als beroep of bedrijf uitoefent;\n\neen ontheffing: een ontheffing als bedoeld in artikel 12, tweede lid, van de landsverordening;\n\ntechnische eisenten aanzien van zendinrichtingen: \n\nde technische eisen, bedoeld in artikel 18; en\n\nten aanzien van ontvanginrichtingen: de technische eisen, bedoeld in artikel 51;\n\n\nverklaring van conformiteit\n\nten aanzien van zendinrichtingen: een bewijsstuk als bedoeld in artikel 21, eerste lid; en\n\nten aanzien van ontvanginrichtingen: een bewijsstuk als bedoeld in artikel 54, eerste lid;\n\n\nverklaring van toelating\n\nten aanzien van zendininrichtingen: een bewijsstuk als bedoeld in artikel 23, eerste lid; en\n\nten aanzien van ontvanginrichtingen: een bewijsstuk als bedoeld in artikel 56, eerste lid;\n\n\nbewijs van goedkeuring\n\nten aanzien van zendinrichtingen: een bewijsstuk als bedoeld in artikel 38, eerste lid; en\n\nten aanzien van ontvanginrichtingen: een bewijsstuk als bedoeld in artikel 69, eerste lid.",
+   "path": [
+    "HOOFDSTUK 1 Definities"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-2",
+   "title": "Artikel 2",
+   "number": "2",
+   "text": "Voor de toepassing van artikel 14 van de landsverordening en het bij of krachtens dit besluit ten aanzien van zendinrichtingen bepaalde zijn met zendinrichtingen gelijkgesteld radiofrequent vermogensversterkers die geschikt zijn voor gebruik te zamen met zendinrichtingen alsmede andere elektrische of elektronische inrichtingen die geschikt zijn om het radiofrequent signaal van zendinrichtingen te wijzigen.",
+   "path": [
+    "HOOFDSTUK 1 Definities"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-3",
+   "title": "Artikel 3",
+   "number": "3",
+   "text": "Indien door middel van zendinrichtingen communicatie met het grondgebied van een andere mogendheid wenselijk is, dient door beide betrokken landen toestemming te zijn verleend om deze communicatie te voeren.",
+   "path": [
+    "HOOFDSTUK 1 Definities"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-4",
+   "title": "Artikel 4",
+   "number": "4",
+   "text": "Dit landsbesluit is van overeenkomstige toepassing op de aanleg, het aanwezig hebben, het gebruiken of exploiteren van radio-elektrische zend- en ontvanginrichtingen door houder van een concessie als bedoeld in artikel 2, eerste lid, van de landsverordening, met dien verstande dat overeenkomstig artikel 15, eerste lid, van de landsverordening de houder van een concessie geen machtiging behoeft.",
+   "path": [
+    "HOOFDSTUK 1 Definities"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-5",
+   "title": "Artikel 5",
+   "number": "5",
+   "text": "Een machtiging geldt voor de aanleg, het aanwezig hebben of het gebruik dan wel de exploitatie, tenzij in dit landsbesluit dan wel bij de verlening van de machtiging anders is bepaald.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 1. Gelding machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-6",
+   "title": "Artikel 6",
+   "number": "6",
+   "text": "Een aanvraag om verlening, wijziging of intrekking van een machtiging voor een zendinrichting of een ontvanginrichting dan wel van een ontheffing dient schriftelijk te geschieden bij het Bureau Telecommunicatie Nederlandse Antillen met gebruikmaking van een bij dit bureau verkrijgbaar formulier.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 2. Aanvraag"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-7",
+   "title": "Artikel 7",
+   "number": "7",
+   "text": "1. De aanvraag om verlening of wijziging van een machtiging dan wel ontheffing bevat tenminste de volgende gegevens:\nnaam en adres van de aanvrager;\n\ndagtekening en ondertekening;\n\nhet doel waarvoor de machtiging of ontheffing dan wel een wijziging daarvan wordt gevraagd;\n\nde aard en hoedanigheid van de te gebruiken inrichtingen.\n\n\n2. De aanvraag met betrekking tot intrekking van een machtiging of ontheffing bevat tenminste de volgende gegevens:\nnaam en adres van de aanvrager;\n\ndagtekening en de ondertekening;\n\nredenen van de aanvraag.\n\n\n3. De aanvrager verschaft voorts de gegevens en bescheiden die voor de beoordeling van de aanvraag nodig zijn en waarover hij redelijkerwijs de beschikking kan krijgen.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 2. Aanvraag"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-8",
+   "title": "Artikel 8",
+   "number": "8",
+   "text": "De aanvrager kan weigeren gegevens en bescheiden te verschaffen op grond dat het belang daarvan voor de beslissing van de Minister niet opweegt tegen het belang van de eerbiediging van de persoonlijke levenssfeer of tegen het belang van de bescherming van bedrijfsgegevens.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 2. Aanvraag"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-9",
+   "title": "Artikel 9",
+   "number": "9",
+   "text": "Indien een aanvraag niet is ingediend op de wijze bij of krachtens artikel 6 voorgeschreven of indien de verstrekte gegevens en bescheiden onvoldoende zijn voor de beoordeling van de aanvraag of voor de voorbereiding van de beschikking, verzoekt de Minister de aanvrager de aanvraag aan te vullen binnen een bij het verzoek te stellen termijn.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 2. Aanvraag"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-10",
+   "title": "Artikel 10",
+   "number": "10",
+   "text": "Indien de Minister voornemens is een aanvraag om een machtiging dan wel ontheffing geheel of gedeeltelijk te weigeren op grond van gegevens over feiten en belangen die de aanvrager betreffen en die niet in overeenstemming zijn met gegevens die de aanvrager ter zake zelf heeft versterkt, wordt de aanvrager gedurende een te stellen termijn in de gelegenheid gesteld zijn zienswijze daarover naar voren te brengen.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 2. Aanvraag"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-11",
+   "title": "Artikel 11",
+   "number": "11",
+   "text": "Onze Minister stelt de machtiginghouder en de houder van de ontheffing in kennis van de aanvraag van een derde belanghebbende tot wijziging of intrekking van de machtiging of ontheffing en biedt hem gedurende een te stellen termijn de gelegenheid zijn zienswijze daarover naar voren te brengen.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 2. Aanvraag"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-12",
+   "title": "Artikel 12",
+   "number": "12",
+   "text": "1. Op een aanvraag als bedoeld in artikel 6 wordt door de Minister beslist binnen drie maanden na ontvangst van de aanvraag.\n\n2. Een besluit tot afwijzing van een aanvraag om een machtiging of een ontheffing dan wel om een wijziging daarvan wordt met redenen omkleed.\n\n3. Indien niet binnen de in het eerste lid bedoelde termijn beslist kan worden, stelt de Minister de aanvrager daarvan in kennis en geeft daarbij een termijn aan die niet langer zal zijn dan zes maanden, waarbinnen een beslissing zal worden genomen.\n\n4. Het verloop van de termijn bedoeld in het eerste lid wordt van rechtswege opgeschort met ingang van de dag waarop de Minister krachtens artikel 9 de aanvrager verzoekt de aanvraag aan te vullen tot de dag waarop de aanvraag is aangevuld of de krachtens artikel 9 gestelde termijn is verstreken.\n\n5. Het verloop van de termijn in het eerste lid wordt voorts van rechtswege opgeschort met ingang van de dag waarop de Minister krachtens artikel 10 of 11 de aanvrager respectievelijk de machtiginghouder of de houder van de ontheffing in de gelegenheid stelt zijn zienswijze omtrent het voorgenomen besluit naar voren te brengen of de krachtens artikel 10 of 11 gestelde termijn is verstreken.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 2. Aanvraag"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-13",
+   "title": "Artikel 13",
+   "number": "13",
+   "text": "1. Zodra de machtiging is verleend, geeft de Directeur hiervan aan de aanvrager kennis en verzoekt de aanvrager de ingevolge de Zegelverordening (P.B. 1908, no. 52) verschuldigde vergoeding te voldoen als blijk van aanvaarding van de machtiging.\n\n2. Indien de aanvrager de verschuldigde vergoeding niet binnen een periode van drie maanden heeft voldaan, vervalt de machtiging van rechtswege behoudens ingeval zulks naar het oordeel van de Minister als onredelijk is aan te merken. In dat geval bepaalt de Minister een termijn waarbinnen de vergoeding alsnog moet worden voldaan. Geschiedt zulks niet binnen die termijn dan vervalt de machtiging alsnog van rechtswege.\n\n3. Indien de aanvrager de machtiging heeft aanvaard, wordt deze hem zo spoedig mogelijk gezonden of ter hand gesteld.\n\n4. Indien de houder van de verleende machtiging deze niet binnen een periode van twaalf maanden gebruikt, trekt de Minister deze in behoudens ingeval zulks naar het oordeel van de Minister als onredelijk is aan te merken. In dat geval bepaalt de Minister een termijn waarbinnen de machtiging alsnog gebruikt dient te worden. Geschiedt zulks niet binnen die termijn dan trekt de Minister de machtiging in.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 2. Aanvaarding"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-14",
+   "title": "Artikel 14",
+   "number": "14",
+   "text": "1. De verschuldigde vergoedingen met betrekking tot de verlening van een machtiging of een ontheffing voor zendinrichtingen en ontvanginrichtingen alsmede voor keuringen daarvan en het toezicht op de naleving van de bij of krachtens de landsverordening gegeven regels, voorschriften en beperkingen, bedoeld in respectievelijk artikel 31, onderdelen a, b, onder 1, en e, van de landsverordening dienen bij vooruitbetaling te worden voldaan.\n\n2. De machtiginghouder en de houder van de ontheffing zijn de vergoedingen met betrekking tot het toezicht als bedoeld in het eerste lid per periode van twaalf maanden bij vooruitbetaling verschuldigd.\n\n3. Indien ten behoeve van een zendinrichting meer dan één frequentie wordt gewenst, is de aanvrager per frequentie de in het eerste lid bedoelde vergoeding met betrekking tot de verlening van de machtiging verschuldigd.\n\n4. De vergoeding met betrekking tot de verlening van een machtiging voor een zendinrichting als bedoeld in het eerste lid of met betrekking tot een aanvullende frequentie als bedoeld in het derde lid, kan worden gedifferentieerd naar de bandbreedte, indien deze meer bedraagt dan 64 of 56 K/bits voor digitale zendinrichtingen en één kanaal voor analoge zendinrichtingen. De Directeur bepaalt de maximale bandbreedte. Hij houdt daarbij zoveel mogelijk rekening met de aanvraag.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 3. Vergoedingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-15",
+   "title": "Artikel 15",
+   "number": "15",
+   "text": "1. Bij elke zend- of ontvanginrichting waarvoor ingevolge dit besluit een machtiging is vereist, dient de beschikking of een namens de Minister gewaarmerkt afschrift daarvan aanwezig te zijn.\n\n2. De desbetreffende zend- of ontvanginrichting dient van het type te zijn dat in de beschikking is vermeld.\n\n3. Alle aan de machtiginghouder terzake van diens machtiging verstrekte bescheiden blijven eigendom van de rechtspersoon de Nederlandse Antillen.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 4 Algemene verplichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-16",
+   "title": "Artikel 16",
+   "number": "16",
+   "text": "Het is de machtiginghouder verboden de zend- of ontvanginrichting te gebruiken voor een ander doel dan waarvoor de machtiging is verleend.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 4 Algemene verplichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-17",
+   "title": "Artikel 17",
+   "number": "17",
+   "text": "1. De Directeur houdt een register van alle verleende machtigingen. Daarin worden in ieder geval vermeld:\nde naam en het adres van de houder van de machtiging;\n\nde aard van de machtiging;\n\nhet soort zend- of ontvanginrichting waarvoor de machtiging is afgegeven.\n\n\n2. Indien de machtiginghouder zulks wenst, wordt hem een bewijs van registratie in het register verstrekt. Een dergelijk registratiebewijs wordt slechts verstrekt nadat de vergoedingen, bedoeld in artikel 14, eerste lid, zijn betaald en is één jaar geldig.",
+   "path": [
+    "HOOFDSTUK 2 Algemene bepalingen met betrekking tot machtigingen en ontheffingen",
+    "§ 5 Registratie"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-18",
+   "title": "Artikel 18",
+   "number": "18",
+   "text": "1. De Minister stelt per categorie zendinrichtingen technische eisen vast waaraan zendinrichtingen voor gebruik in het etherverkeer dienen te voldoen.\n\n2. De ingevolge het eerste lid te stellen technische eisen voor zendinrichtingen strekken ten dienste van:\nde waarborg van het regelmatig verloop van het etherverkeer;\n\nhet voorkomen van storingen door zendinrichtingen in andere elektrische en elektronische inrichtingen;\n\nbestand zijn van zendinrichtingen tegen storingen van andere elektrische en elektronische inrichtingen.\n\n\n3. De ingevolge het eerste lid te stellen technische eisen voor zendinrichtingen bevatten tevens de methoden voor het testen van zendinrichtingen op conformiteit met de gestelde technische eisen.\n\n4. De invoer van zendinrichtingen, bestemd voor gebruik in de Nederlandse Antillen, die niet voldoen aan de in het eerste lid bedoelde technische eisen is verboden.\n\n5. Het vierde lid is niet van toepassing op zendinrichtingen die voor een periode van ten hoogste drie maanden worden ingevoerd als deel van de persoonlijke bezittingen van de gebruiker. Indien deze zendinrichtingen storing veroorzaken dan wel van deze zendinrichtingen ongeoorloofd gebruik wordt gemaakt, kan het gebruik van deze zendinrichtingen worden verboden. Zonodig wordt de zendinrichting door een toezichthoudende ambtenaar in beslag genomen en bewaard tot het tijdstip van vertrek. De kosten verbonden aan de inbeslagneming en de bewaring komen ten laste van de gebruiker.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 1. Technische eisen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-19",
+   "title": "Artikel 19",
+   "number": "19",
+   "text": "1. Ten behoeve van het testen van zendinrichtingen op conformiteit aan de technische eisen kan de Minister testinstellingen erkennen.\n\n2. De Minister erkent een testinstelling indien deze:\nvolledige rechtspersoonlijkheid bezit;\n\nvoldoet aan door de Minister te stellen eisen van onafhankelijkheid, interne organisatie, procedures, deskundigheid en technische middelen ten behoeve van het testen van zendinrichtingen zoals opgenomen in een document uitgegeven door een deskundige nationale of internationale instelling.\n\n\n3. De Minister kan de erkenning van een instelling intrekken indien die instelling niet meer voldoet aan de in het tweede lid voor het verlenen van die erkenning opgenomen eisen.\n\n4. Een erkenning of intrekking daarvan wordt in De Curaçaosche Courant bekend gemaakt.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 2 Erkenning van testinstellingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-20",
+   "title": "Artikel 20",
+   "number": "20",
+   "text": "Een aanvraag om erkenning als bedoeld in artikel 18, eerste lid, wordt schriftelijk ingediend bij het Bureau Telecommunicatie met gebruikmaking van een bij dit bureau verkrijgbaar formulier.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 2 Erkenning van testinstellingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-21",
+   "title": "Artikel 21",
+   "number": "21",
+   "text": "1. Indien een krachtens artikel 19, eerste lid, erkende testinstelling, een zendinrichting ten behoeve van de toelating heeft getest op conformiteit met de daarvoor gestelde technische eisen en op basis van de resultaten van die test tot de bevinding is gekomen dat die zendinrichting voldoet aan de gestelde eisen, geeft de testinstelling ten bewijze daarvan een verklaring van conformiteit af.\n\n2. In een verklaring van conformiteit wordt in elk geval opgenomen:\nde identificatie van degene op wiens naam de verklaring is opgesteld;\n\nde identificatie van de desbetreffende zendinrichting;\n\nde vermelding van de technische specificaties op basis waarvan de test is uitgevoerd;\n\nde identificatie van het testrapport.\n\n\n3. Bij een verklaring van conformiteit zijn in elk geval gevoegd:\neen bijlage met daarin een volledig technisch omschrijving van de desbetreffende zendinrichting;\n\neen bijlage bestaande uit een gewaarmerkt exemplaar van het testrapport.\n\n\n4. Een verklaring van conformiteit wordt opgesteld overeenkomstig een door de Minister vastgesteld model. De verklaring en de bijbehorende bijlagen zijn in de Nederlandse of Engelse taal gesteld.\n\n5. De Minister kan bepalen dat een zendinrichting van een bepaald model of type voldoet aan de gestelde technische eisen indien deze is voorzien van een in een ander land, overeenkomstig de aldaar geldende regels, afgegeven verklaring van conformiteit van een in dat land erkende testinstelling.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 3 Verklaring van conformiteit"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-22",
+   "title": "Artikel 22",
+   "number": "22",
+   "text": "1. Het is verboden een zendinrichting die niet door de Minister is toegelaten te installeren, aanwezig te hebben of te gebruiken.\n\n2. De aanvraag om toelating van een zendinrichting wordt door een direct belanghebbende schriftelijk ingediend bij het Bureau Telecommunicatie met gebruikmaking van een bij dit bureau verkrijgbaar formulier.\n\n3. Gelijktijdig met de indiening van de aanvraag om toelating van een zendinrichting moet daarbij als bijlage worden overgelegd de overeenkomstig artikel 21 afgegeven verklaring van conformiteit met bijbehorende bijlagen voor die zendinrichting. De aanvraag en de bijbehorende stukken zijn in de Nederlandse of de Engelse taal gesteld.\n\n4. Het eerste tot en met derde lid is niet van toepassing op zendinrichtingen die met het oog op het gebruik voor een periode van ten hoogste drie maanden worden ingevoerd als deel van de persoonlijke bezittingen van de gebruiker.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 4. Toelating van zendinrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-23",
+   "title": "Artikel 23",
+   "number": "23",
+   "text": "1. De verlening van de toelating geschiedt door afgifte van een verklaring van toelating waarin verder in elk geval zijn opgenomen:\nde identificatie van degene op wiens naam de verklaring is gesteld;\n\nde identificatie van de zendinrichtingen waarvoor de verklaring is afgegeven;\n\nde identificatie van de verklaring van conformiteit welke bij de aanvraag om toelating zijn overgelegd.\n\n\n2. Een verklaring van toelating wordt opgesteld volgens een door de Minister vastgesteld model.\n\n3. Bij elke toegelaten zendinrichting dient steeds de verklaring van toelating of een namens de Minister gewaarmerkt afschrift daarvan aanwezig te zijn.\n\n4. De afgegeven verklaringen van toelating worden vanwege de Minister geregistreerd volgens door de Minister te stellen regels.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 4. Toelating van zendinrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-24",
+   "title": "Artikel 24",
+   "number": "24",
+   "text": "Een verklaring van toelating mag slechts worden geweigerd:\nindien bij de aanvraag niet zijn overgelegd de vereiste verklaring van conformiteit en de overige vereiste bescheiden en gegevens;\n\nindien de zendinrichting niet voldoet aan de krachtens artikel 18, eerste lid, gestelde technische eisen;\n\nten aanzien van zendinrichtingen bestemd voor gebruik als randapparatuur, indien daarvoor een verklaring van toelating als bedoeld in artikel 8, derde lid, van het Besluit randapparatuur (P.B. 1995, no. 224) wordt geweigerd.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 4. Toelating van zendinrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-25",
+   "title": "Artikel 25",
+   "number": "25",
+   "text": "Een verklaring van toelating mag slechts worden ingetrokken indien is gebleken dat het type zendinrichting waarvoor een verklaring van toelating is afgegeven:\nin betekenende mate afwijkt van de bij de aanvraag van toelating overgelegde verklaring van conformiteit en de overige vereiste bescheiden en gegevens;\n\nniet of niet meer voldoet aan de krachtens artikel 18, eerste lid, gestelde eisen.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 4. Toelating van zendinrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-26",
+   "title": "Artikel 26",
+   "number": "26",
+   "text": "Toewijzing van radiofrequenties voor zendinrichtingen als bedoeld in de hoofdstukken 4 en 5 geeft geen aanspraak op een exclusief en storingvrij gebruik daarvan.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 5 Storingen en behandeling van storingsklachten"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-27",
+   "title": "Artikel 27",
+   "number": "27",
+   "text": "1. Bij de aanleg, het aanwezig hebben en het gebruik van een zendinrichting mag geen storing of belemmering worden veroorzaakt in andere zendinrichtingen, ontvanginrichtingen en overige elektrische of elektronische inrichtingen.\n\n2. Het bepaalde in het eerste lid is niet van toepassing indien de inrichting welke storing of belemmering ondervindt niet voldoet hetzij aan bij of krachtens de landsverordening dan wel bij of krachtens enige andere landsverordening ter zake gestelde technische eisen hetzij aan door de Minister te stellen redelijke technische eisen.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 5 Storingen en behandeling van storingsklachten"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-28",
+   "title": "Artikel 28",
+   "number": "28",
+   "text": "1. De door de Minister ingevolge artikel 33, eerste lid, van de landsverordening te geven aanwijzingen tot het voorkomen en opheffen van storingen en belemmeringen kunnen betreffen:\nde verplichting voor de houder om de nodige voorzieningen te treffen aan de zendinrichting, en\n\nde verplichting om met onmiddellijke ingang het gebruik van de zendinrichting te staken.\n\n\n2. Deze aanwijzingen worden schriftelijk gegeven maar kunnen in afwijking daarvan in dringende gevallen door een toezichthoudende ambtenaar mondeling worden gegeven, in welk geval zij binnen drie weken schriftelijk dienen te worden bevestigd.\n\n3. Aan de in het eerste lid, onderdeel a, bedoelde verplichting dient door de houder te worden voldaan binnen zes weken nadat de aanwijzing is gegeven.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 5 Storingen en behandeling van storingsklachten"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-29",
+   "title": "Artikel 29",
+   "number": "29",
+   "text": "1. Indien een krachtens artikel 28, eerste lid, gegeven aanwijzing tot het treffen van voorzieningen aan een inrichting niet binnen zes weken is opgevolgd, kan een toezichthoudende ambtenaar deze voorzieningen treffen of doen treffen, doch slechts na voorafgaande schriftelijke waarschuwing.\n\n2. De bij een krachtens artikel 28, eerste lid, gegeven aanwijzing opgelegde verplichting om het gebruik van een zendinrichting te staken, wordt opgeheven nadat een toezichthoudende ambtenaar heeft vastgesteld, dat de in die aanwijzing bevolen voorzieningen zijn getroffen dan wel geen storing of belemmering meer wordt veroorzaakt.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 5 Storingen en behandeling van storingsklachten"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-30",
+   "title": "Artikel 30",
+   "number": "30",
+   "text": "1. Klachten over storingen of belemmeringen door zendinrichtingen in andere zendinrichtingen, ontvanginrichtingen of overige elektrische of elektronische inrichtingen worden behandeld overeenkomstig door de Minister te stellen regels.\n\n2. Van behandeling van klachten kan worden afgezien indien de inrichting welke storing of belemmering ondervindt niet voldoet, hetzij aan bij of krachtens de landsverordening dan wel bij of krachtens enige andere landsverordening terzake gestelde technische eisen, hetzij aan door de Minister te stellen redelijke technische eisen.\n\n3. Van behandeling van klachten kan eveneens worden afgezien indien de klager onvoldoende medewerking verleent.\n\n4. De klager is een door de Minister te bepalen vergoeding verschuldigd voor de behandeling van de klacht. Deze vergoeding is niet verschuldigd indien de houder van de zendinrichting die storing of belemmering veroorzaakt, een vergoeding als bedoeld in het vijfde lid is opgelegd.\n\n5. Aan de houder van de zendinrichting die storing of belemmering veroorzaakt, kan een vergoeding bedoeld in artikel 31, onderdeel c, van de landsverordening in rekening worden gebracht die binnen een termijn van zes weken na dagtekening dient te worden voldaan.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 5 Storingen en behandeling van storingsklachten"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-31",
+   "title": "Artikel 31",
+   "number": "31",
+   "text": "Het is een ondernemer verboden zendinrichtingen die krachtens artikel 18, eerste lid, dienen te voldoen aan door de Minister gestelde technische eisen, in de Nederlandse Antillen af te leveren, te verhuren of op andere wijze ter beschikking te stellen, indien deze zendinrichtingen niet voldoen aan de gestelde technische eisen.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 6 Verboden voor ondernemers terzake van zendinrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-32",
+   "title": "Artikel 32",
+   "number": "32",
+   "text": "1. Het is verboden in de Nederlandse Antillen handelsreclame te maken of te doen maken voor zendinrichtingen die niet zijn toegelaten.\n\n2. Het bepaalde in het eerste lid is niet van toepassing op door de Minister aan te wijzen categorieën van zendinrichtingen.",
+   "path": [
+    "HOOFDSTUK 3 Algemene bepalingen voor zendinrichtingen",
+    "§ 6 Verboden voor ondernemers terzake van zendinrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-33",
+   "title": "Artikel 33",
+   "number": "33",
+   "text": "1. De Minister wijst aan de hand van het doel waarvoor zendinrichtingen mogen worden gebruikt categorieën zendinrichtingen aan, waarvoor een machtiging is vereist.\n\n2. Ter voldoening aan de Nederlandse Antillen bindende verdragen en besluiten van volkenrechtelijke organisaties dan wel in het belang van het regelmatig verloop van het etherverkeer stelt de Minister per categorie zendinrichtingen eisen waaraan de aanvrager van een machtiging dient te voldoen om in aanmerking te komen voor een machtiging. Deze eisen kunnen inhouden het vereiste:\ndat de aanvrager een bepaalde leeftijd bezit;\n\ndat de aanvrager met goed gevolg een voor het gebruik van de categorie zendinrichting vereiste examen heeft afgelegd;\n\ndat de aanvrager in het bezit is van een certificaat van bediening;\n\ndat de aanvrager een redelijk belang heeft bij de gevraagde machtiging;\n\ndat de statutaire doelomschrijving van een rechtspersoon in overeenstemming is met het doel waarvoor de machtiging wordt aangevraagd;\n\ndat het ledental en de samenstelling van een vereniging, in verband met het doel waarvoor een machtiging is aangevraagd, voldoende representatief is voor de door de vereniging te behartigen belangen;\n\ndat een ondernemer als zodanig is ingeschreven in het handelsregister van de Kamer van Koophandel en Fabrieken.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 1. Machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-34",
+   "title": "Artikel 34",
+   "number": "34",
+   "text": "1. Een machtiging wordt verleend voor ten hoogste tien jaren.\n\n2. De aan een machtiging te verbinden voorschriften kunnen betrekking hebben op:\nde aard en de hoedanigheid van de zendinrichting die de machtiginghouder mag aanleggen, aanwezig hebben, gebruiken of exploiteren;\n\n de tot de zendinrichting behorende antenne-inrichting;\n\n het zendvermogen van de zendinrichting;\n\n de plaats waar en de wijze waarop de zendinrichting wordt geïnstalleerd;\n\n de frequenties en de bandbreedte die mogen worden gebezigd bij het uitzenden alsmede het gebruik daarvan;\n\n het treffen van maatregelen ter voorkoming en opheffing van storing;\n\n de aard, de hoedanigheid en het gebruik van de ontvanginrichting, die met de zendinrichting één gebruiksgeheel vormt;\n\n het doel waarvoor de zendinrichting mag worden gebruikt;\n\n de tijdstippen waarop en de plaatsen waar de zendinrichting mag worden gebruikt;\n\n de bediening en het gebruik van de zendinrichting;\n\n de toegestane radiocommunicatieverbindingen;\n\n de bescherming van informatie door middel van technische voorzieningen;\n\n een of meer bescheiden die bij de zendinrichting aanwezig behoren te zijn;\n\n de registratie en de plaats van opslag van de zendinrichting;\n\n het verstrekken van gegevens omtrent de machtiginghouder, de zendinrichting, alsmede de ontvanginrichting die met de zendinrichting één gebruiksgeheel vormt, welke voor de uitvoering van de bij of krachtens dit besluit gestelde regels noodzakelijk zijn.\n\n\n3. Indien het beheer van het frequentiespectrum zulks met zich meebrengt, kan de Minister de, overeenkomstig het tweede lid, onderdeel e, in de machtiging toegekende frequenties alsmede de bandbreedte wijzigen. De Minister bepaalt bij een zodanige wijziging wie de kosten draagt die aan een dergelijke wijziging zijn verbonden.\n\n4. De machtiging voor een zendinrichting die is toegelaten, kan worden ingetrokken indien de mechanische, elektrische of elektronische uitvoering van die zendinrichting niet overeenstemt met het model of type waarvoor de verklaring van toelating is afgegeven.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 1. Machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-35",
+   "title": "Artikel 35",
+   "number": "35",
+   "text": "Onverminderd het bepaalde in artikel 34, tweede lid, kunnen aan een machtiging voor de aanleg of voor het aanwezig hebben mede voorschriften worden verbonden inzake de na verkoop of tijdens verhuur te verlenen nazorg.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 1. Machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-36",
+   "title": "Artikel 36",
+   "number": "36",
+   "text": "1. De Minister kan bepalen dat een ondernemer aan wie machtiging voor het aanwezig hebben van zendinrichtingen is verleend, verplicht is een register te houden van de door hem vervaardigde, ontvangen en afgeleverde inrichtingen van door de Minister aangegeven klassen.\n\n2. Het register genoemd in het eerste lid dient te worden ingericht overeenkomstig een door de Minister vast te stellen model.\n\n3. Het register bevat in ieder geval de navolgende gegevens:\nde naam, het adres en de woonplaats zowel van degene van wie de zendinrichtingen zijn ontvangen als van degene aan wie de zendinrichtingen zijn afgeleverd;\n\nhet nummer van de machtiging dat voor de desbetreffende zendinrichtingen is verleend;\n\nde datum van produktie of ontvangst alsmede de aflevering van de zendinrichtingen;\n\nhet fabrikaat, de typeaanduiding en het serienummer van zendinrichting;\n\nin geval van in-, door-, of uitvoer van zendinrichtingen tevens het soort en nummer van de desbetreffende douanedocumenten.\n\n\n4. De gegevens, welke in het register zijn opgenomen, dienen tenminste drie jaar te worden bewaard.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 1. Machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-37",
+   "title": "Artikel 37",
+   "number": "37",
+   "text": "Een ondernemer aan wie machtiging voor het aanwezig hebben is verleend, mag de door de Minister aan te wijzen klassen van zendinrichtingen uitsluitend op een niet voor het publiek toegankelijke plaats aanwezig hebben. De Minister kan ter zake nadere regels stellen.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 1. Machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-38",
+   "title": "Artikel 38",
+   "number": "38",
+   "text": "1. Een zendinrichting mag niet in bedrijf worden genomen alvorens deze door of namens de Minister is goedgekeurd. De verlening van de goedkeuring geschiedt door afgifte van een bewijs van goedkeuring waarin in elk geval zijn opgenomen:\nde identificatie van de houder van de concessie, machtiging, aanvullende machtiging of ontheffing, op wiens naam het bewijs is gesteld;\n\nde identificatie van de inrichting waarvoor het bewijs is afgegeven;\n\nde omschrijving van de apparatuur die deel uitmaakt van de zendinrichting;\n\nde insteltechnische parameters van de apparatuur die deel uitmaakt van de zendinrichting;\n\nde kwaliteit van de signalen die door de zendinrichting worden uitgezonden.\n\n\n2. Om in aanmerking te komen voor een bewijs van goedkeuring dient bij de keuring de machtiginghouder ten genoegen van de toezichthoudende ambtenaar aan te tonen dat de inrichting aan de bij of krachtens dit landsbesluit gestelde eisen en aan andere van toepassing zijnde wettelijke of internationale voorschriften voldoet.\n\n3. Een bewijs van goedkeuring wordt opgesteld volgens een door de Minister vastgesteld model.\n\n4. Bij elke goedgekeurde zendinrichting dient steeds het bewijs van goedkeuring of een namens de Minister gewaarmerkt afschrift daarvan aanwezig te zijn.\n\n5. De afgegeven bewijzen van goedkeuring worden vanwege de Minister geregistreerd volgens door deze te stellen regels.\n\n6. Het bewijs van goedkeuring voor een zendinrichting als bedoeld in het eerste lid vervalt:\nvijf jaren na de datum van zijn uitreiking of zoveel eerder als de concessie, machtiging, aanvullende machtiging of ontheffing vervalt of wordt ingetrokken;\n\nindien wijzigingen worden aangebracht in de zendinrichting;\n\nindien de toezichthoudende ambtenaar constateert dat de zendinrichting niet of niet meer voldoet aan de gestelde technische eisen.\n\n\n7. Het bepaalde in het zesde lid, aanhef en onderdelen b en c, vindt eerst toepassing na zes weken ten einde de houder van de concessie, machtiging, aanvullende machtiging of ontheffing in de gelegenheid te stellen de nodige acties te ondernemen opdat binnen die periode de afgifte van een nieuw bewijs van goedkeuring kan plaatsvinden. Indien aan deze bepaling niet wordt voldaan dan dient het gebruik van de zendinrichting te worden gestaakt totdat voldaan is aan het gestelde in het eerste lid van dit artikel.\n\n8. Indien naar het oordeel van de Directeur de in het zevende lid genoemde periode van zes weken te kort is, kan hij deze zodanig verlengen dat de betrokkene alsnog een redelijke termijn wordt gegund om de in het vijfde lid bedoelde acties te ondernemen.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 2 Technische keuring"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-39",
+   "title": "Artikel 39",
+   "number": "39",
+   "text": "Indien de zendinrichting niet langer voldoet aan de technische eisen gesteld krachtens artikel 18, eerste lid, kan een toezichthoudende ambtenaar de zendinrichting verzegelen totdat de machtiginghouder deze weer in overeenstemming heeft gebracht met evenbedoelde technische eisen. De kosten van de verzegeling komen ten laste van de machtiginghouder.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 3 Verzegeling"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-40",
+   "title": "Artikel 40",
+   "number": "40",
+   "text": "1. In het belang van het interinsulaire en internationale telecommunicatieverkeer geeft de Minister bij het verlenen van de machtiging met het oog op de identificatie van een zendinrichting roepletters uit. Hieraan kunnen door de Minister kosten worden verbonden.\n\n2. Op verzoek van een belanghebbende kan de Directeur in bijzondere gevallen speciale roepletters uitgeven voor een bij die uitgifte nader omschreven termijn. De tweede volzin van het eerste lid is van toepassing.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 4. Roepletters"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-41",
+   "title": "Artikel 41",
+   "number": "41",
+   "text": "1. Degene die zendinrichtingen installeert dan wel diegene die onmiddellijke leiding geeft aan de uitoefening van een bedrijf voor het installeren van zendinrichtingen dient in het bezit te zijn van:\neen door de Minister te bepalen diploma van een universiteit of hogeschool;\n\neen door de Minister te bepalen diploma van een instelling van lager beroepsonderwijs, of\n\neen diploma van een door de Minister erkende vakopleiding voor het installeren van zendinrichtingen.\n\n\n2. De Minister kan met een diploma als bedoeld in het eerste lid gelijkstellen het diploma van een opleiding van een ander land, indien dat diploma ten aanzien van eisen van vakbekwaamheid voor het installeren van zendinrichtingen naar diens oordeel gelijkwaardig is aan een diploma als bedoeld in het eerste lid.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 5 Installeren van zendinrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-42",
+   "title": "Artikel 42",
+   "number": "42",
+   "text": "1. De erkenning van een vakopleiding als bedoeld in artikel 41, eerste lid, onderdeel c, geschiedt op aanvraag van een door de Minister als representatief erkende beroeps- of bedrijfsorganisatie, werkzaam of mede werkzaam op het gebied van het installeren van zendinrichtingen.\n\n2. De erkenning van een vakopleiding wordt verleend, indien deze naar het oordeel van de Minister:\nwaarborg biedt voor opleiding tot een voldoende niveau van vakbekwaamheid;\n\nmet voldoende periodiciteit wordt gegeven;\n\nde mogelijkheid tot periodieke bijscholing biedt.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 5 Installeren van zendinrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-43",
+   "title": "Artikel 43",
+   "number": "43",
+   "text": "1. Tot toepassing van de artikelen 15, achtste lid, onderdeel a, en 33, tweede lid, onderdelen a en c, van de landsverordening, wordt ten aanzien van de zendinrichtingen als bedoeld in hoofdstuk 4 van dit landsbesluit slechts overgegaan nadat de machtiginghouder aan een terzake gegeven schriftelijke waarschuwing geen gevolg heeft gegeven dan wel geen gebruik heeft gemaakt van de hem gedurende een periode van ten minste drie weken geboden gelegenheid om alsnog aan de bij of krachtens de landsverordening gestelde regels dan wel aan de voorschriften of beperkingen die zijn verbonden aan de machtiging, te voldoen.\n\n2. Bij ernstige overtreding van de regels of van de voorschriften kan onmiddellijk een zendverbod worden opgelegd of de machtiging worden ingetrokken.\n\n3. Het besluit tot het opleggen van een administratieve boete, een zendverbod of het intrekken van de machtiging wordt de machtiginghouder schriftelijk medegedeeld.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 6 Waarschuwing, zendverbod, administratieve boete en intrekking van machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-44",
+   "title": "Artikel 44",
+   "number": "44",
+   "text": "1. De Minister kan bepalen dat niet-ingezetenen van de Nederlandse Antillen die tijdelijk hier te lande verblijven met inachtneming van door hem te stellen regels gedurende ten hoogste één jaar zijn vrijgesteld van een machtiging voor daarbij aan te geven categorieën van zendinrichtingen, voor zover deze personen bevoegd zijn in het land van herkomst deze zendinrichtingen aan te leggen, aanwezig te hebben en te gebruiken.\n\n2. De vrijstelling van een machtiging, bedoeld in het eerste lid, kan worden beperkt tot de aanleg en het aanwezig hebben van bedoelde zendinrichtingen.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 7 Vrijstelling van een machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-45",
+   "title": "Artikel 45",
+   "number": "45",
+   "text": "De Minister kan overheidsinstanties die belast zijn met de uitvoering van artikel 15 van de landsverordening, met inachtneming van door hem te stellen regels, vrijstelling van een machtiging voor zendinrichtingen verlenen.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 7 Vrijstelling van een machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-46",
+   "title": "Artikel 46",
+   "number": "46",
+   "text": "De ondernemer is vrijgesteld van een machtiging voor zendinrichtingen van een toegelaten type welke behoren tot de door de Minister ingevolge artikel 48 aangewezen categorieën vrijetijdstoepassingen en welke uitsluitend kunnen worden gebruikt op de daarvoor aangewezen frequenties.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 7 Vrijstelling van een machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-47",
+   "title": "Artikel 47",
+   "number": "47",
+   "text": "Degenen die het vervoer van goederen als beroep of bedrijf uitoefent is ten behoeve van het vervoer vrijgesteld van een machtiging bij de landsverordening vereist voor het aanwezig hebben van zendinrichtingen, voorzover deze deugdelijk zijn verpakt en de naam, het adres en de woonplaats van de afzender en geadresseerde daarbij zijn vermeld.",
+   "path": [
+    "HOOFDSTUK 4 Zendinrichtingen waarvoor een machtiging is vereist",
+    "§ 7 Vrijstelling van een machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-48",
+   "title": "Artikel 48",
+   "number": "48",
+   "text": "1. Geen machtiging is vereist voor door de Minister aan te wijzen categorieën zendinrichtingen welke door de aard van de toepassing alsmede de technische constructie geen of vrijwel geen storing of belemmering kunnen veroorzaken in zendinrichtingen, ontvanginrichtingen en overige elektrische of elektronische inrichtingen.\n\n2. Zendinrichtingen die behoren tot in het eerste lid bedoelde categorieën zendinrichtingen mogen slechts gebruik maken van de voor die zendinrichtingen door de Minister aangewezen frequenties. De Minister kan voorts regels geven met betrekking tot het gebruik van dergelijke zendinrichtingen.\n\n3. Voor de aanwijzing van frequenties als bedoeld in het tweede lid alsmede met het oog op de controle op de naleving van de aldaar bedoelde regels, kan de Minister een vergoeding vragen van de gebruikers. Deze wordt geheven door tussenkomst van de leverancier van de in dit artikel bedoelde zendinrichtingen.",
+   "path": [
+    "HOOFDSTUK 5 Zendinrichtingen waarvoor geen machtiging is vereist"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-49",
+   "title": "Artikel 49",
+   "number": "49",
+   "text": "In afwijking van het bepaalde in artikel 48 is voor de krachtens dat artikel aangewezen zendinrichtingen een machtiging vereist indien de mechanische, elektrische of elektronische uitvoering van deze zendinrichtingen niet of niet meer in overeenstemming is met het model of het type waarvoor een verklaring van toelating is afgegeven.",
+   "path": [
+    "HOOFDSTUK 5 Zendinrichtingen waarvoor geen machtiging is vereist"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-50",
+   "title": "Artikel 50",
+   "number": "50",
+   "text": "Ter bescherming van de rechten van derden is het een ieder verboden van niet of niet mede voor hem bestemde informatie, opgevangen door middel van een ontvanginrichting, aantekening te houden of deze op enige wijze te gebruiken dan wel de inhoud, de strekking of het bestaan ervan bekend te maken of te laten worden, behoudens ingeval de veiligheid van het Koninkrijk, de Nederlandse Antillen of een der eilandgebieden van de Nederlandse Antillen of de openbare orde in een van die eilandgebieden in het geding is dan wel een vermoeden bestaat van een strafbaar feit of een voornemen daartoe.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 1 Verbod van gebruik van informatie"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-51",
+   "title": "Artikel 51",
+   "number": "51",
+   "text": "1.  De Minister kan technische eisen stellen waaraan ontvanginrichtingen voor gebruik in het etherverkeer dienen te voldoen.\n\n2.  De met toepassing van het eerste lid te stellen technische eisen voor ontvanginrichtingen mogen slechts strekken ten dienste van:\nde waarborging van het regelmatig verloop van het etherverkeer;\n\n het voorkomen van storingen door ontvanginrichtingen in andere elektrische en elektronische inrichtingen;\n\n het bestand zijn van ontvanginrichtingen tegen storingen van andere elektrische en elektronische inrichtingen.\n\n\n\n3. De ingevolge het eerste lid te stellen technische eisen voor ontvanginrichtingen bevatten tevens de methoden voor het testen van ontvanginrichtingen op conformiteit met de gestelde technische eisen.\n\n4.  De invoer van ontvanginrichtingen die niet voldoen aan de in het eerste lid bedoelde technische eisen is verboden.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 2 Technische eisen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-52",
+   "title": "Artikel 52",
+   "number": "52",
+   "text": "1. Ten behoeve van het testen van ontvanginrichtingen op conformiteit aan de technische eisen kan de Minister testinstellingen erkennen.\n\n2. De Minister erkent een testinstelling indien deze:\nvolledige rechtspersoonlijkheid bezit;\n\nvoldoet aan door de Minister te stellen eisen van onafhankelijkheid, interne organisatie, procedures, deskundigheid en technische middelen ten behoeve van het testen van randapparatuur zoals opgenomen in een document uitgegeven door een deskundige nationale of internationale instelling.\n\n\n3. De Minister kan de erkenning van een instelling intrekken indien die instelling niet meer voldoet aan de in het tweede lid voor het verlenen van die erkenning opgenomen eisen.\n\n4. Een erkenning of intrekking daarvan wordt in de Curaçaosche Courant bekend gemaakt.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 3 Erkenning van testinstellingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-53",
+   "title": "Artikel 53",
+   "number": "53",
+   "text": "Een aanvraag om erkenning als bedoeld in artikel 52, eerste lid, wordt schriftelijk ingediend bij het Bureau Telecommunicatie met gebruikmaking van een bij dit bureau verkrijgbaar formulier.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 3 Erkenning van testinstellingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-54",
+   "title": "Artikel 54",
+   "number": "54",
+   "text": "1. Indien een krachtens artikel 52, eerste lid, erkende testinstelling, een ontvanginrichting ten behoeve van de toelating heeft getest op conformiteit met de daarvoor gestelde technische eisen en op basis van de resultaten van die test tot de bevinding is gekomen dat die ontvanginrichting voldoet aan de gestelde eisen, geeft de testinstelling ten bewijze daarvan een verklaring van conformiteit af.\n\n2. In een verklaring van conformiteit wordt in elk geval opgenomen:\nde identificatie van degene op wiens naam de verklaring is opgesteld;\n\nde identificatie van de desbetreffende ontvanginrichting;\n\nde vermelding van de technische specificaties op basis waarvan de test is uitgevoerd;\n\nde identificatie van het testrapport.\n\n\n3. Bij een verklaring van conformiteit zijn in elk geval gevoegd:\neen bijlage met daarin een volledig technisch omschrijving van de desbetreffende ontvanginrichting;\n\neen bijlage bestaande uit een gewaarmerkt exemplaar van het testrapport.\n\n\n4. Een verklaring van conformiteit wordt opgesteld overeenkomstig een door de Minister vastgesteld model. De verklaring en de bijbehorende bijlagen zijn in de Nederlandse of Engelse taal gesteld.\n\n5. De Minister kan bepalen dat een ontvanginrichting van een bepaald model of type voldoet aan de gestelde technische eisen indien deze is voorzien van een in een ander land, overeenkomstig de aldaar geldende regels, afgegeven verklaring van conformiteit van een in dat land erkende testinstelling.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 4 Verklaring van conformiteit"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-55",
+   "title": "Artikel 55",
+   "number": "55",
+   "text": "1. Het is verboden een ontvanginrichting die niet door de Minister is toegelaten te installeren.\n\n2. De aanvraag om toelating van ontvanginrichtingen wordt door een direct belanghebbende schriftelijk ingediend bij het Bureau Telecommunicatie met gebruikmaking van een bij dit bureau verkrijgbaar formulier.\n\n3. Gelijktijdig met de indiening van de aanvraag om toelating van de ontvanginrichtingen moet daarbij als bijlage worden overgelegd de overeenkomstig artikel 54, eerste lid, afgegeven verklaring van conformiteit met bijbehorende bijlagen voor die zendinrichtingen. De aanvraag en de bijbehorende stukken zijn in de Nederlandse of de Engelse taal gesteld.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 5 De toelating van ontvanginrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-56",
+   "title": "Artikel 56",
+   "number": "56",
+   "text": "1. De verlening van de toelating geschiedt door afgifte van een verklaring van toelating waarin verder in elk geval zijn opgenomen:\nde identificatie van degene op wiens naam de verklaring is gesteld;\n\nde identificatie van de ontvanginrichtingen waarvoor de verklaring is afgegeven;\n\nde identificatie van de verklaring van conformiteit welke bij de aanvraag om toelating zijn overgelegd.\n\n\n2. Een verklaring van toelating wordt opgesteld volgens een door de Minister vastgesteld model.\n\n3. Bij elke toegelaten ontvanginrichting dient de verklaring van toelating of een gewaarmerkt afschrift daarvan aanwezig te zijn.\n\n4. De afgegeven verklaringen van toelating worden vanwege de Minister geregistreerd volgens door de Minister te stellen regels.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 5 De toelating van ontvanginrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-57",
+   "title": "Artikel 57",
+   "number": "57",
+   "text": "Een verklaring van toelating mag slechts worden geweigerd:\nindien bij de aanvraag niet zijn overgelegd de vereiste verklaring van conformiteit en de overige vereiste bescheiden en gegevens;\n\nindien de ontvanginrichting niet voldoet aan de krachtens artikel 51, eerste lid, gestelde technische eisen;\n\nten aanzien van ontvanginrichtingen bestemd voor gebruik als randapparatuur, indien daarvoor een verklaring van toelating als bedoeld in artikel 8, eerste lid, van het Besluit randapparatuur (P.B. 1995, no. 224) wordt geweigerd.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 5 De toelating van ontvanginrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-58",
+   "title": "Artikel 58",
+   "number": "58",
+   "text": "Een verklaring van toelating mag slechts worden ingetrokken indien is gebleken dat het type ontvanginrichting waarvoor een verklaring van toelating is afgegeven:\nin betekenende mate afwijkt van de bij de aanvraag van toelating overgelegde verklaring van conformiteit en de overige vereiste bescheiden en gegevens;\n\nniet of niet meer voldoet aan de krachtens artikel 51, eerste lid, gestelde eisen.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 5 De toelating van ontvanginrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-59",
+   "title": "Artikel 59",
+   "number": "59",
+   "text": "Het is de ondernemer verboden ontvanginrichtingen die krachtens artikel 51 dienen te voldoen aan door de Minister gestelde technische eisen, in de Nederlandse Antillen af te leveren, te verhuren of op andere wijze ter beschikking te stellen, indien deze ontvanginrichtingen niet voldoen aan de gestelde technische eisen.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 6 Verbod voor ondernemers terzake van verhandelen van ontvanginrichtingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-60",
+   "title": "Artikel 60",
+   "number": "60",
+   "text": "De houder kan geen aanspraak maken op een storingvrije ontvangst van ethersignalen.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 7 Storingen en behandeling van storingsklachten"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-61",
+   "title": "Artikel 61",
+   "number": "61",
+   "text": "1. Bij de aanleg, het aanwezig hebben en het gebruik van een ontvanginrichting mag geen storing of belemmering worden veroorzaakt in andere ontvanginrichtingen, zendinrichtingen en overige elektrische of elektronische inrichtingen.\n\n2. Het bepaalde in het eerste lid is niet van toepassing indien de inrichting welke storing en belemmering ondervindt, niet voldoet hetzij aan bij of krachtens de landsverordening dan wel bij of krachtens enige andere landsverordening ter zake gestelde technische eisen hetzij aan door de Minister te stellen redelijke technische eisen.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 7 Storingen en behandeling van storingsklachten"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-62",
+   "title": "Artikel 62",
+   "number": "62",
+   "text": "1. De door de Minister ingevolge artikel 33, eerste lid, van de landsverordening te geven aanwijzingen tot het voorkomen en opheffen van storingen en belemmeringen kunnen betreffen de verplichting voor de houder om binnen zes weken nadat de aanwijzing is gegeven de nodige voorzieningen te treffen aan de ontvanginrichting. Deze aanwijzingen worden schriftelijk gegeven maar kunnen in afwijking daarvan in dringende gevallen door een toezichthoudende ambtenaar mondeling worden gegeven in welk geval zij binnen drie weken schriftelijk dienen te worden bevestigd.\n\n2. Indien een krachtens het eerste lid gegeven aanwijzing tot het treffen van voorzieningen aan een inrichting niet binnen zes weken zijn opgevolgd, kan een toezichthoudende ambtenaar deze voorzieningen, na voorafgaande schriftelijke waarschuwing, treffen of doen treffen.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 7 Storingen en behandeling van storingsklachten"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-63",
+   "title": "Artikel 63",
+   "number": "63",
+   "text": "Ten aanzien van de behandeling van klachten over storingen of belemmeringen door ontvanginrichtingen is het bepaalde in artikel 30 van overeenkomstige toepassing.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 7 Storingen en behandeling van storingsklachten"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-64",
+   "title": "Artikel 64",
+   "number": "64",
+   "text": "Indien een ontvanginrichting niet langer voldoet aan de technische eisen gesteld krachtens artikel 51, eerste lid, kan een toezichthoudende ambtenaar de ontvanginrichting verzegelen totdat de machtiginghouder deze weer in overeenstemming heeft gebracht met evenbedoelde technische eisen. De kosten van de verzegeling komen ten laste van de machtiginghouder.",
+   "path": [
+    "HOOFDSTUK 6 Algemene bepalingen voor ontvanginrichtingen",
+    "§ 8 Verzegeling"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-65",
+   "title": "Artikel 65",
+   "number": "65",
+   "text": "1. Een machtiging van de Minister is vereist voor de aanleg, het aanwezig hebben, het gebruik of de exploitatie van ontvanginrichtingen die bestemd zijn voor de ontvangst van niet voor het publiek bestemde, door middel van satellieten uitgezonden, gegevens.\n\n2. Het bepaalde in het eerste lid is niet van toepassing op ontvanginrichtingen uitsluitend bestemd voor de ontvangst van gegevens afkomstig van zendinrichtingen voor het doen van onderzoekingen.",
+   "path": [
+    "HOOFDSTUK 7 Ontvanginrichting waarvoor een machtiging is vereist",
+    "§ 1 Machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-66",
+   "title": "Artikel 66",
+   "number": "66",
+   "text": "Een machtiging van de Minister is vereist voor ontvanginrichtingen die andere gegevens dan omroepprogramma's, welke door middel van technische voorzieningen zijn beschermd, kunnen ontvangen en zodanig kunnen omzetten dat deze gegevens van de bescherming ontdaan, beschikbaar komen.",
+   "path": [
+    "HOOFDSTUK 7 Ontvanginrichting waarvoor een machtiging is vereist",
+    "§ 1 Machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-67",
+   "title": "Artikel 67",
+   "number": "67",
+   "text": "De Minister kan categorieën van ontvanginrichtingen aanwijzen waarvoor een machtiging als bedoeld in de artikelen 65 en 66 niet vereist is.",
+   "path": [
+    "HOOFDSTUK 7 Ontvanginrichting waarvoor een machtiging is vereist",
+    "§ 1 Machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-68",
+   "title": "Artikel 68",
+   "number": "68",
+   "text": "Het bepaalde in de artikelen 33 tot en met 37 is van overeenkomstige toepassing ten aanzien van ontvanginrichtingen waarvoor bij dit besluit een machtiging is vereist.",
+   "path": [
+    "HOOFDSTUK 7 Ontvanginrichting waarvoor een machtiging is vereist",
+    "§ 1 Machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-69",
+   "title": "Artikel 69",
+   "number": "69",
+   "text": "1. Een ontvanginrichting als bedoeld in dit hoofdstuk mag niet in bedrijf worden genomen alvorens deze door of namens de Minister is goedgekeurd. De verlening van de goedkeuring geschiedt door afgifte van een bewijs van goedkeuring waarin in elk geval zijn opgenomen:\nde identificatie van de houder van de concessie, machtiging, aanvullende machtiging of ontheffing, op wiens naam het bewijs is gesteld;\n\nde identificatie van de inrichting waarvoor het bewijs is afgegeven;\n\nde apparatuur die deel uitmaakt van de ontvanginrichting;\n\nde instel-technische parameters van de apparatuur die deel uitmaakt van de ontvanginrichting.\n\n\n2. Om in aanmerking te komen voor een bewijs van goedkeuring dient bij de keuring de machtiginghouder of de houder van een ontheffing ten genoegen van de toezichthoudende ambtenaar aan te tonen dat de inrichting aan de bij of krachtens dit landsbesluit gestelde eisen en aan andere van toepassing zijnde wettelijke of internationale voorschriften voldoet.\n\n3. Bij elke goedgekeurde ontvanginrichting dient steeds het bewijs van goedkeuring of een namens de Minister gewaarmerkt afschrift daarvan aanwezig te zijn.\n\n4. Het bewijs van goedkeuring voor een ontvanginrichting als bedoeld in het eerste lid vervalt:\nvijf jaren na de datum van zijn uitreiking of zoveel eerder als de concessie, machtiging, aanvullende machtiging of ontheffing vervalt of wordt ingetrokken;\n\nindien wijzigingen worden aangebracht in de ontvanginrichting;\n\nindien de toezichthoudende ambtenaar constateert dat de ontvanginrichting niet of niet meer voldoet aan de gestelde technische eisen.\n\n\n5. Het bepaalde in het vierde lid, aanhef en onderdelen b en c, vindt eerst toepassing na zes weken ten einde de houder van de concessie, machtiging, aanvullende machtiging of ontheffing in de gelegenheid te stellen de nodige acties te ondernemen opdat binnen die periode de afgifte van een nieuw bewijs van goedkeuring kan plaatsvinden. Indien aan deze bepaling niet wordt voldaan dan dient het gebruik van de ontvanginrichting te worden gestaakt totdat voldaan is aan het gestelde in het eerste lid van dit artikel.",
+   "path": [
+    "HOOFDSTUK 7 Ontvanginrichting waarvoor een machtiging is vereist",
+    "§ 2. Technische keuring"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-70",
+   "title": "Artikel 70",
+   "number": "70",
+   "text": "1. Tot toepassing van de artikelen 15, vijfde lid, en 33, tweede lid, onderdeel c, van de landsverordening, wordt ten aanzien van ontvanginrichtingen als bedoeld in dit hoofdstuk slechts overgegaan nadat de machtiginghouder aan een terzake gegeven schriftelijke waarschuwing geen gevolg heeft gegeven dan wel geen gebruik heeft gemaakt van de hem gedurende een periode van ten minste drie weken geboden gelegenheid om alsnog aan de regels, voorschriften te voldoen.\n\n2. Het besluit tot het opleggen van een administratieve boete of het intrekken van de machtiging wordt de machtiginghouder schriftelijk medegedeeld.",
+   "path": [
+    "HOOFDSTUK 7 Ontvanginrichting waarvoor een machtiging is vereist",
+    "§ 3 Waarschuwing en administratieve boete, intrekking van de machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-71",
+   "title": "Artikel 71",
+   "number": "71",
+   "text": "Degene die het vervoer van goederen als beroep of bedrijf uitoefent is ten behoeve van het vervoer vrijgesteld van een machtiging bij dit besluit vereist voor ontvanginrichtingen, voorzover deze deugdelijk zijn verpakt en de naam, het adres en de woonplaats van de afzender en de geadresseerde daarbij zijn vermeld.",
+   "path": [
+    "HOOFDSTUK 7 Ontvanginrichting waarvoor een machtiging is vereist",
+    "§ 4 Vrijstelling van een machtiging"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-72",
+   "title": "Artikel 72",
+   "number": "72",
+   "text": "Het is een strafbaar feit als bedoeld in artikel 35, vierde lid, van de landsverordening om:\nhet verbod te overtreden, omschreven in de artikelen 16, 18, vierde lid, 22, eerste lid, 31, 32, eerste lid, 50, 51, vierde lid, 55, eerste lid, en 59;\n\nde verplichting het gebruik van de zendinrichting te staken welke ingevolge het bepaalde in artikel 28, eerste lid, onderdeel b, is opgelegd, niet na te leven;\n\nindien geen machtiging is vereist op grond van artikel 48, eerste lid, andere frequenties te gebruiken dan die welke ingevolge het tweede lid van dat artikel door de Minister zijn aangewezen;\n\nontvanginrichtingen bedoeld in de artikelen 65 en 66 aan te leggen, aanwezig te hebben of te gebruiken zonder de bij die bepalingen gevorderde machtiging.",
+   "path": [
+    "HOOFDSTUK 8 Strafbepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-73",
+   "title": "Artikel 73",
+   "number": "73",
+   "text": "Verklaringen van conformiteit die voor het tijdstip van inwerkingtreding van dit landsbesluit zijn afgegeven voor zend- of ontvanginrichtingen worden aangemerkt als een verklaring van conformiteit als bedoeld in artikel 21, eerste lid, onderscheidenlijk 54, eerste lid.",
+   "path": [
+    "HOOFDSTUK 10 Overgangs- en slotbepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-74",
+   "title": "Artikel 74",
+   "number": "74",
+   "text": "Zendinrichtingen en ontvanginrichtingen die behoren tot een model of een type, die zijn toegelaten vóór het tijdstip van het in werking treden van dit landsbesluit worden aangemerkt als inrichtingen die zijn toegelaten ingevolge artikel 22, eerste lid, onderscheidenlijk artikel 55, eerste lid. In een zodanig geval wordt de vóór het tijdstip van inwerkingtreding van dit landsbesluit verstrekte verklaring van toelating aangemerkt als een verklaring van toelating, bedoeld in artikel 23, eerste lid, onder-scheidenlijk 56, eerste lid.",
+   "path": [
+    "HOOFDSTUK 10 Overgangs- en slotbepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-75",
+   "title": "Artikel 75",
+   "number": "75",
+   "text": "Bewijzen van goedkeuring die voor het tijdstip van inwerkingtreding van dit landsbesluit zijn afgegeven voor zend- of ontvanginrichtingen worden aangemerkt als een bewijs van goedkeuring als bedoeld in artikel 38, eerste lid, onderscheidenlijk 69, eerste lid.",
+   "path": [
+    "HOOFDSTUK 10 Overgangs- en slotbepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-76",
+   "title": "Artikel 76",
+   "number": "76",
+   "text": "In afwijking van het bepaalde in de artikelen 18, eerste lid, en 51, eerste lid, blijven de technische eisen die vóór 1 januari 1996 door de Landsradio-Telecommunicatiedienst Nederlandse Antillen werden gehanteerd en die op het tijdstip van het in werking treden van dit landsbesluit door het Bureau Telecommunicatie worden gehanteerd, gelden tot het tijdstip waarop de Minister ingevolge evengenoemde artikelen nieuwe technische eisen heeft vastgesteld.",
+   "path": [
+    "HOOFDSTUK 10 Overgangs- en slotbepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-77",
+   "title": "Artikel 77",
+   "number": "77",
+   "text": "Dit landsbesluit treedt in werking met ingang van een bij landsbesluit te bepalen tijdstip.",
+   "path": [
+    "HOOFDSTUK 10 Overgangs- en slotbepalingen"
+   ]
+  },
+  {
+   "id": "cvdr144093-1-78",
+   "title": "Artikel 78",
+   "number": "78",
+   "text": "Dit landsbesluit kan worden aangehaald als: Landsbesluit radio-elektrische inrichtingen.",
+   "path": [
+    "HOOFDSTUK 10 Overgangs- en slotbepalingen"
+   ]
+  }
+ ]
+}

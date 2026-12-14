@@ -1,0 +1,154 @@
+{
+ "law_info": {
+  "name": "Beschikking gebruik hoogtemeter",
+  "official_title": "MINISTERIËLE BESCHIKKING MET ALGEMENE WERKING van de 20ste juni 2007 ter uitvoering van artikel 82, tweede lid, van het Landsbesluit luchtverkeer 2005 (Beschikking gebruik hoogtemeter)",
+  "slug": "cvdr144503-1",
+  "citation": "Archief · CVDR144503_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR144503/1",
+  "archive": true,
+  "subject": "ruimtelijke ordening, verkeer en vervoer",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "160057051b0433674cf91e51d88bb020f8c7b956845840ec5ff0f473c71acd21",
+  "article_count": 15,
+  "category": "Ruimtelijke ordening, verkeer en vervoer"
+ },
+ "articles": [
+  {
+   "id": "cvdr144503-1-1",
+   "title": "Begripsbepalingen",
+   "number": "",
+   "text": "",
+   "path": [
+    "Afdeling 1 Algemeen"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-2",
+   "title": "Artikel 1",
+   "number": "1",
+   "text": "In deze beschikking wordt verstaan onder:\ngrondkoers: de projectie op het aardoppervlak van de vliegbaan van een luchtvaartuig waarvan de richting wordt uitgedrukt in graden ten opzichte van het ware noorden afgekort T, het magnetische noorden afgekort M of het kaartnetnoorden afgekort G;\n\nvoet: de lengte gelijk aan 0.3048 m;\n\nhoogte: de verticale afstand tussen een vlak, een punt of een als punt te beschouwen voorwerp en een referentievlak, referentiepunt of als referentiepunt te beschouwen voorwerp;\n\nvliegniveau: een vlak van constante atmosferische druk in relatie tot het referentie-drukvlak van 1013.2 hectopascals (hPa), dat van soortgelijke vlakken is gescheiden door bepaalde drukintervallen;\n\novergangshoogte: de hoogte boven gemiddeld zeeniveau waarop en waar beneden de vlieghoogte wordt uitgedrukt in hoogte boven gemiddeld zeeniveau;\n\novergangsniveau: het laagst beschikbare vliegniveau boven de overgangshoogte;\n\nQFE: de atmosferische druk op het vliegveldniveau;\n\nQNH: de QFE herleid tot gemiddeld zeeniveau in de ICAO-standaardatmosfeer.",
+   "path": [
+    "Afdeling 1 Algemeen"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-3",
+   "title": "Vliegniveaus",
+   "number": "",
+   "text": "",
+   "path": [
+    "Afdeling 1 Algemeen"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-4",
+   "title": "Artikel 2",
+   "number": "2",
+   "text": "Vliegniveau nul is gelegen op het atmosferisch drukvlak van 1013,2 hPa. Opeenvolgende vliegniveaus zijn gescheiden door een drukinterval dat overeenkomst met ten minste 500 voet in de ICAO-standaardatmosfeer.\n\nEen vliegniveau wordt aangeduid met de hoofdletters FL gevolgd door een getal, dat overeenkomt met een honderdste deel van de desbetreffende drukhoogte in voeten in de ICAO-standaardatmosfeer.",
+   "path": [
+    "Afdeling 1 Algemeen"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-5",
+   "title": "Overgangshoogte en overgangsniveau",
+   "number": "",
+   "text": "",
+   "path": [
+    "Afdeling 1 Algemeen"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-6",
+   "title": "Artikel 3",
+   "number": "3",
+   "text": "1. De overgangshoogte in het vluchtinformatiegebied Curaçao is 2500 voet en in het Sint Maarten TMA 5000 voet.\n\n2. Het overgangsniveau in het vluchtinformatiegebied Curaçao is Fl 40 en in het Sint Maarten TMA Fl 65.",
+   "path": [
+    "Afdeling 1 Algemeen"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-7",
+   "title": "Artikel 4",
+   "number": "4",
+   "text": "Voor genoemde luchtvaartterreinen wordt tenminste elk uur door de Meteorologische Dienst van de Nederlandse Antillen en Aruba de QNH geregistreerd en zo snel mogelijk aan de luchtverkeersdiensten doorgegeven.",
+   "path": [
+    "Afdeling 1 Algemeen"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-8",
+   "title": "Hoogtemeterinstelling",
+   "number": "",
+   "text": "",
+   "path": [
+    "Afdeling II Gebruik hoogtemeter"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-9",
+   "title": "Artikel 5",
+   "number": "5",
+   "text": "1. Vóór de aanvang van een vlucht wordt elke drukhoogtemeter gecontroleerd op juiste aanwijzing.\n\n2. Vóór het opstijgen wordt tenminste één drukhoogtemeter ingesteld op de QNH van het luchtvaartterrein en wordt de hoogte van het luchtvaartuig uitgedrukt in voeten boven zeeniveau tot en met het bereiken van de overgangshoogte.\n\n3. Bij het tijdens de stijgvlucht passeren van de overgangshoogte wordt tenminste één drukhoogtemeter ingesteld op de drukwaarde van 1013.2 hPa en wordt de hoogte van het luchtvaartuig uitgedrukt in termen van vliegniveau.\n\n4. Tijdens een vlucht op een kruishoogte liggende tussen de overgangshoogte en het overgangsniveau wordt tenminste één drukhoogtemeter ingesteld op de drukwaarde van 1013.2 hpa en wordt de hoogte van het luchtvaartuig uitgedrukt in termen van vliegniveau.\n\n5. Bij het tijdens de daalvlucht passeren van het overgangsniveau wordt tenminste één drukhoogtemeter ingesteld op de QNH van het luchtvaartterrein en wordt de hoogte van het luchtvaartuig uitgedrukt in voeten boven zeeniveau",
+   "path": [
+    "Afdeling II Gebruik hoogtemeter"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-10",
+   "title": "Artikel 6",
+   "number": "6",
+   "text": "De instelling op QNH  kan reeds vóór het passeren van het overgangsniveau geschieden, indien de betrokken luchtverkeersleidingsdienst – na het verstrekken van de naderingsklaring – toestaat om vlieghoogte uit te drukken in hoogte boven gemiddeld zeeniveau uitgedrukt in voeten nadat de einddaling is ingezet en wordt voorzien dat boven de overgangshoogte geen horizontale vlucht meer zal plaatsvinden.",
+   "path": [
+    "Afdeling II Gebruik hoogtemeter"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-11",
+   "title": "Algemeen",
+   "number": "",
+   "text": "",
+   "path": [
+    "Afdeling III Kruishoogte"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-12",
+   "title": "Artikel 7",
+   "number": "7",
+   "text": "Kruishoogte en andere vlieghoogtes moeten worden uitgedrukt in:\nhoogte boven zeeniveau uitgedrukt in voeten op of beneden de overgangshoogte. In dit geval is tenminste één drukhoogtemeter ingesteld op de QNH van het dichtstbijzijnde luchtvaartterrein;\n\nvliegniveau op of boven het overgangsniveau;\n\nvliegniveau tijdens stijgvlucht tussen de overgangshoogte en het overgangsniveau;\n\nhoogte boven zeeniveau uitgedrukt in voeten tijdens daalvlucht tussen overgangsniveau en overgangshoogte;\n\nvliegniveau bij een kruisvlucht liggende tussen de overgangshoogte en het overgangsniveau.",
+   "path": [
+    "Afdeling III Kruishoogte"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-13",
+   "title": "Artikel 8",
+   "number": "8",
+   "text": "1. Een horizontaal deel van een VFR-vlucht boven 3000 voet (900m) binnen het vluchtinformatiegebied Curaçao boven de grond of het water moet worden uitgevoerd op een vliegniveau als aangegeven in de bij deze beschikking behorende bijlage.\n\n2. Een horizontaal deel van een VFR-vlucht boven 5000 voet (1500m) binnen het Sint Maarten TMA boven de grond of het water moet worden uitgevoerd op een vliegniveau als aangegeven in de bij deze beschikking behorende bijlage.\n\n3. Een horizontaal deel van een gecontroleerde vlucht binnen een luchtverkeersleidingsgebied moet worden uitgevoerd op een kruishoogte als in de bij deze beschikking behorende bijlage aangegeven voor een IFR-vlucht behoudens dat de correlatie tussen vlieghoogten en de magnetische grondkoers niet van toepassing zal zijn wanneer anderzijds aangeduid in klaringen.\n\n4. Een horizontaal deel van een IFR-vlucht buiten een luchtverkeersleidingsgebied moet worden uitgevoerd op een kruishoogte als aangegeven in de bij deze beschikking behorende bijlage.",
+   "path": [
+    "Afdeling III Kruishoogte"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-14",
+   "title": "Artikel 9",
+   "number": "9",
+   "text": "Deze beschikking treedt in werking met ingang van de dag na die der uitgifte van het Publicatieblad, waarin zij geplaatst is.",
+   "path": [
+    "Afdeling III Kruishoogte"
+   ]
+  },
+  {
+   "id": "cvdr144503-1-15",
+   "title": "Artikel 10",
+   "number": "10",
+   "text": "Deze beschikking wordt aangehaald als: Beschikking gebruik hoogtemeter.",
+   "path": [
+    "Afdeling III Kruishoogte"
+   ]
+  }
+ ]
+}

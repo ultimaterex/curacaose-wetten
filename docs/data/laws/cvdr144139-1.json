@@ -1,0 +1,47 @@
+{
+ "law_info": {
+  "name": "Luchtvaartfaciliteitengelden",
+  "official_title": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN, ter uitvoering van artikel 2 van de Landsverordening Luchtvaartfaciliteitengelden",
+  "slug": "cvdr144139-1",
+  "citation": "Archief · CVDR144139_1 · 2010-10-10",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR144139/1",
+  "archive": true,
+  "subject": "financiën en economie",
+  "effective": "2010-10-10",
+  "end": "",
+  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "sha256": "9b26598aaf49011e732cd36729d7a92f4552d05c52182aeb150c0b520c380550",
+  "article_count": 4,
+  "category": "Financiën en economie"
+ },
+ "articles": [
+  {
+   "id": "cvdr144139-1-1",
+   "title": "Artikel 1",
+   "number": "1",
+   "text": "1. Luchtvaartfaciliteitengelden worden berekend op basis van de formule:\nr = ti x d x p, waarin\nr = vergoeding\nti= het eenheidstarief van Nederlands-Antilliaanse guldens, waarvan de waarde periodiek wordt vastgesteld door de Minister overeenkomstig de in de bij dit landsbesluit behorende bijlage opgenomen Standard rules for determination of en route air navigation facility charges.\nd = faktor afstand, gelijk aan het door honderd gedeelde aantal kilometers, gemeten langs de grootcirkel tussen:\nhet luchtvaartterrein waarvan wordt vertrokken of het punt waar het luchtruim als bedoeld in artikel 3, eerste lid, van de Landsverordening Luchtvaartfaciliteitengelden wordt binnengevlogen en het luchtvaartterrein waarop de eerstvolgende landing wordt uitgevoerd of het punt waar het bovenbedoelde luchtruim wordt verlaten.\nDeze punten worden gekozen met inachtneming van de meest gebruikelijke route tussen twee luchtvaartterreinen of, indien deze niet kan worden bepaald, de kortste route.\nBij elke start of landing wordt de afstand met twintig kilometer verminderd. De meest gebruikelijke route in de betekenis van de voorgaande alinea wordt jaarlijks uiterlijk op 1 november herzien ten einde rekening te houden met eventuele wijzigingen in het routestelsel of de verkeersstruktuur.\np = de vierkantswortel van het getal dat verkregen wordt door het maximaal toegelaten totaalgewicht (\"maximum certificated take-off weight\") van het luchtvaartuig uitgedrukt in tonnen te delen door 50, welke uitkomst zal worden uitgedrukt in een getal met 2 decimalen.\n\n2. Wanneer een betalingsplichtige genoemd in artikel 3 van de Landsverordening Luchtvaartfaciliteitengelden twee of meer luchtvaartuigen van hetzelfde type, maar in verschillende uitvoeringen te zijner beschikking heeft, zal als het gewicht voor de berekening als bedoeld in het vorige lid worden genomen het gemiddelde van de maximaal toegelaten totaalgewichten van de verschillende uitvoeringen.\nDeze berekening zal tenminste ieder jaar worden herhaald. Mochten geen gegevens ter beschikking zijn gesteld, dan zal bij de berekening het gewicht van de zwaarste uitvoering van dat type luchtvaartuig worden genomen.",
+   "path": []
+  },
+  {
+   "id": "cvdr144139-1-2",
+   "title": "Artikel 2",
+   "number": "2",
+   "text": "De luchtvaartfaciliteitengelden moeten worden voldaan in Nederlands-Antilliaanse valuta.",
+   "path": []
+  },
+  {
+   "id": "cvdr144139-1-3",
+   "title": "Artikel 3",
+   "number": "3",
+   "text": "De luchtvaartfaciliteitengelden moeten door de betalingsplichtigen genoemd in artikel 3 van de Landsverordening Luchtvaartfaciliteitengelden worden betaald binnen 30 dagen na die der verzending van de faktuur door het Departement van Luchtvaart.",
+   "path": []
+  },
+  {
+   "id": "cvdr144139-1-4",
+   "title": "Artikel 4",
+   "number": "4",
+   "text": "Dit besluit treedt in werking op het tijdstip, waarop de Landsverordening Luchtvaartfaciliteitengelden in werking treedt.",
+   "path": []
+  }
+ ]
+}
