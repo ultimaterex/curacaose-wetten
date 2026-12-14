@@ -17,9 +17,11 @@ For reproducibility, append a commit hash after a # in the GitHub argument. An e
 
 | Tool | Example arguments |
 | --- | --- |
+| search_register | `{"query":"minimumloon"}` |
 | list_all_laws | `{"category":"Arbeid","offset":0}` |
 | search_legislation | `{"query":"minimumloon","archive":false,"limit":5}` |
 | get_law_structure | `{"slug":"cvdr143989-1"}` |
 | get_article | `{"law_slug":"cvdr143989-1","article_id_or_number":"1613a"}` |
 
 Use the returned next_offset to continue a listing. Search includes historical texts by default. The legal_consultation prompt accepts a topic. The data includes historical versions from 2010 and publications that may have been amended or withdrawn. Check the source and applicability before relying on a result.
+

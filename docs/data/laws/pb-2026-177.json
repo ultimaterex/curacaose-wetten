@@ -1,0 +1,72 @@
+{
+ "law_info": {
+  "name": "Landsbesluit, houdende algemene maatregelen ter uitvoering van artikel 2 van de Landsverordening Luchtvaartfaciliteitengelden",
+  "slug": "pb-2026-177",
+  "citation": "P.B. 2026, no. 177 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-2-van-de-landsverordening-luchtvaartfaciliteitengelden/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/08/177-GT.-Lbham-tuv-art-2-Lvo.-Luchtvaartfaciliteitengelden.pdf",
+  "article_count": 6,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 177 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Verkeer, Vervoer & Ruimtelijke Planning",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "01-10-1985",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IX Verkeer en vervoer )"
+  },
+  "content_sha256": "a9ef77eaca64803d8200554b55d3a4daa3bc9346298ce3c452e2243d1c0f3bc2",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Ruimtelijke ordening, verkeer en vervoer"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-177-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n1-10-1985 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 177 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-177-r2",
+   "title": "Artikel 1",
+   "text": "1. Luchtvaartfaciliteitengelden worden berekend op basis van de formule:\nr | = | x d x p, waarin\nr | = | vergoeding;\n| = | het eenheidstarief in Caribische guldens, waarvan de waarde periodiek wordt vastgesteld door de Minister overeenkomstig de in de bij dit landsbesluit behorende bijlage opgenomen Standard rules for determination of en route air navigation facility charges;\nd | = | factor afstand, gelijk aan het door honderd gedeelde aantal kilometers, gemeten langs de grootcirkel tussen: het luchtvaartterrein waarvan wordt vertrokken of het punt waar het luchtruim als bedoeld in artikel 3, eerste lid, van de Landsverordening Luchtvaartfaciliteitengelden wordt binnengevlogen en het luchtvaartterrein waarop de eerstvolgende landing wordt uitgevoerd of het punt waar het bovenbedoelde luchtruim wordt verlaten. Deze punten worden gekozen met inachtneming van de meest gebruikelijke route tussen twee luchtvaartterreinen of, indien deze niet kan worden bepaald, de kortste route. Bij elke start of landing wordt de afstand met twintig kilometer verminderd. De meest gebruikelijke route in de betekenis van de voorgaande alinea wordt jaarlijks uiterlijk op 1 november herzien ten einde rekening te houden met eventuele wijzigingen in het routestelsel of de verkeersstructuur.\np | = | de vierkantswortel van het getal dat verkregen wordt door het maximaal toegelaten totaalgewicht (“maximum certificated take-off weight”) van het luchtvaartuig uitgedrukt in tonnen te delen door 50, welke uitkomst zal worden uitgedrukt in een getal met 2 decimalen.\n2. Wanneer een betalingsplichtige genoemd in artikel 3 van de Landsverordening Luchtvaartfaciliteitengelden twee of meer luchtvaartuigen van hetzelfde type, maar in verschillende uitvoeringen te zijner beschikking heeft, zal als het gewicht voor de berekening als bedoeld in het vorige lid worden genomen het gemiddelde van de maximaal toegelaten totaalgewichten van de verschillende uitvoeringen.\nDeze berekening zal tenminste ieder jaar worden herhaald. Mochten geen gegevens ter beschikking zijn gesteld, dan zal bij de berekening het gewicht van de zwaarste uitvoering van dat type luchtvaartuig worden genomen.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-177-r3",
+   "title": "Artikel 2",
+   "text": "De luchtvaartfaciliteitengelden moeten worden voldaan in Caribische gulden.",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  },
+  {
+   "id": "pb-2026-177-r4",
+   "title": "Artikel 3",
+   "text": "De luchtvaartfaciliteitengelden moeten door de betalingsplichtigen genoemd in artikel 3 van de Landsverordening Luchtvaartfaciliteitengelden worden betaald binnen 30 dagen na die van de verzending van de factuur door de Dutch Caribbean Air Navigation Service Provider",
+   "path": [],
+   "number": "3",
+   "anchor": "4"
+  },
+  {
+   "id": "pb-2026-177-r5",
+   "title": "Artikel 4",
+   "text": "(vervallen)",
+   "path": [],
+   "number": "4",
+   "anchor": "5"
+  },
+  {
+   "id": "pb-2026-177-r6",
+   "title": "Bijlage",
+   "text": "Bijlage bij Landsbesluit, houdende algemene maatregelen ter uitvoering van artikel 2 van de Landsverordening Luchtvaartfaciliteitengelden",
+   "path": [],
+   "number": "",
+   "anchor": "6"
+  }
+ ]
+}

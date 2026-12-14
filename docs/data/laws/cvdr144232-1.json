@@ -103,7 +103,8 @@
    "path": [
     "Hoofdstuk I",
     "Titel 1 Algemene bepalingen"
-   ]
+   ],
+   "heading_only": true
   },
   {
    "id": "cvdr144232-1-10",
@@ -463,7 +464,8 @@
    "path": [
     "Hoofdstuk I",
     "Afdeling 3 Overige voorwaarden voor bekostiging uit de openbare kas van het bijzonder onderwijs"
-   ]
+   ],
+   "heading_only": true
   },
   {
    "id": "cvdr144232-1-46",

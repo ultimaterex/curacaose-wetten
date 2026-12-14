@@ -104,28 +104,35 @@
    "title": "Strafbepaling",
    "number": "",
    "text": "",
-   "path": []
+   "path": [],
+   "heading_only": true
   },
   {
    "id": "cvdr144565-1-14",
    "title": "Artikel 13",
    "number": "13",
    "text": "De kapitein, alsmede de reder, de eigenaar, de rompbevrachter dan wel hun wettelijke vertegenwoordiger, die niet voldoet aan een der verplichtingen vermeld in de artikelen 4, vierde lid, en 10, tweede en derde lid, begaat een overtreding in de zin van artikel 27 van de Meetbrievenlandsverordening 1986.",
-   "path": []
+   "path": [
+    "Strafbepaling"
+   ]
   },
   {
    "id": "cvdr144565-1-15",
    "title": "Artikel 14",
    "number": "14",
    "text": "Dit landsbesluit treedt in werking met ingang van de dag na die der uitgifte van het Publicatieblad, waarin het geplaatst is en werkt, met uitzondering van artikel 13, terug tot en met 18 juli 1994.",
-   "path": []
+   "path": [
+    "Strafbepaling"
+   ]
   },
   {
    "id": "cvdr144565-1-16",
    "title": "Artikel 15",
    "number": "15",
    "text": "Dit landsbesluit kan worden aangehaald als: Meetbrievenlandsbesluit.",
-   "path": []
+   "path": [
+    "Strafbepaling"
+   ]
   }
  ]
 }

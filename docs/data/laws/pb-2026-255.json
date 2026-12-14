@@ -1,0 +1,48 @@
+{
+ "law_info": {
+  "name": "Landsbesluit erkende effectenbeurzen",
+  "slug": "pb-2026-255",
+  "citation": "P.B. 2026, no. 255 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-erkende-effectenbeurzen/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/11/255.-GT.-Lb-erkende-effectenbeurzen.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 255 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "JustitieFinanciën",
+   "Datum ondertekening": "10-09-2026",
+   "Datum inwerktreding": "23-01-1991",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK X Economische aangelegenheden)"
+  },
+  "content_sha256": "88455a14d2b065ac384d4e464ba4cd37466502f8f5187d49ef5e5e397d946c2f",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Overig"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-255-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n23-01-1991 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 255 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-255-r2",
+   "title": "Artikel 1",
+   "text": "De erkende effectenbeurzen, als bedoeld in artikel 1, sub d, van de Landsverordening zeggenschap in ter beurze genoteerde vennootschappen zijn de beurzen gehouden:\na. te Amsterdam, door de Vereniging voor de Effectenhandel;\nb. te Frankfurt, Duitsland, door de Frankfurter Wertpapier Borse;\nc. te Londen, Verenigd Koninkrijk, door The International Stock Exchange of the United Kingdom and the Republic of Ireland Limited;\nd. te New York, staat New York, Verenigde Staten van Amerika, door de New York Stock Exchange Inc.;\ne. te Parijs, Frankrijk, door de Societe des Bourses Francaises; en\nf. te Tokyo, Japan, door de Tokyo Stock Exchange.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-255-r3",
+   "title": "Artikel 2",
+   "text": "Dit landsbesluit, houdende algemene maatregelen, wordt aangehaald als: Landsbesluit erkende effectenbeurzen.",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  }
+ ]
+}

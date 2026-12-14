@@ -1,0 +1,48 @@
+{
+ "law_info": {
+  "name": "Landsbesluit aanwijzing havenfaciliteiten",
+  "slug": "pb-2026-208",
+  "citation": "P.B. 2026, no. 208 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-aanwijzing-havenfaciliteiten/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/08/208-GT.-Lb-aanwijzing-havenfaciliteiten.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 208 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Economische Ontwikkeling",
+   "Datum ondertekening": "28-05-2026",
+   "Datum inwerktreding": "11-01-2007",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK X Economische aangelegenheden)"
+  },
+  "content_sha256": "1f67e78d164553e16c7b4dda30643c59ed0fd67257026db276c0ba7123a38b47",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Ruimtelijke ordening, verkeer en vervoer"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-208-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n11-01-2007 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 208 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-208-r2",
+   "title": "Artikel 1",
+   "text": "Tot de havenfaciliteiten worden aangewezen:\n1. de Megapier;\n2. de Matheywerf (Otrabandawerven);\n3. Mijnmaatschappij Curaçao B.V.;\n4. Curaçao Port Services N.V.;\n5. Curaçao Refinery Utilities B.V.;\n6. N.V. Curaçaosche Dok Maatschappij.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-208-r3",
+   "title": "Artikel 2",
+   "text": "Dit landsbesluit, houdende algemene maatregelen, wordt aangehaald als: Landsbesluit aanwijzing havenfaciliteiten.",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  }
+ ]
+}

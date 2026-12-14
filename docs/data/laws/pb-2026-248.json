@@ -1,0 +1,48 @@
+{
+ "law_info": {
+  "name": "Landsbesluit houdende algemene maatregelen van de 24ste januari 1961 ter uitvoering van het eerste lid onder d van artikel 30 van de Landsverordening op de geneesmiddelenvoorziening",
+  "slug": "pb-2026-248",
+  "citation": "P.B. 2026, no. 248 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-van-de-24ste-januari-1961-ter-uitvoering-van-het-eerste-lid-onder-d-van-artikel-30-van-de-landsverordening-op-de-geneesmiddelenvoorziening/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/11/248.-GT-lbham-tuv-art-30-lid-1-lvo.-geneesmvrz.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 248 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Gezondheid, Milieu & Natuur",
+   "Datum ondertekening": "10-09-2026",
+   "Datum inwerktreding": "01-02-1961",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VII Openbare gezondheid)"
+  },
+  "content_sha256": "1d02962644d2ec17928d45c4254a5b361c6f22b3f0a495b726c1106e252a4d75",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Maatschappelijke zorg en welzijn"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-248-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n01-02-1961 | n.v.t | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 248 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-248-r2",
+   "title": "Artikel 1",
+   "text": "De geneesmiddelen, in de laatste uitgave van de Nederlandse Farmacopee met het teken O aangeduid, moeten in elke apotheek steeds schouwbaar voorhanden zijn.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-248-r3",
+   "title": "Artikel 2",
+   "text": "(vervallen)",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  }
+ ]
+}

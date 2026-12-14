@@ -39,3 +39,11 @@ dialog p{margin:12px 0}
 #reader-toc-links a{white-space:normal}
 #main-content{overflow-wrap:anywhere}
 @media(max-width:670px){#mcp-open{font-size:11px;white-space:nowrap;padding:7px}#category,#version{width:100%}#reader-slug-badge{white-space:normal}#global-search-input{padding-left:28px}}
+#register-panel{border:1px solid #8885;border-radius:12px;padding:16px;font-size:14px}
+#register-panel summary,.notice summary{font-weight:600;cursor:pointer}
+#register-panel p,.notice details{margin-top:8px}
+#register-query{width:100%;padding:10px;border:1px solid #8886;border-radius:8px;margin:12px 0;background:transparent}
+#register-hits>div{border-top:1px solid #8884;padding:12px 0}
+#register-hits a{text-decoration:underline;text-underline-offset:3px}
+#register-count,#register-hits p{font-size:12px;opacity:.8;margin:8px 0}
+@media(max-width:670px){#global-search-input{padding-left:35px}}

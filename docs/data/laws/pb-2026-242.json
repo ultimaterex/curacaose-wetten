@@ -1,0 +1,48 @@
+{
+ "law_info": {
+  "name": "Landsbesluit vergoeding D.V. 1 formulier",
+  "slug": "pb-2026-242",
+  "citation": "P.B. 2026, no. 242 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-vergoeding-d-v-1-formulier/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/11/242.-GT.-Landsbesluit-vergoeding-D.V.-1-formulier.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 242 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "10-09-2026",
+   "Datum inwerktreding": "21-06-2003",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IV Belastingen)"
+  },
+  "content_sha256": "3d7d77197fe99c520bb764341911aead5ae3b7fed1c715273881266a6fc6aaee",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Overig"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-242-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n21-06-2003 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 242 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-242-r2",
+   "title": "Artikel 1",
+   "text": "Het formulier bedoeld in artikel 11, derde lid, van de Landsverordening tarief van invoerrechten is tegen betaling van Cg 0,50 cent te verkrijgen bij de Inspectie der Invoerrechten en Accijnzen.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-242-r3",
+   "title": "Artikel 2",
+   "text": "1. (vervallen)\n2. Dit landsbesluit, houdende algemene maatregelen, wordt aangehaald als: Landsbesluit vergoeding D.V. 1 formulier.",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  }
+ ]
+}

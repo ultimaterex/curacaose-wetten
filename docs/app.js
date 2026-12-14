@@ -337,9 +337,11 @@ function renderLawReaderPage(data, pageNum) {
   el.readerSlugBadge.innerHTML = '<a class="underline" target="_blank" rel="noopener"> </a>';
   const pdf = el.readerSlugBadge.firstElementChild;
   pdf.href = meta.source;
-  pdf.textContent = meta.citation + (meta.archive?' ↗ Bron':' ↗ PDF');
+  pdf.textContent = meta.citation + (meta.archive||meta.portal?' ↗ Bron':' ↗ PDF');
   const note=document.querySelector('.notice');
   note.textContent=meta.status+' ';
+  if(meta.pdf)note.insertAdjacentHTML('beforeend',`<a class="underline" href="${escapeHtml(meta.pdf)}" target="_blank" rel="noopener">Officiële PDF ↗</a> `);
+  if(meta.register_info)note.insertAdjacentHTML('beforeend',`<details><summary>Gegevens uit het register</summary>${Object.entries(meta.register_info).map(([k,v])=>'<p><strong>'+escapeHtml(k)+'</strong> · '+escapeHtml(v)+'</p>').join('')}</details>`);
   if(meta.related)note.insertAdjacentHTML('beforeend',`<a class="underline" href="#/law/${meta.related}">Gerelateerde publicatie ↗</a> `);
   if(meta.evidence)note.insertAdjacentHTML('beforeend',`<a class="underline" href="${meta.evidence}">Klapper ↗</a>`);
 
@@ -405,6 +407,10 @@ function renderLawReaderPage(data, pageNum) {
       if(heading!==lastPath[i])htmlChunks.push(`<h3 class="heading depth-${i}">${escapeHtml(heading)}</h3>`);
     });
     lastPath=path;
+    if(art.heading_only){
+      htmlChunks.push(`<h3 class="heading" id="art-${art.id}">${escapeHtml(art.title)} <small>· Zonder aparte tekst in de bronextractie</small></h3>`);
+      continue;
+    }
     const formattedText = formatLegalText(art.text);
 
     // Article Card with muted zinc styling and micro-interactions
@@ -855,10 +861,30 @@ async function showCoverage(){
    const lookup=new Map(state.laws.map(l=>[l.slug,l]));
    const list=ids=>ids.map(id=>{const l=lookup.get(id);return l?`<li><a href="#/law/${id}">${escapeHtml(l.name)} · ${escapeHtml(l.citation)}</a></li>`:`<li>${id} ontbreekt</li>`}).join('');
    el.innerHTML=`<h2>Dekking van de collectie</h2>
-   <p>${state.laws.length-archive} publicaties uit Curaçao en ${archive} van de ${r.registry} historische registerversies van 10 oktober 2010. Dit is geen telling van alle geldende wetten.</p>
-   <h2>Arbeid</h2><p>De <a href="${r.chapter}">Klapper, hoofdstuk XI</a> tot en met P.B. 2025, no. 135 bevat ${r.gt.length} unieke verwijzingen naar geconsolideerde teksten (GT). De vergelijking telt alleen deze verwijzingen. Andere regelingen, besluiten, verdragen en latere wijzigingen zijn niet volledig gecontroleerd.</p>
+   <p>${state.laws.length-archive} publicaties uit Curaçao en ${archive} van de ${r.registry} historische registerversies van 10 oktober 2010. Het afzonderlijke register op de startpagina bevat ${r.references} verwijzingen uit de jaaroverzichten. Dit is geen telling van alle geldende wetten.</p>
+   <h2>Arbeid</h2><p>De hoofdstukken XI van de <a href="${r.chapter}">Klapper P.B. (t/m 2026, nr. 98)</a> en de <a href="${r.island}">Klapper A.B. (t/m 2026, nr. 61)</a> bevatten samen ${r.gt.length} unieke verwijzingen naar geconsolideerde teksten (GT). De vergelijking telt alleen deze verwijzingen. Andere regelingen, besluiten, verdragen en latere wijzigingen zijn niet volledig gecontroleerd.</p>
    <details><summary>${r.gt.filter(id=>lookup.has(id)).length} van ${r.gt.length} GT-publicaties opgenomen</summary><ul>${list(r.gt)}</ul></details>
-   <details><summary>Aanvullende arbeidswetgeving en historische teksten</summary><ul>${list(['pb-2022-65','pb-2025-95','pb-2025-236','cvdr143989-1','cvdr143671-1','cvdr143703-1','cvdr143734-1'])}</ul></details>
+   <details><summary>Aanvullende arbeidswetgeving en historische teksten</summary><ul>${list(['pb-2022-65','pb-2025-95','pb-2025-236','cvdr143989-1','cvdr143671-1','pb-2026-196','pb-2026-8'])}</ul></details>
    <details><summary>${r.missing.length} registerteksten zonder leesbare import</summary><ul>${r.missing.map(x=>`<li><a href="${escapeHtml(x.source)}">${escapeHtml(x.name)}</a></li>`).join('')}</ul></details>`;
  }catch{el.textContent='Dekkingsrapport niet beschikbaar.'}
 }
+const panel=document.getElementById('register-panel');
+panel.ontoggle=async()=>{
+ if(!panel.open||panel.dataset.loaded)return;
+ const input=document.getElementById('register-query'),only=document.getElementById('only-links'),more=document.getElementById('register-more'),count=document.getElementById('register-count');
+ count.textContent='Register laden…';
+ try{
+   const rows=await (await fetch('data/register.json')).json();
+   let n=15;
+   const render=()=>{
+     const terms=fold(input.value.trim()).split(/\s+/);
+     const hits=rows.filter(x=>(!only.checked||!x.local)&&terms.every(w=>fold(x.name+' '+x.ref+' '+x.pb).includes(w)));
+     count.textContent=hits.length+' verwijzingen';
+     document.getElementById('register-hits').innerHTML=hits.slice(0,n).map(x=>`<div><a href="${escapeHtml(x.url)}" target="_blank" rel="noopener">${escapeHtml(x.name)} ↗</a><p>${escapeHtml(x.ref)} · ${x.local?`<a href="#/law/${x.pb}">P.B. in de lezer</a>`:'Alleen bronlink'}</p></div>`).join('');
+     more.hidden=n>=hits.length;
+   };
+   input.oninput=only.onchange=()=>{n=15;render()};
+   more.onclick=()=>{n+=15;render()};
+   render();panel.dataset.loaded='1';
+ }catch{count.textContent='Sluit en open het register om opnieuw te proberen.'}
+};

@@ -62,21 +62,26 @@
    "title": "Overgangsbepalingen",
    "number": "",
    "text": "",
-   "path": []
+   "path": [],
+   "heading_only": true
   },
   {
    "id": "cvdr144243-1-8",
    "title": "Artikel 7",
    "number": "7",
    "text": "De personen die reeds dienstwoningen bewonen waarmee geen schriftelijke overeenkomst van huur en verhuur is aangegaan, worden geacht een overeenkomst van huur en verhuur te zijn aangegaan, welke in overeenstemming is met dit landsbesluit houdende algemene maatregelen.",
-   "path": []
+   "path": [
+    "Overgangsbepalingen"
+   ]
   },
   {
    "id": "cvdr144243-1-9",
    "title": "Artikel 8",
    "number": "8",
    "text": "Dit landsbesluit, dat kan worden aangehaald als “Landswoningregeling”, treedt in werking met ingang van de dag na die der uitgifte van het Publicatieblad, waarin het geplaatst is, en werkt terug tot en met 1 januari 1987.",
-   "path": []
+   "path": [
+    "Overgangsbepalingen"
+   ]
   }
  ]
 }

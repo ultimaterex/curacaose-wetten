@@ -20,5 +20,8 @@ try {
  const b=await call('get_article',{law_slug:'pb-2025-236',article_id_or_number:'2'});
  assert(b.text.includes('1 januari 2026'));
  assert((await call('list_all_laws',{category:'Arbeid'})).total>22);
+ assert((await call('search_register',{query:'minimumloon'})).total>0);
+ const c=await call('get_article',{law_slug:'pb-2026-98',article_id_or_number:'1'});
+ assert(c.pdf.endsWith('.pdf')&&c.text.includes('landsbemiddelaar'));
  console.log('OK');
 }finally{await client.close()}

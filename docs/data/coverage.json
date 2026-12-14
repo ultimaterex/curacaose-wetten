@@ -1,11 +1,13 @@
 {
- "chapter": "https://gobiernu.cw/wp-content/uploads/2025/09/Klapper-P.B.-Hoofdstuk.-XI.-ARBEID-1-Update-tot-en-met-P.B.-2025-no.-135-GT.pdf",
+ "chapter": "https://gobiernu.cw/wp-content/uploads/2026/04/Klapper-P.B.-Hoofdstuk.-XI.-ARBEID-1-Update-tot-en-met-P.B.-2026-no.-98-GT.pdf",
+ "island": "https://gobiernu.cw/wp-content/uploads/2026/04/Klapper-A.B.-Hoofdstuk-XI-Arbeid-Update-tot-en-met-P.B.-2026-no.-61-GT.pdf",
  "gt": [
   "pb-2022-123",
   "pb-2022-135",
   "pb-2022-68",
   "pb-2022-69",
   "pb-2022-85",
+  "pb-2022-86",
   "pb-2022-89",
   "pb-2022-92",
   "pb-2022-93",
@@ -13,6 +15,7 @@
   "pb-2023-17",
   "pb-2023-32",
   "pb-2023-65",
+  "pb-2023-66",
   "pb-2023-84",
   "pb-2024-116",
   "pb-2024-127",
@@ -20,10 +23,22 @@
   "pb-2024-39",
   "pb-2024-62",
   "pb-2024-69",
+  "pb-2024-87",
   "pb-2025-105",
   "pb-2025-135",
-  "pb-2025-45"
+  "pb-2025-45",
+  "pb-2026-25",
+  "pb-2026-46",
+  "pb-2026-47",
+  "pb-2026-48",
+  "pb-2026-61",
+  "pb-2026-65",
+  "pb-2026-8",
+  "pb-2026-96",
+  "pb-2026-97",
+  "pb-2026-98"
  ],
  "registry": 1620,
- "missing": []
+ "missing": [],
+ "references": 2676
 }

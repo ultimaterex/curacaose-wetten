@@ -20,42 +20,53 @@
    "title": "Onderdeel 1",
    "number": "",
    "text": "",
-   "path": []
+   "path": [],
+   "heading_only": true
   },
   {
    "id": "cvdr144201-1-2",
    "title": "Artikel 1",
    "number": "1",
    "text": "1. Het gebruik van meeteenheden met betrekking tot lucht- en grondoperaties in de burgerluchtvaart, die zijn neergelegd in Bijlage 5 van het Verdrag geschiedt met inachtneming van de voorschriften zoals opgenomen in de bij deze beschikking behorende bijlage.\n\n2. Op deze beschikking zijn van toepassing de begripsbepalingen zoals neergelegd in de bij deze beschikking behorende bijlage.",
-   "path": []
+   "path": [
+    "Onderdeel 1"
+   ]
   },
   {
    "id": "cvdr144201-1-3",
    "title": "Artikel 2",
    "number": "2",
    "text": "1. Bij de lucht- en grondoperaties in de burgerluchtvaart wordt gebruik gemaakt van de standaard meeteenheden (SI Units) zoals neergelegd in tabel 20-4 van de, bij deze beschikking behorende bijlage.\n\n2. In onderstaande gevallen worden de niet standaard meeteenheden (non SI units) zoals neergelegd in tabel 20-3 van de bij deze beschikking behorende bijlage gebruikt totdat conform hoofdstuk 20.3 van de bij deze beschikking behorende bijlage het gebruik hiervan beëindigd wordt op de data vastgesteld door de Raad van de ICAO:\nafstand gebruikt gedurende navigatie en positiemeldingen;\n\nde verticale afstand gemeten vanaf gemiddeld zeeniveau tot een vlak, een punt of een als een punt te beschouwen voorwerp (altitude);\n\nde verticale afstand gemeten vanaf gemiddeld zeeniveau tot een punt of een vlak op of bevestigd aan de aardoppervlak (elevation);\n\nde verticale afstand gemeten vanaf een referentievlak tot een vlak, een punt of een als een punt te beschouwen voorwerp (height);\n\nhorizontale snelheid;\n\nverticale snelheid.",
-   "path": []
+   "path": [
+    "Onderdeel 1"
+   ]
   },
   {
    "id": "cvdr144201-1-4",
    "title": "Artikel 3",
    "number": "3",
    "text": "Deze ministeriële beschikking wordt met de bijbehorende bijlage en toelichting in het Publicatieblad geplaatst.",
-   "path": []
+   "path": [
+    "Onderdeel 1"
+   ]
   },
   {
    "id": "cvdr144201-1-5",
    "title": "Artikel 4",
    "number": "4",
    "text": "Deze ministeriële beschikking treedt in werking met ingang van de dag na die van de uitgifte van het Publicatieblad, waarin zij geplaatst is.",
-   "path": []
+   "path": [
+    "Onderdeel 1"
+   ]
   },
   {
    "id": "cvdr144201-1-6",
    "title": "Artikel 5",
    "number": "5",
    "text": "Deze ministeriële beschikking wordt aangehaald als: Beschikking luchtvaarteenheden.",
-   "path": []
+   "path": [
+    "Onderdeel 1"
+   ]
   }
  ]
 }

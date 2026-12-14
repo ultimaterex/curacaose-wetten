@@ -1,0 +1,64 @@
+{
+ "law_info": {
+  "name": "Landsbesluit kerndoelen basisvorming",
+  "slug": "pb-2026-260",
+  "citation": "P.B. 2026, no. 260 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-kerndoelen-basisvorming/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/11/260.-GT.-Lb-kerndoelen-basisvorming.pdf",
+  "article_count": 5,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 260 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Onderwijs, Wetenschap, Cultuur & Sport",
+   "Datum ondertekening": "10-09-2026",
+   "Datum inwerktreding": "29-07-2000",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XIII Volksontwikkeling en opvoeding. erediensten)"
+  },
+  "content_sha256": "b07d5abb77d14763e18192293d114ace46e5278f8f9dd40a93e7c906a15e0dc0",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Overig"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-260-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n29-07-2000 | 01-08-1998 | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 260 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-260-r2",
+   "title": "Artikel 1",
+   "text": "De kerndoelen voor de vakken, genoemd in artikel 10, tweede lid, van de Landsverordening voortgezet onderwijs , worden vastgesteld overeenkomstig de bij dit landsbesluit gevoegde bijlage.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-260-r3",
+   "title": "Artikel 2",
+   "text": "(vervallen)",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  },
+  {
+   "id": "pb-2026-260-r4",
+   "title": "Artikel 3",
+   "text": "Dit landsbesluit, houdende algemene maatregelen, wordt aangehaald als: Landsbesluit kerndoelen basisvorming.",
+   "path": [],
+   "number": "3",
+   "anchor": "4"
+  },
+  {
+   "id": "pb-2026-260-r5",
+   "title": "Bijlage",
+   "text": "De kerndoelen voor de vakken genoemd in artikel 10, tweede lid, van de Landsverordening voortgezet onderwijs",
+   "path": [],
+   "number": "",
+   "anchor": "5"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "law_info": {
+  "name": "Arbeidsvredebesluit I",
+  "slug": "pb-2026-96",
+  "citation": "P.B. 2026, no. 96 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/arbeidsvredebesluit-i/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/96-GT.-Arbeidsvredebesluit-I.pdf",
+  "article_count": 10,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 96 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "20-03-2026",
+   "Datum inwerktreding": "25-08-1946",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
+  },
+  "content_sha256": "9a53cbe7fa675aa82c11679f284ff52965b20282cb97c3dd370aa6cc61300b7d",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Arbeid"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-96-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n25 augustus 1946 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 96 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-96-r2",
+   "title": "Artikel 1",
+   "text": "De landsbemiddelaar en de bijzondere bemiddelaars leggen, alvorens hun ambt of taak te aanvaarden, in handen van de Gouverneur of van een door hem aangewezen ambtenaar de eed of de belofte af, dat zij hun ambt of taak van bemiddelaar, getrouw, nauwgezet en eerlijk zullen vervullen.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-96-r3",
+   "title": "Artikel 2",
+   "text": "De bemiddelaar, die buiten staat is bemiddeling te verlenen, geeft daarvan spoedigst kennis aan de Sector-directeur Arbeid.",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  },
+  {
+   "id": "pb-2026-96-r4",
+   "title": "Artikel 3",
+   "text": "De landsbemiddelaar vergadert met de bijzondere bemiddelaars zo dikwijls hij zulks in het belang van de dienst nodig acht en heeft dan de leiding bij deze besprekingen.",
+   "path": [],
+   "number": "3",
+   "anchor": "4"
+  },
+  {
+   "id": "pb-2026-96-r5",
+   "title": "Artikel 4",
+   "text": "1. Aan de landsbemiddelaar wordt een secretaris toegevoegd.\n2. De landsbemiddelaar regelt de werkzaamheden van de secretaris en van het verdere personeel, dat eventueel aan hem wordt toegevoegd.",
+   "path": [],
+   "number": "4",
+   "anchor": "5"
+  },
+  {
+   "id": "pb-2026-96-r6",
+   "title": "Artikel 5",
+   "text": "1. De landsbemiddelaar houdt de Sector-directeur Arbeid regelmatig op de hoogte van zijn optreden in geschillen of dreigende geschillen.\n2. Hij zendt jaarlijks vóór februari aan de Sector-directeur Arbeid een verslag van zijn werkzaamheden.\n3. Hij dient de Sector-directeur Arbeid desgevraagd van advies inzake arbeids-politieke aangelegenheden.",
+   "path": [],
+   "number": "5",
+   "anchor": "6"
+  },
+  {
+   "id": "pb-2026-96-r7",
+   "title": "Artikel 6",
+   "text": "De schadeloosstelling als bedoeld in artikel 15 van de Arbeidsgeschillenlandsverordening 1946, bedraagt:\na. voor de Landsbemiddelaar of de bijzondere Landsbemiddelaar:\ni. indien hij tevens bezoldigd ambtenaar is: Cg 170,- per zitting;\nii. indien hij niet tevens bezoldigd ambtenaar is: Cg 125,- per uur met een maximum van Cg 417,- per zitting;\nb. voor de secretaris: Cg 125,- per zitting.",
+   "path": [],
+   "number": "6",
+   "anchor": "7"
+  },
+  {
+   "id": "pb-2026-96-r8",
+   "title": "Artikel 7",
+   "text": "De uitkering van genoemde schadeloosstellingen geschiedt door de Sector-directeur Arbeid.",
+   "path": [],
+   "number": "7",
+   "anchor": "8"
+  },
+  {
+   "id": "pb-2026-96-r9",
+   "title": "Artikel 8",
+   "text": "Dit landsbesluit, houdende algemene maatregelen, wordt aangehaald als: Arbeidsvredebesluit I.",
+   "path": [],
+   "number": "8",
+   "anchor": "9"
+  },
+  {
+   "id": "pb-2026-96-r10",
+   "title": "Artikel 9",
+   "text": "(vervallen)",
+   "path": [],
+   "number": "9",
+   "anchor": "10"
+  }
+ ]
+}

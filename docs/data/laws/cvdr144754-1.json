@@ -62,21 +62,26 @@
    "title": "Slotbepalingen",
    "number": "",
    "text": "",
-   "path": []
+   "path": [],
+   "heading_only": true
   },
   {
    "id": "cvdr144754-1-8",
    "title": "Artikel 7",
    "number": "7",
    "text": "Deze landsverordening kan aangehaald worden als „Stuwadoorslandsverordening” onder toevoeging van het jaartal waarin zij in het Publicatieblad is geplaatst.",
-   "path": []
+   "path": [
+    "Slotbepalingen"
+   ]
   },
   {
    "id": "cvdr144754-1-9",
    "title": "Artikel 8",
    "number": "8",
    "text": "Deze landsverordening treedt in werking op een nader door den Gouverneur te bepalen datum.",
-   "path": []
+   "path": [
+    "Slotbepalingen"
+   ]
   }
  ]
 }

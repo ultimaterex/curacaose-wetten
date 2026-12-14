@@ -1,0 +1,48 @@
+{
+ "law_info": {
+  "name": "Landsbesluit ter uitvoering van artikel 49 van de Landsverordening Algemene Ouderdomsverzekering",
+  "slug": "pb-2026-190",
+  "citation": "P.B. 2026, no. 190 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-ter-uitvoering-van-artikel-49-van-de-landsverordening-algemene-ouderdomsverzekering/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/08/190-GT.-Lbham-tuv-art-49-Lvo.-AOV.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 190 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "28-05-2026",
+   "Datum inwerktreding": "04-08-1960",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XII Maatschappelijke zorg; verzekeringswezen)"
+  },
+  "content_sha256": "ceb7168907be4e4bf90676911532f048dfd9f1b95c7e15783d9f8317d5d31f12",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Maatschappelijke zorg en welzijn"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-190-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n4-8-1960 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 190 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-190-r2",
+   "title": "Artikel 1",
+   "text": "Met het opsporen van de bij of krachtens de Landsverordening Algemene Ouderdomsverzekering strafbaar gestelde feiten, worden belast de directeur, de onderdirecteur en het overige personeel van de Sociale Verzekeringsbank, alsmede de ambtenaren van de Inspectie der Belastingen.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-190-r3",
+   "title": "Artikel 2",
+   "text": "(vervallen)",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  }
+ ]
+}

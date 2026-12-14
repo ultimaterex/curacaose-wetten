@@ -8,7 +8,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2371717a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><path d='m4.93 4.93 4.24 4.24'/><path d='m14.83 9.17 4.24-4.24'/><path d='m14.83 14.83 4.24 4.24'/><path d='m9.17 14.83-4.24 4.24'/><circle cx='12' cy='12' r='4'/></svg>">
   
   <!-- Precompiled AOT Tailwind CSS + Custom Typography (Instant FCP, Zero Runtime Tax) -->
-  <link rel="stylesheet" href="style.css?v=6.0">
+  <link rel="stylesheet" href="style.css?v=7.0">
 
   <!-- Lucide Icons (Static UI icons) -->
   <script src="lucide.js"></script>
@@ -61,7 +61,7 @@
           <input 
             type="text" 
             id="global-search-input" 
-            placeholder="Zoek in alle teksten…" 
+            placeholder="Zoek in teksten…" 
             class="w-full pl-10 pr-12 py-2 text-sm bg-zinc-100 dark:bg-[#18181b] border border-zinc-200 dark:border-zinc-800 rounded-full focus:outline-none focus:ring-2 focus:ring-zinc-400 dark:focus:ring-zinc-600 focus:bg-white dark:focus:bg-[#18181b] text-zinc-900 dark:text-zinc-100 placeholder-zinc-400 dark:placeholder-zinc-500 transition-all shadow-inner"
           >
           <kbd class="hidden sm:inline-flex absolute right-3 top-1/2 -translate-y-1/2 px-1.5 py-0.5 text-[10px] font-mono text-zinc-400 dark:text-zinc-500 bg-white dark:bg-zinc-800 rounded border border-zinc-200 dark:border-zinc-700/60 shadow-xs">
@@ -209,7 +209,14 @@
           </div>
         </div>
 
-        <div class="filterbar"><select id="category" aria-label="Rechtsgebied"><option value="">Alle rechtsgebieden</option></select>
+        <details id="register-panel">
+<summary>Zoek in het publicatieregister van de overheid</summary>
+<p>Zoek op titel of P.B.-nummer in de jaaroverzichten vanaf 2010. Eén publicatie kan naar meerdere regelingen verwijzen. Een link naar de lezer opent de publicatie met hetzelfde nummer. Controleer de precieze samenhang bij de overheid.</p>
+<input type="search" id="register-query" aria-label="Register doorzoeken" placeholder="Bijvoorbeeld minimumloon of 2025, no. 236">
+<label><input type="checkbox" id="only-links"> Alleen nummers zonder lokale tekst</label>
+<div id="register-count" aria-live="polite"></div><div id="register-hits"></div><button id="register-more" class="action" hidden>Meer verwijzingen</button>
+</details>
+<div class="filterbar"><select id="category" aria-label="Rechtsgebied"><option value="">Alle rechtsgebieden</option></select>
 <select id="version" aria-label="Collectie"><option value="">Alle collecties</option><option value="pb">Publicaties Curaçao</option><option value="archive">Archief 2010</option></select>
 <input id="catalog-filter" type="search" placeholder="Filter op titel of publicatienummer…" aria-label="Filter de catalogus"></div>
         <div class="space-y-4">
@@ -332,7 +339,7 @@
 
       <!-- VIEW 4: ABOUT VIEW -->
       <section id="about-view" class="hidden max-w-3xl mx-auto space-y-6 bg-white dark:bg-[#18181b] p-8 rounded-2xl border border-zinc-200 dark:border-zinc-800 shadow-xs animate-view-fade">
-        <h1 class="text-2xl font-bold text-zinc-900 dark:text-white">Over Curaçaose Wetten</h1><div id="coverage">Dekking laden…</div>
+        <h1 class="text-2xl font-bold text-zinc-900 dark:text-white">Over Curaçaose Wetten</h1><p class="text-sm">Bronnen · <a class="underline" href="https://gobiernu.cw/nl/regelingen/">Regelingen</a> · <a class="underline" href="https://gobiernu.cw/nl/themas/wet-regelgeving/">Jaaroverzichten</a> · <a class="underline" href="https://douane.cw/downloads/wet-en-regelgeving/">Douane</a> · <a class="underline" href="https://immigrationcur.org/en/dep/laws-and-regulations/">Immigratie</a> · <a class="underline" href="https://wetten.overheid.nl/">Rijkswetten</a></p><div id="coverage">Dekking laden…</div>
         <div class="prose dark:prose-invert text-sm text-zinc-600 dark:text-zinc-300 space-y-4 leading-relaxed">
           <p>
             De indeling naar rechtsgebied is automatisch bepaald. Publicaties kunnen naast eerdere versies staan. De lezer toont de oorspronkelijke versie per bron en verwerkt geen wijzigingen in de tekst. Automatische herkenning van koppen, artikelen, tabellen en voetnoten kan fouten bevatten. Bijlagen of toelichtingen kunnen ontbreken. Controleer de officiële bron.</p>
@@ -372,6 +379,6 @@
   </div>
 
   <!-- Main JavaScript App with cache buster -->
-  <script src="app.js?v=6.0"></script>
+  <script src="app.js?v=7.0"></script>
 </body>
 </html>

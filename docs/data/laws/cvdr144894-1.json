@@ -20,7 +20,8 @@
    "title": "Onderdeel 1",
    "number": "",
    "text": "",
-   "path": []
+   "path": [],
+   "heading_only": true
   }
  ]
 }

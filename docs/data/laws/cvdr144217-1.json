@@ -160,14 +160,16 @@
    "title": "Artikel 16",
    "number": "16",
    "text": "",
-   "path": []
+   "path": [],
+   "heading_only": true
   },
   {
    "id": "cvdr144217-1-22",
    "title": "Artikel 17",
    "number": "17",
    "text": "",
-   "path": []
+   "path": [],
+   "heading_only": true
   },
   {
    "id": "cvdr144217-1-23",
@@ -216,7 +218,8 @@
    "title": "Artikel 24",
    "number": "24",
    "text": "",
-   "path": []
+   "path": [],
+   "heading_only": true
   },
   {
    "id": "cvdr144217-1-30",
