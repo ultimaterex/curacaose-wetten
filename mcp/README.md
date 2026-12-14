@@ -23,5 +23,6 @@ For reproducibility, append a commit hash after a # in the GitHub argument. An e
 | get_law_structure | `{"slug":"cvdr143989-1"}` |
 | get_article | `{"law_slug":"cvdr143989-1","article_id_or_number":"1613a"}` |
 
-Use the returned next_offset to continue a listing. Search includes historical texts by default. The legal_consultation prompt accepts a topic. The data includes historical versions from 2010 and publications that may have been amended or withdrawn. Check the source and applicability before relying on a result.
+Use the returned next_offset to continue a listing. Search and listings exclude the historical CVDR archive by default. Pass `"archive":true` to search_legislation or list_all_laws to include it. Direct lookups by slug still work. Browser preferences do not affect MCP. The legal_consultation prompt accepts a topic. The data includes historical versions from 2010 and publications that may have been amended or withdrawn. Check the source and applicability before relying on a result.
+
 

@@ -8,7 +8,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2371717a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='12' r='10'/><path d='m4.93 4.93 4.24 4.24'/><path d='m14.83 9.17 4.24-4.24'/><path d='m14.83 14.83 4.24 4.24'/><path d='m9.17 14.83-4.24 4.24'/><circle cx='12' cy='12' r='4'/></svg>">
   
   <!-- Precompiled AOT Tailwind CSS + Custom Typography (Instant FCP, Zero Runtime Tax) -->
-  <link rel="stylesheet" href="style.css?v=7.0">
+  <link rel="stylesheet" href="style.css?v=8.0">
 
   <!-- Lucide Icons (Static UI icons) -->
   <script src="lucide.js"></script>
@@ -73,6 +73,7 @@
             <!-- Right Controls -->
       <div class="flex items-center gap-2">
         <button class="action" id="mcp-open" aria-haspopup="dialog">AI / MCP</button>
+        <button id="settings-open" type="button" aria-label="Instellingen" title="Instellingen" aria-haspopup="dialog"><i data-lucide="settings" class="w-5 h-5"></i></button>
         <button id="theme-toggle" type="button" class="p-2 text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800/80 transition-colors" title="Toggle theme">
           <!-- Sun Icon (Shown in Dark Mode) -->
           <svg class="w-5 h-5 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -174,7 +175,7 @@
               Curaçaose wet- en regelgeving
             </h1>
             <p class="text-zinc-600 dark:text-zinc-400 text-xs sm:text-sm leading-relaxed max-w-xl">
-              Doorzoek publicaties van Curaçao en raadpleeg het historisch archief. De collectie is onvolledig. Controleer de officiële bron en latere wijzigingen. <a class="underline" href="#/about">Bekijk de dekking →</a>
+              Doorzoek wet- en regelgeving van Curaçao. De collectie is onvolledig. Controleer de officiële bron en latere wijzigingen. <a class="underline" href="#/about">Bekijk de dekking →</a>
             </p>
           </div>
           <div class="absolute -right-8 -bottom-8 opacity-[0.04] text-zinc-900 dark:text-white pointer-events-none">
@@ -217,7 +218,7 @@
 <div id="register-count" aria-live="polite"></div><div id="register-hits"></div><button id="register-more" class="action" hidden>Meer verwijzingen</button>
 </details>
 <div class="filterbar"><select id="category" aria-label="Rechtsgebied"><option value="">Alle rechtsgebieden</option></select>
-<select id="version" aria-label="Collectie"><option value="">Alle collecties</option><option value="pb">Publicaties Curaçao</option><option value="archive">Archief 2010</option></select>
+<select hidden id="version" aria-label="Collectie"><option value="">Alle collecties</option><option value="pb">Publicaties Curaçao</option><option value="archive">Archief 2010</option></select>
 <input id="catalog-filter" type="search" placeholder="Filter op titel of publicatienummer…" aria-label="Filter de catalogus"></div>
         <div class="space-y-4">
           <div class="flex items-center justify-between">
@@ -331,7 +332,7 @@
           </div>
         </div>
 
-        <label class="text-sm"><input type="checkbox" id="archive-search"> Ook historische CVDR-teksten uit 2010 doorzoeken</label> <span id="archive-state" class="text-xs"></span>
+        <span id="archive-state" class="text-xs"></span>
         <div id="search-results-list" class="space-y-4">
           </div><button id="more-results" class="action" hidden>Meer resultaten</button>
 
@@ -342,7 +343,7 @@
         <h1 class="text-2xl font-bold text-zinc-900 dark:text-white">Over Curaçaose Wetten</h1><p class="text-sm">Bronnen · <a class="underline" href="https://gobiernu.cw/nl/regelingen/">Regelingen</a> · <a class="underline" href="https://gobiernu.cw/nl/themas/wet-regelgeving/">Jaaroverzichten</a> · <a class="underline" href="https://douane.cw/downloads/wet-en-regelgeving/">Douane</a> · <a class="underline" href="https://immigrationcur.org/en/dep/laws-and-regulations/">Immigratie</a> · <a class="underline" href="https://wetten.overheid.nl/">Rijkswetten</a></p><div id="coverage">Dekking laden…</div>
         <div class="prose dark:prose-invert text-sm text-zinc-600 dark:text-zinc-300 space-y-4 leading-relaxed">
           <p>
-            De indeling naar rechtsgebied is automatisch bepaald. Publicaties kunnen naast eerdere versies staan. De lezer toont de oorspronkelijke versie per bron en verwerkt geen wijzigingen in de tekst. Automatische herkenning van koppen, artikelen, tabellen en voetnoten kan fouten bevatten. Bijlagen of toelichtingen kunnen ontbreken. Controleer de officiële bron.</p>
+            De rechtsgebieden zijn gebaseerd op de Klapper, registergegevens en automatische titelherkenning. Via Instellingen kun je het historisch archief inschakelen. Publicaties kunnen naast eerdere versies staan. De lezer toont de oorspronkelijke versie per bron en verwerkt geen wijzigingen in de tekst. Automatische herkenning van koppen, artikelen, tabellen en voetnoten kan fouten bevatten. Bijlagen of toelichtingen kunnen ontbreken. Controleer de officiële bron.</p>
 <p>De zoekopdracht wordt in je browser uitgevoerd. Via de inhoudsopgave kun je een artikel openen en de link delen.</p>
 <p>Voor historische arbeidswetgeving is er ook het <a class="underline" href="https://soaw.info/wettxt/index.htm">SOAW-archief van de Nederlandse Antillen</a>. Volgens de beheerder is dit archief verouderd. Deze teksten vallen buiten de zoekresultaten.</p>
 <p><a class="underline" href="https://github.com/ultimaterex/curacaose-wetten/tree/main/markdown">Download de teksten in Markdown</a></p>
@@ -357,7 +358,17 @@
   </div>
 
 
-  <dialog id="mcp" aria-labelledby="mcp-title">
+  <dialog id="settings" aria-labelledby="settings-title">
+  <form method="dialog"><button aria-label="Sluiten" style="float:right">✕</button></form>
+  <h2 id="settings-title">Instellingen</h2>
+  <label class="archive-option"><span>Historisch archief tonen</span>
+    <input type="checkbox" role="switch" id="archive-search" aria-describedby="archive-description">
+  </label>
+  <p id="archive-description">Voeg de CVDR-versies van 10 oktober 2010 toe aan de catalogus, de zijbalk en de zoekresultaten. Ze kunnen verouderd zijn.</p>
+  <p class="text-xs">Deze keuze wordt in deze browser bewaard. Ook buiten het archief kunnen teksten zijn gewijzigd of ingetrokken.</p>
+  <form method="dialog"><button class="action">Gereed</button></form>
+</dialog>
+<dialog id="mcp" aria-labelledby="mcp-title">
 <form method="dialog"><button aria-label="Sluiten" style="float:right">✕</button></form>
 <h2 id="mcp-title">Curaçaose Wetten via MCP</h2>
 <p>Gebruik de lokale MCP-server in Claude Desktop, Cursor of een andere MCP-client. Installeer Node.js 20 of hoger en Git. Voeg deze server toe aan je configuratie en herstart de client.</p>
@@ -379,6 +390,6 @@
   </div>
 
   <!-- Main JavaScript App with cache buster -->
-  <script src="app.js?v=7.0"></script>
+  <script src="app.js?v=8.0"></script>
 </body>
 </html>

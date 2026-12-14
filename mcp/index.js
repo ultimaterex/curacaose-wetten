@@ -7,7 +7,7 @@ import { z } from 'zod';
 const read = file => JSON.parse(readFileSync(new URL('../docs/data/'+file+'.json',import.meta.url),'utf8'));
 const laws = read('laws_index');
 const bySlug = new Map(laws.map(l=>[l.slug,l]));
-const server = new McpServer({name:'curacaose-wetten-mcp',version:'1.1.0'});
+const server = new McpServer({name:'curacaose-wetten-mcp',version:'1.2.0'});
 const warning = 'Onvolledige collectie. Controleer de brontekst, latere wijzigingen en geldigheid. CVDR-teksten zijn historische versies.';
 const norm = s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().trim();
 const str = z.string().trim().min(1).max(300);
@@ -21,17 +21,18 @@ function cite(l,a){
   return {law:l.name,slug:l.slug,citation:l.citation,status:l.status,source:l.source+(a.page?'#page='+a.page:''),pdf:l.pdf,id:a.id,title:a.title,
     link:'https://ultimaterex.github.io/curacaose-wetten/#/law/'+l.slug+'/art-'+a.id};
 }
-server.registerTool('list_all_laws',{description:'Browse publications with citations. Optional title, category and offset. Follow next_offset until null.',inputSchema:{query:str.optional(),category:str.optional(),offset,limit:z.number().int().min(1).max(100).default(50)}},({query,category,offset,limit})=>{
- const matches=laws.filter(l=>(!category||norm(l.category||'')===norm(category))&&(!query||norm([l.name,l.citation,l.slug].join(' ')).includes(norm(query))));
+server.registerTool('list_all_laws',{description:'Browse publications with citations. Set archive=true to include historical CVDR texts. Optional title, category and offset. Follow next_offset until null.',inputSchema:{query:str.optional(),category:str.optional(),archive:z.boolean().default(false),offset,limit:z.number().int().min(1).max(100).default(50)}},({query,category,archive,offset,limit})=>{
+ const matches=laws.filter(l=>(archive||!l.archive)&&(!category||norm(l.category||'')===norm(category))&&(!query||norm([l.name,l.citation,l.slug].join(' ')).includes(norm(query))));
  return output(page(matches.map(({name,slug,citation,category,article_count,status})=>({name,slug,citation,category,article_count,status})),offset,limit));
 });
-let idx;
-server.registerTool('search_legislation',{description:'Full-text search for all terms. Returns source version, excerpts and article links. Use archive=false to exclude historical CVDR records.',inputSchema:{query:str,law_slug:str.optional(),archive:z.boolean().default(true),offset,limit:z.number().int().min(1).max(20).default(5)}},({query,law_slug,archive,offset,limit})=>{
+let idx,withArchive;
+server.registerTool('search_legislation',{description:'Full-text search for all terms. Returns source version, excerpts and article links. Use archive=true to include historical CVDR records.',inputSchema:{query:str,law_slug:str.optional(),archive:z.boolean().default(false),offset,limit:z.number().int().min(1).max(20).default(5)}},({query,law_slug,archive,offset,limit})=>{
  if(law_slug&&!bySlug.has(law_slug))return fail('Unknown law_slug');
- idx??=read('search_index').concat(read('archive_index'));
+ idx??=read('search_index');
+ if(archive)withArchive??=idx.concat(read('archive_index'));
  const words=norm(query).split(/\s+/);
  const hits=[];
- for(const a of idx){
+ for(const a of archive?withArchive:idx){
    if(law_slug&&a.law_slug!==law_slug)continue;
    const l=bySlug.get(a.law_slug);
    if(!archive&&l.archive)continue;

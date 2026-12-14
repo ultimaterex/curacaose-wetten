@@ -8,7 +8,14 @@ try {
  const call=async(name,args)=>{const r=await client.callTool({name,arguments:args});assert(!r.isError,r.content[0].text);return JSON.parse(r.content[0].text)};
  console.log((await client.listTools()).tools.map(t=>t.name));
  const slug='pb-2022-123';
- console.log((await call('list_all_laws',{})).total);
+ const regular=await call('list_all_laws',{});
+ const all=await call('list_all_laws',{archive:true});
+ assert(all.total>regular.total);
+ const q={query:'arbeidsovereenkomst',law_slug:'cvdr143989-1'};
+ assert.equal((await call('search_legislation',q)).total,0);
+ assert((await call('search_legislation',{...q,archive:true})).total>0);
+ assert.equal((await call('search_legislation',q)).total,0);
+ console.log(regular.total,all.total);
  assert((await call('search_legislation',{query:'arbeid',law_slug:slug})).total>0);
  assert((await call('get_law_structure',{slug})).total>1);
  assert((await call('get_article',{law_slug:slug,article_id_or_number:'1'})).text.length>0);

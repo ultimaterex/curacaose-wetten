@@ -47,3 +47,15 @@ dialog p{margin:12px 0}
 #register-hits a{text-decoration:underline;text-underline-offset:3px}
 #register-count,#register-hits p{font-size:12px;opacity:.8;margin:8px 0}
 @media(max-width:670px){#global-search-input{padding-left:35px}}
+#settings-open{position:relative;padding:7px;border-radius:9px}
+#settings-open:hover{background:#8998ad26}
+#settings-open.includes-archive::after{content:"";position:absolute;right:1px;top:1px;width:7px;height:7px;border-radius:50%;background:#e4a51b}
+#settings{width:420px}
+.archive-option{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;font-weight:600;padding-top:12px;border-top:1px solid #8884}
+#archive-search{appearance:none;width:42px;height:24px;background:#868e9d;border-radius:18px;padding:3px;cursor:pointer;flex:none}
+#archive-search:checked{background:#1755b4}
+#archive-search:before{display:block;content:"";background:white;width:18px;height:18px;border-radius:50%;transition:transform .15s}
+#archive-search:checked:before{transform:translateX(18px)}
+#version[hidden],#archive-state:empty{display:none}
+#settings form:last-child{text-align:right;margin-top:18px}
+@media(max-width:670px){header>div>div:last-child{gap:0!important}#global-search-input{font-size:13px}header>div{padding-inline:8px!important}}

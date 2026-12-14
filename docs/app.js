@@ -128,27 +128,50 @@ async function loadLawsIndex() {
   try {
     const res = await fetch('data/laws_index.json');
     if (!res.ok) throw new Error('Failed to load laws index');
-    state.laws = (await res.json()).sort((a,b)=>Number(!!a.archive)-Number(!!b.archive));
+    state.allLaws = (await res.json()).sort((a,b)=>Number(!!a.archive)-Number(!!b.archive));
     const category = document.querySelector('#category'), version = document.querySelector('#version');
-    [...new Set(state.laws.map(l=>l.category))].sort().forEach(c=>category.add(new Option(c,c)));
+
     const more=document.querySelector('#more');
     let matches=[],n;
     const update=()=>{renderHomeLawsGrid(matches.slice(0,n));more.hidden=n>=matches.length};
     more.onclick=()=>{n+=60;update()};
-    showCoverage();
 
-    renderSidebarLaws(state.laws);
     const filter = document.querySelector('#catalog-filter');
     category.onchange = version.onchange = filter.oninput = () => {
       matches = state.laws.filter(l => (!category.value||category.value===l.category)&&(!version.value||(version.value==='archive')===!!l.archive)&&fold([l.name,l.official_title,l.citation,l.slug].join(' ')).includes(fold(filter.value.trim())));
       n=60; update();
       el.catalogCountLabel.textContent = matches.length + ' publicaties';
     };
-    filter.oninput();
-    populateSearchLawFilter(state.laws.filter(l=>!l.archive));
-
-    if (el.lawsCountBadge) el.lawsCountBadge.textContent = `${state.laws.length} publicaties`;
-    
+    const applySettings=()=>{
+      state.laws=state.allLaws.filter(l=>archiveToggle.checked||!l.archive);
+      version.hidden=!archiveToggle.checked;
+      version.value='';
+      const selected=category.value;
+      category.length=1;
+      const counts=new Map();
+      for(const l of state.laws)counts.set(l.category,(counts.get(l.category)||0)+1);
+      [...counts.keys()].sort((a,b)=>a.localeCompare(b,'nl')).forEach(c=>category.add(new Option(c+' ('+counts.get(c)+')',c)));
+      if(counts.has(selected))category.value=selected;
+      renderSidebarLaws(state.laws,el.lawFilterInput.value);
+      filter.oninput();
+      const previous=el.searchLawFilter.value;
+      populateSearchLawFilter(state.laws);
+      if(state.laws.some(l=>l.slug===previous))el.searchLawFilter.value=previous;
+      el.lawsCountBadge.textContent=state.laws.length+' publicaties';
+      document.querySelector('#settings-open').classList.toggle('includes-archive',archiveToggle.checked);
+      showCoverage();
+    };
+    archiveToggle.checked=localStorage.getItem('cw.includeArchive')==='true';
+    archiveToggle.onchange=()=>{
+      localStorage.setItem('cw.includeArchive',String(archiveToggle.checked));
+      applySettings();
+      if(!archiveToggle.checked){
+        document.querySelector('#archive-state').textContent='';
+        if(location.hash.startsWith('#/law/cvdr'))location.hash='#/';
+      }
+      if(location.hash.startsWith('#/search'))openSearch(state.activeSearchQuery);
+    };
+    applySettings();
   } catch (err) {
     console.error('Error loading laws index:', err);
     if (el.lawsList) {
@@ -244,7 +267,7 @@ function renderHomeLawsGrid(laws) {
             <h3 class="text-sm font-bold text-zinc-900 dark:text-zinc-100 group-hover:text-zinc-950 dark:group-hover:text-white transition-colors">
               ${escapeHtml(l.name)}
             </h3>
-            <p class="text-xs text-zinc-400 dark:text-zinc-500 font-mono">${escapeHtml(l.citation)}</p>
+            <p class="text-xs text-zinc-400 dark:text-zinc-500 font-mono">${escapeHtml(l.citation)}${l.status?.startsWith('Ingetrokken')?' · Ingetrokken':''}</p>
           </div>
           <span class="px-2.5 py-1 text-xs font-semibold rounded-lg bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 shrink-0">
             ${l.article_count} delen
@@ -274,7 +297,7 @@ function populateSearchLawFilter(laws) {
 // Law Reader View (Ultra Fast Chunked Rendering)
 // -------------------------------------------------------------
 async function openLaw(slug, targetArticleId = null) {
-  if (!state.laws.some(l => l.slug === slug)) { location.hash = '#/'; return; }
+  if (!state.allLaws.some(l => l.slug === slug)) { location.hash = '#/'; return; }
   state.currentLawSlug = slug;
   renderSidebarLaws(state.laws, el.lawFilterInput.value);
   closeSidebar();
@@ -340,6 +363,7 @@ function renderLawReaderPage(data, pageNum) {
   pdf.textContent = meta.citation + (meta.archive||meta.portal?' ↗ Bron':' ↗ PDF');
   const note=document.querySelector('.notice');
   note.textContent=meta.status+' ';
+  if(meta.klapper_chapter)note.append('Klapper · hoofdstuk '+meta.klapper_chapter+'. ');
   if(meta.pdf)note.insertAdjacentHTML('beforeend',`<a class="underline" href="${escapeHtml(meta.pdf)}" target="_blank" rel="noopener">Officiële PDF ↗</a> `);
   if(meta.register_info)note.insertAdjacentHTML('beforeend',`<details><summary>Gegevens uit het register</summary>${Object.entries(meta.register_info).map(([k,v])=>'<p><strong>'+escapeHtml(k)+'</strong> · '+escapeHtml(v)+'</p>').join('')}</details>`);
   if(meta.related)note.insertAdjacentHTML('beforeend',`<a class="underline" href="#/law/${meta.related}">Gerelateerde publicatie ↗</a> `);
@@ -553,6 +577,7 @@ async function openSearch(query) {
   }
 
   showView('search');
+  if(archiveToggle.checked)loadArchive();
 
   if (!state.isSearchLoaded) loadSearchIndex();
 
@@ -825,28 +850,26 @@ function escapeRegex(str) {
 
 const fold = s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const archiveToggle=document.querySelector('#archive-search');
-let archiveRows;
-archiveToggle.onchange=async()=>{
- const msg=document.querySelector('#archive-state');
- if(archiveToggle.checked&&!archiveRows){
-   msg.textContent='Archief laden…';
-   archiveToggle.disabled=true;
-   try{
-     const response=await fetch('data/archive_index.json');
-     if(!response.ok)throw Error(response.status);
-     archiveRows=await response.json();
-     for(const a of archiveRows)a.key=fold(a.law_name+' '+a.title+' '+a.text);
-     msg.textContent='Archief beschikbaar';
-   }catch{
-     archiveToggle.checked=false;msg.textContent='Archief niet geladen. Probeer opnieuw.';
-   }finally{archiveToggle.disabled=false}
- }
- const old=el.searchLawFilter.value;
- populateSearchLawFilter(state.laws.filter(l=>archiveToggle.checked||!l.archive));
- el.searchLawFilter.value=old;
- if(el.searchLawFilter.selectedIndex<0)el.searchLawFilter.value='';
- executeSearch(state.activeSearchQuery);
-};
+const settings=document.querySelector('#settings');
+document.querySelector('#settings-open').onclick=()=>settings.showModal();
+let archiveRows,archiveLoading=false;
+async function loadArchive(){
+  if(archiveRows||archiveLoading)return;
+  archiveLoading=true;
+  const msg=document.querySelector('#archive-state');
+  msg.textContent='Archief laden…';
+  try{
+    const response=await fetch('data/archive_index.json');
+    if(!response.ok)throw Error(response.status);
+    const rows=await response.json();
+    for(const a of rows)a.key=fold(a.law_name+' '+a.title+' '+a.text);
+    archiveRows=rows;
+    msg.textContent='';
+    if(archiveToggle.checked&&!el.searchView.classList.contains('hidden'))executeSearch(state.activeSearchQuery);
+  }catch{
+    if(archiveToggle.checked)msg.textContent='Het archief kon niet worden geladen. Probeer opnieuw.';
+  }finally{archiveLoading=false}
+}
 const modal=document.querySelector('#mcp');
 document.querySelector('#mcp-open').onclick=()=>modal.showModal();
 document.querySelector('#copy-config').onclick=async e=>{
@@ -857,14 +880,14 @@ async function showCoverage(){
  const el=document.querySelector('#coverage');
  try{
    const r=await (await fetch('data/coverage.json')).json();
-   const archive=state.laws.filter(l=>l.archive).length;
+   const archive=state.allLaws.filter(l=>l.archive).length;
    const lookup=new Map(state.laws.map(l=>[l.slug,l]));
-   const list=ids=>ids.map(id=>{const l=lookup.get(id);return l?`<li><a href="#/law/${id}">${escapeHtml(l.name)} · ${escapeHtml(l.citation)}</a></li>`:`<li>${id} ontbreekt</li>`}).join('');
+   const list=ids=>ids.filter(id=>archiveToggle.checked||!id.startsWith('cvdr')).map(id=>{const l=lookup.get(id);return l?`<li><a href="#/law/${id}">${escapeHtml(l.name)} · ${escapeHtml(l.citation)}</a></li>`:`<li>${id} ontbreekt</li>`}).join('');
    el.innerHTML=`<h2>Dekking van de collectie</h2>
-   <p>${state.laws.length-archive} publicaties uit Curaçao en ${archive} van de ${r.registry} historische registerversies van 10 oktober 2010. Het afzonderlijke register op de startpagina bevat ${r.references} verwijzingen uit de jaaroverzichten. Dit is geen telling van alle geldende wetten.</p>
+   <p>${state.allLaws.length-archive} publicaties uit Curaçao en ${archive} van de ${r.registry} historische registerversies van 10 oktober 2010. Het afzonderlijke register op de startpagina bevat ${r.references} verwijzingen uit de jaaroverzichten. Dit is geen telling van alle geldende wetten.</p>
    <h2>Arbeid</h2><p>De hoofdstukken XI van de <a href="${r.chapter}">Klapper P.B. (t/m 2026, nr. 98)</a> en de <a href="${r.island}">Klapper A.B. (t/m 2026, nr. 61)</a> bevatten samen ${r.gt.length} unieke verwijzingen naar geconsolideerde teksten (GT). De vergelijking telt alleen deze verwijzingen. Andere regelingen, besluiten, verdragen en latere wijzigingen zijn niet volledig gecontroleerd.</p>
    <details><summary>${r.gt.filter(id=>lookup.has(id)).length} van ${r.gt.length} GT-publicaties opgenomen</summary><ul>${list(r.gt)}</ul></details>
-   <details><summary>Aanvullende arbeidswetgeving en historische teksten</summary><ul>${list(['pb-2022-65','pb-2025-95','pb-2025-236','cvdr143989-1','cvdr143671-1','pb-2026-196','pb-2026-8'])}</ul></details>
+   <details><summary>Aanvullende arbeidswetgeving</summary><ul>${list(['pb-2022-65','pb-2025-95','pb-2025-236','cvdr143989-1','cvdr143671-1','pb-2026-196','pb-2026-8'])}</ul></details>
    <details><summary>${r.missing.length} registerteksten zonder leesbare import</summary><ul>${r.missing.map(x=>`<li><a href="${escapeHtml(x.source)}">${escapeHtml(x.name)}</a></li>`).join('')}</ul></details>`;
  }catch{el.textContent='Dekkingsrapport niet beschikbaar.'}
 }
