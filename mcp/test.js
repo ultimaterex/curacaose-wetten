@@ -30,5 +30,13 @@ try {
  assert((await call('search_register',{query:'minimumloon'})).total>0);
  const c=await call('get_article',{law_slug:'pb-2026-98',article_id_or_number:'1'});
  assert(c.pdf.endsWith('.pdf')&&c.text.includes('landsbemiddelaar'));
+ const labor=await call('get_labor_coverage',{});
+ assert(labor.gt.length>=35&&labor.issues.length>=3);
+ const article=(law_slug,article_id_or_number)=>call('get_article',{law_slug,article_id_or_number});
+ for(const [id,num] of [['2026-8',9],['2026-49',2],['2026-63',13],['2026-9','44a']])assert((await article('pb-'+id,num)).text.length);
+ const amended=await article('bw7a-arbeid','1614ca');
+ assert(amended.text.includes('tenminste veertien')&&amended.amendment==='C–E'&&amended.status.includes('Onofficiële'));
+ assert((await article('cvdr143989-1','1614ca')).text.includes('maximaal twaalf'));
+ assert((await article('bw7a-arbeid','1613c')).ambiguous);
  console.log('OK');
 }finally{await client.close()}

@@ -1,0 +1,533 @@
+{
+ "law_info": {
+  "name": "Landsbesluit Regeling Hulpverlening Arbeidszorg Curaçao",
+  "slug": "pb-2026-9",
+  "citation": "P.B. 2026, no. 9 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-regeling-hulpverlening-arbeidszorg-curacao/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/01/9-GT.-Regeling-Hulpverlening-Arbeidszorg-Curacao.pdf",
+  "article_count": 51,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 9 (Geconsolideerde Tekst)",
+   "Categorie": "Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "21-10-2025",
+   "Datum inwerktreding": "20-01-1971",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK XII Maatschappelijke zorg; verzekeringswezen)"
+  },
+  "content_sha256": "ce3e3e8c005ef3d9be6d00d437453d9d5fecbb1f1705f2a35a5e184347f719e1",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XII"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-9-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n20 januari 1971 | | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 8 (GT) | n.v.t.\n8 maart 1983 | 28 februari 1983 | | Bijlage III, sub 9d | |\n16 april 1983 | 28 februari 1983 | | Bijlage III, sub 5 | |\n19 maart 1985 | 1 februari 1985 | | Bijlage I | |",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-9-r2",
+   "title": "Artikel 1",
+   "text": "Hoofdstuk I\nAlgemene bepalingen\nVoor de toepassing van het bepaalde bij dit landsbesluit, houdende algemene maatregelen, wordt verstaan onder\na. arbeidszorg : de vorm van maatschappelijke zorg welke beoogt zoveel\nmogelijk de gelegenheid te scheppen tot het op passende wijze opnemen of opgenomen blijven in het arbeidsproces van de aanvrager die daar onvrijwillig buiten staat of dreigt te geraken en als gevolg daarvan in maatschappelijke nood verkeert of dreigt te verkeren, een en ander op zodanige wijze dat aanvrager in zijn onderhoud eventueel het onderhoud van zijn gezin kan voorzien;\nb. hulpverlening : de hulpverlening op grond van arbeidszorg;\nc. de dienst : de dienst welke door de Minister van Sociale Ontwikkeling, Arbeid en Welzijn is ingesteld ten behoeve van en belast met de arbeidszorg;\nd. de medische adviseur : de geneeskundige die door de Minister van Sociale Ontwikkeling, Arbeid en Welzijn is aangewezen voor alle gevallen waarin door het hoofd van dienst ten behoeve van een doelmatige hulpverlening een beroep op zijn diensten als geneeskundige wordt gedaan;\ne. de psychologische adviseur : de psycholoog die door de Minister van Sociale Ontwikkeling, Arbeid en Welzijn is aangewezen voor alle gevallen waarin door het hoofd van dienst ten behoeve van een doelmatige hulpverlening een beroep op zijn diensten als psycholoog wordt gedaan.\nHoofdstuk II\nDe hulpverlening",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-9-rsection-3",
+   "title": "Artikel 2",
+   "text": "De hulpverlening bestaat uit:\na. arbeidsbemiddeling;\nb. beroepskeuzevoorlichting;\nc. tewerkstelling bij een vakopleiding;\nd. tewerkstelling bij een sociale werkplaats, waaronder tevens wordt verstaan een werkverband, d.w.z. een organisatorische eenheid waarin werkobjecten worden uitgevoerd;\ne. tewerkstelling bij een aanvullend werkvoorzieningsproject.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "2",
+   "anchor": "section-3"
+  },
+  {
+   "id": "pb-2026-9-rsection-4",
+   "title": "Artikel 3",
+   "text": "Onder hulpverlening valt tevens de taak van de dienst om de aanvrager zo veel mogelijk bij te staan in het zoeken naar een oplossing van zijn persoonlijke en gezinsmoeilijkheden door:\na. het geven van voorlichting en advies aan aanvrager en het zo veel mogelijk bevorderen van zijn zelfwerkzaamheid;\nb. een van de vormen van hulpverlening als genoemd onder het vorige artikel indien dit kan bijdragen tot het tot oplossing brengen van de moeilijkheden;\nc. het geven van voorlichting of advies ter zake aan personen of instellingen tot wier taak of bevoegdheid het behoort de belangen van de aanvrager te behartigen en zijn moeilijkheden tot een oplossing te brengen.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "3",
+   "anchor": "section-4"
+  },
+  {
+   "id": "pb-2026-9-rsection-5",
+   "title": "Artikel 4",
+   "text": "Aanvragen om hulpverlening dienen aan de dienst te worden gericht door het zich persoonlijk bij de dienst melden van aanvrager onder overlegging van de identiteitskaart als bedoeld in het eerste lid van artikel 1 van de Landsverordening identiteitskaarten .",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "4",
+   "anchor": "section-5"
+  },
+  {
+   "id": "pb-2026-9-rsection-6",
+   "title": "Artikel 5",
+   "text": "De aanvrager wordt en blijft, indien hij daarvoor in aanmerking komt, ingeschreven in de arbeidskrachtenregistratie en in de arbeidsbemiddelingsregistratie als bedoeld in hoofdstuk III en blijft eveneens als werkzoekend ingeschreven ingeval van hulpverlening door tewerkstelling.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "5",
+   "anchor": "section-6"
+  },
+  {
+   "id": "pb-2026-9-rsection-7",
+   "title": "Artikel 6",
+   "text": "1. In de daarvoor naar het oordeel van het hoofd van de dienst in aanmerking komende gevallen wordt zo spoedig mogelijk een onderzoek ingesteld naar de omstandigheden van de aanvrager, de noodzaak van hulpverlening en de aangewezen wijze van hulpverlening. Daarbij wordt met de aanvrager zoveel mogelijk overleg gepleegd en overeenkomstig zijn redelijke wensen gehandeld.\n2. Het resultaat van het onderzoek als vorenbedoeld wordt in een voorlichtingsrapport vastgesteld, welk voorlichtingsrapport de Minister van Sociale Ontwikkeling, Arbeid en Welzijn wordt toegezonden.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "6",
+   "anchor": "section-7"
+  },
+  {
+   "id": "pb-2026-9-rsection-8",
+   "title": "Artikel 7",
+   "text": "Het hoofd van de dienst is bevoegd hulpverlening te weigeren of te staken indien de aanvrager naar het oordeel van het hoofd van de dienst niet voldoende medewerking verleent aan het onderzoek als bedoeld in artikel 6 of in verband met de hulpverlening gegeven voorschriften en opdrachten niet nakomt.\nHoofdstuk III\nDe arbeidsbemiddeling",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "7",
+   "anchor": "section-8"
+  },
+  {
+   "id": "pb-2026-9-rsection-9",
+   "title": "Artikel 8",
+   "text": "De dienst als het orgaan van de openbare arbeidsbemiddeling tussen werkzoekenden en werkgevers in het Land is werkzoekende aanvragers zoveel mogelijk behulpzaam bij het zoeken naar een passende betrekking en werkgevers bij het zoeken naar een geschikte arbeidskracht.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "8",
+   "anchor": "section-9"
+  },
+  {
+   "id": "pb-2026-9-rsection-10",
+   "title": "Artikel 9",
+   "text": "Onder arbeidsbemiddeling is tevens begrepen de bijzondere arbeidsbemiddeling, namelijk de bemiddeling ten behoeve van jeugdige personen, fysiek en psychisch mindervaliden, reclassenten en in het algemeen van aanvragers die bijzondere moeilijkheden ondervinden om in het arbeidsproces te worden opgenomen.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "9",
+   "anchor": "section-10"
+  },
+  {
+   "id": "pb-2026-9-rsection-11",
+   "title": "Artikel 10",
+   "text": "Met betrekking tot de gevolgen van de arbeidsbemiddeling, welke verricht wordt mede aan de hand van de bepalingen van de Landsverordening van de 4e juli 1946 houdende de instelling van een arbeidsbureau , zoals gewijzigd, draagt de dienst generlei verantwoordelijkheid.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "10",
+   "anchor": "section-11"
+  },
+  {
+   "id": "pb-2026-9-rsection-12",
+   "title": "Artikel 11",
+   "text": "De dienst wordt slechts geacht bekend te zijn met het begin of einde van een werkstaking of uitsluiting indien daarvan schriftelijk is kennis gegeven aan het hoofd van de dienst.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "11",
+   "anchor": "section-12"
+  },
+  {
+   "id": "pb-2026-9-rsection-13",
+   "title": "Artikel 12",
+   "text": "De dienst verleent geen bemiddeling aan aanvragers die, op grond van de voorwaarden waaronder zij in het Land zijn toegelaten, vergunning tot werken behoeven, tenzij blijkt dat de minister van Justitie of een door hem aan te wijzen ambtenaar daartegen geen bezwaar heeft.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "12",
+   "anchor": "section-13"
+  },
+  {
+   "id": "pb-2026-9-rsection-14",
+   "title": "Artikel 13",
+   "text": "Werkzoekende aanvragers worden als zodanig ingeschreven onder het vastleggen van alle gegevens welke voor een doelmatige arbeidsbemiddeling benodigd zijn.\nHoofdstuk IV\nDe beroepskeuzevoorlichting",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "13",
+   "anchor": "section-14"
+  },
+  {
+   "id": "pb-2026-9-rsection-15",
+   "title": "Artikel 14",
+   "text": "Door middel van de beroepskeuzevoorlichting wordt aanvrager door de dienst in de gelegenheid gesteld om, met zoveel mogelijk kennis van ter zake belangrijke omstandigheden en inzicht in eigen mogelijkheden, zelf een beslissing te nemen omtrent de keuze van een beroep of de opleiding naar een beroep. Met betrekking tot de gevolgen van gegeven beroepskeuzevoorlichting draagt de dienst generlei verantwoordelijkheid.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "14",
+   "anchor": "section-15"
+  },
+  {
+   "id": "pb-2026-9-rsection-16",
+   "title": "Artikel 15",
+   "text": "Onder beroepskeuzevoorlichting is tevens begrepen de bijzondere beroepskeuzevoorlichting, namelijk de beroepskeuzevoorlichting aan aanvragers met bepaalde gebreken en moeilijkheden.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "15",
+   "anchor": "section-16"
+  },
+  {
+   "id": "pb-2026-9-rsection-17",
+   "title": "Artikel 16",
+   "text": "Aanvrager dient medewerking te verlenen aan een onderzoek waarbij wordt nagegaan:\na. over welke persoonlijkheid en capaciteiten aanvrager beschikt;\nb. in welke situatie aanvrager verkeert en welke wensen bij hem met betrekking tot de keuze van een beroep leven;\nc. welke concrete mogelijkheden voor aanvrager aanwezig zijn, mede getest aan gegevens waaronder de dienst beschikt omtrent eisen welke beroep en opleiding stellen, de arbeidsmarkt en de te verwachten economische ontwikkeling.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "16",
+   "anchor": "section-17"
+  },
+  {
+   "id": "pb-2026-9-rsection-18",
+   "title": "Artikel 17",
+   "text": "Indien het hoofd van dienst dit ten behoeve van het op een verantwoorde wijze uitbrengen van een beroepskeuze-advies noodzakelijk acht, dient aanvrager medewerking te verlenen aan een door de psychologische adviseur en (of) de medische adviseur in te stellen onderzoek.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "17",
+   "anchor": "section-18"
+  },
+  {
+   "id": "pb-2026-9-rsection-19",
+   "title": "Artikel 18",
+   "text": "De dienst draagt zorg dat door middel van openbare voorlichting, onder gebruikmaking van alle daartoe geschikte publiciteitsmedia, de kennis van de beroepen wordt verdiept en verspreid en een juiste voorstelling van de verscheidene beroepen en wat daarvoor vereist is, wordt bevorderd.\nHoofdstuk V\nDe vakontwikkeling voor Volwassenen",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "18",
+   "anchor": "section-19"
+  },
+  {
+   "id": "pb-2026-9-rsection-20",
+   "title": "Artikel 19",
+   "text": "Tewerkstelling bij een vakopleiding voor volwassenen geschiedt met het doel om de aanvrager, die onvrijwillig buiten het arbeidsproces staat of dreigt te geraken, en daardoor in maatschappelijke nood verkeert of dreigt te verkeren door scholing of bijscholing in een bepaald beroep, onder zodanige omstandigheden dat hij in zijn onderhoud eventueel van zijn gezin kan voorzien, de gelegenheid te geven in het arbeidsproces te worden opgenomen of opgenomen te blijven.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "19",
+   "anchor": "section-20"
+  },
+  {
+   "id": "pb-2026-9-rsection-21",
+   "title": "Artikel 20",
+   "text": "Indien tewerkstelling bij een vakopleiding voor volwassenen plaatsvindt op preventieve gronden en aanvrager in het levensonderhoud van zichzelf en van zijn eventueel gezin kan voorzien, geschiedt de tewerkstelling gedeeltelijk. Het gestelde in de artikelen 36 tot en met 41 is daarbij niet van toepassing.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "20",
+   "anchor": "section-21"
+  },
+  {
+   "id": "pb-2026-9-rsection-22",
+   "title": "Artikel 21",
+   "text": "Vooraleer een aanvrager bij een vakopleiding wordt tewerkgesteld dient, onverminderd het bepaalde in hoofdstuk VIII, vast te staan dat aanvrager lichamelijk en geestelijk voldoende aanleg en geschiktheid bezit om in het gekozen beroep te worden geschoold of bijgeschoold en dat er geen medische bezwaren bestaan tegen het uitoefenen van het door aanvrager gekozen beroep.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "21",
+   "anchor": "section-22"
+  },
+  {
+   "id": "pb-2026-9-rsection-23",
+   "title": "Artikel 22",
+   "text": "Het hoofd van dienst stelt het leerplan, het leerrooster en de duur van een vakopleiding voor volwassenen vast en stelt de tewerkgestelden in de gelegenheid om als afsluiting van de vakopleiding een examen af te leggen en een diploma te behalen.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "22",
+   "anchor": "section-23"
+  },
+  {
+   "id": "pb-2026-9-rsection-24",
+   "title": "Artikel 23",
+   "text": "Aan aanvragers die in een onderneming werkzaam zijn en door hun werkgever in een beroep worden geschoold of bijgeschoold kan door de Minister van Sociale Ontwikkeling, Arbeid en Welzijn, gehoord het hoofd van dienst, een opleidingstoeslag, bestaande uit een bedrag per aanvrager per dag, worden verstrekt indien vaststaat dat aanvragers en vakopleiding voldoen aan de in en krachtens deze regeling gestelde bepalingen.\nHoofdstuk VI\nDe Sociale Werkplaatsen",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "23",
+   "anchor": "section-24"
+  },
+  {
+   "id": "pb-2026-9-rsection-25",
+   "title": "Artikel 24",
+   "text": "Tewerkstelling bij een sociale werkplaats geschiedt met het doel om de aanvrager, die om hoofdzakelijk in hemzelf gelegen oorzaken niet of voorlopig niet in het normale arbeidsproces kan worden opgenomen en daardoor in maatschappelijke nood verkeert of dreigt te verkeren, door het bieden van aangepaste werkgelegenheid, zodanig dat hij in zijn onderhoud eventueel van zijn gezin kan voorzien, in de gelegenheid te stellen zijn arbeidsgeschiktheid te verbeteren dan wel in stand te houden.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "24",
+   "anchor": "section-25"
+  },
+  {
+   "id": "pb-2026-9-rsection-26",
+   "title": "Artikel 25",
+   "text": "Vooraleer een aanvrager bij een sociale werkplaats wordt tewerkgesteld dient, onverminderd het bepaalde in hoofdstuk VIII, vast te staan dat aanvrager lichamelijk en geestelijk in staat is tot productiviteit door het regelmatig verrichten van aangepaste arbeid en het daarmee leveren van een kwantitatieve arbeidsprestatie van ten minste eenderde van een redelijke minimumprestatie in het normale arbeidsproces in dezelfde soort arbeid ofwel van een arbeidsprestatie welke onder het vorenomschreven niveau ligt doch waarvan verwacht mag worden dat deze door oefening op dit peil kan worden gebracht, alsmede dat tegen het verrichten van deze arbeid geen medische bezwaren bestaan.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "25",
+   "anchor": "section-26"
+  },
+  {
+   "id": "pb-2026-9-rsection-27",
+   "title": "Artikel 26",
+   "text": "In de sociale werkplaats wordt de tewerkgestelde zoveel mogelijk belast met een taak, bij voorkeur in groepsverband te verrichten, welke hem in de gelegenheid stelt zijn arbeidsgeschiktheid te ontwikkelen.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "26",
+   "anchor": "section-27"
+  },
+  {
+   "id": "pb-2026-9-rsection-28",
+   "title": "Artikel 27",
+   "text": "De tewerkgestelde wordt periodiek, doch ten minste een maal per zes maanden beoordeeld, aan de hand van een door het hoofd van de dienst vastgestelde richtlijn waarin de volgende beoordelingspunten zijn verwerkt:\na. kwantiteit van het leverde werk;\nb. kwaliteit van het geleverde werk;\nc. toewijding en interesse;\nd. houding ten opzichte van de omgeving en de interne voorschriften;\ne. zorg voor materiaal, gereedschap en gebouw.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "27",
+   "anchor": "section-28"
+  },
+  {
+   "id": "pb-2026-9-rsection-29",
+   "title": "Artikel 28",
+   "text": "Zo dikwijls als het hoofd van de dienst dit noodzakelijk acht, doch ten minste een maal in de zes maanden, wordt een onderzoek ingesteld naar de vraag of er in de geestelijke of lichamelijke gesteldheid of anderszins in de situatie van de tewerkgestelde wijzigingen zijn ingetreden en of er in verband daarmee wijziging in de wijze van hulpverlening dient te worden gebracht.\nHoofdstuk VII\nDe aanvullende Werkvoorziening",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "28",
+   "anchor": "section-29"
+  },
+  {
+   "id": "pb-2026-9-rsection-30",
+   "title": "Artikel 29",
+   "text": "Tewerkstelling bij een aanvullend werkvoorzieningsproject geschiedt met het doel om de aanvrager, die als gevolg van een bestaand tekort aan werkgelegenheid vooralsnog niet in het normale arbeidsproces kan worden opgenomen en daardoor in maatschappelijke nood verkeert of dreigt te verkeren, door het bieden van werkgelegenheid, zodanig dat hij in zijn onderhoud eventueel van zijn gezin kan voorzien, in de gelegenheid te stellen zijn arbeidsprestatievermogen en maatschappelijke zelfstandigheid in stand te houden en vergroten.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "29",
+   "anchor": "section-30"
+  },
+  {
+   "id": "pb-2026-9-rsection-31",
+   "title": "Artikel 30",
+   "text": "Vooraleer een aanvrager bij een aanvullend werkvoorzieningsproject, (sociale werkvoorzieningsproject), wordt tewerkgesteld dient, onverminderd het bepaalde in hoofdstuk VIII, vast te staan:\na. dat aanvrager door arbeidsbemiddeling geen passende betrekking in het normale arbeidsproces kan worden geboden;\nb. dat de wenselijkheid en mogelijkheid van tewerkstelling bij een vakopleiding voor volwassenen of bij een sociale werkplaats niet aanwezig is;\nc. dat behalve aanvrager ook diens werkloze gezinsleden van zestien jaar en ouder, van wie dit redelijkerwijze kan worden gevergd, als werkzoekend bij de dienst staan ingeschreven.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "30",
+   "anchor": "section-31"
+  },
+  {
+   "id": "pb-2026-9-rsection-32",
+   "title": "Artikel 31",
+   "text": "De tewerkgestelde wordt zoveel mogelijk belast met een taak, overeenkomende met zijn vermogens, waardoor zijn arbeidsprestatievermogen en daarmee zijn maatschappelijke zelfstandigheid wordt bevorderd.\nHierbij dient een arbeidsprestatie te worden geleverd welke ten minste gelijk is aan een redelijke minimumprestatie in het normale arbeidsproces in dezelfde arbeid.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "31",
+   "anchor": "section-32"
+  },
+  {
+   "id": "pb-2026-9-rsection-33",
+   "title": "Artikel 32",
+   "text": "De tewerkgestelde wordt periodiek, doch ten minste eens in het half jaar, door de leiding van het aanvullende werkvoorzieningsproject beoordeeld aan de hand van een door het hoofd van dienst vastgestelde richtlijn waarin de volgende beoordelingspunten verwerkt zijn:\na. de aanpassing van de tewerkgestelde aan de omstandigheden en verhoudingen op het aanvullende werkvoorzieningsproject, waaronder de zorg voor materiaal en gereedschap, en de toewijding aan de opgedragen taak;\nb. de kwantiteit en de kwaliteit van het geleverde werk.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "32",
+   "anchor": "section-33"
+  },
+  {
+   "id": "pb-2026-9-rsection-34",
+   "title": "Artikel 33",
+   "text": "Mede aan de hand van het resultaat van de beoordeling als bedoeld in het vorige artikel wordt door het hoofd van de dienst met betrekking tot de tewerkgestelde periodiek, doch ten minste eens in het half jaar, nagegaan of het gewenst en mogelijk is.\na. de tewerkstelling te wijzigen door aanvrager een andere taak aan te wijzen;\nb. de tewerkstelling te wijzigen door aanvrager te werk te stellen bij een vakopleiding voor volwassenen;\nc. door bemiddeling aanvrager een passende betrekking in het normale arbeidsproces te bezorgen;\nd. de tewerkstelling om enige andere reden te wijzigen of te beëindigen.\nHoofdstuk VIII\nDe tewerkstelling in het algemeen",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "33",
+   "anchor": "section-34"
+  },
+  {
+   "id": "pb-2026-9-rsection-35",
+   "title": "Artikel 34",
+   "text": "1. Het hoofd van de dienst kan een aanvrager tewerkstellen op een van de wijzen zoals bedoeld in artikel 2 sub c, d en e, indien vast staat dat:\na. aanvrager voor hulpverlening in aanmerking komt;\nb. de wijze van tewerkstelling welke hij verzoekt in zijn geval aangewezen is;\nc. aanvrager de 65-jarige leeftijd nog niet heeft bereikt;\nd. voldaan is aan het gestelde in artikel 5;\ne. aanvrager lichamelijk en geestelijk in staat is de werkzaamheden, welke hem opgedragen zullen worden, te verrichten;\nf. gelegenheid tot de aangewezen tewerkstelling bestaat.\n2. Alvorens een aanvrager tewerk te stellen op een van de wijzen, zoals bedoeld in het vorige lid, dient het hoofd van dienst voorafgaande toestemming van de Minister van Sociale Ontwikkeling, Arbeid en Welzijn te verkrijgen.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "34",
+   "anchor": "section-35"
+  },
+  {
+   "id": "pb-2026-9-rsection-36",
+   "title": "Artikel 35",
+   "text": "Tewerkstelling vindt niet plaats dan nadat aan de hand van een onderzoek door de medische adviseur is komen vast te staan dat aanvrager voldoet aan de voorwaarden als genoemd onder e van het vorige artikel alsmede noch in lichamelijk noch in geestelijk opzicht gevaar oplevert voor de omgeving waarin hij wordt tewerkgesteld. Indien het wegens bijzondere omstandigheden wenselijk is om reeds voordat de medische adviseur aanvrager heeft onderzocht tot tewerkstelling over te gaan dan is deze tewerkstelling voorlopig en vindt het medische onderzoek zo spoedig mogelijk plaats.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "35",
+   "anchor": "section-36"
+  },
+  {
+   "id": "pb-2026-9-rsection-37",
+   "title": "Artikel 36",
+   "text": "1. De tewerkstelling bij een vakopleiding voor volwassenen geschiedt onder het toekennen van een geldelijke uitkering te berekenen aan de hand van de in bijlage I bij deze regeling vastgestelde bepalingen.\n2. De tewerkstelling bij een sociale werkplaats geschiedt onder het toekennen van een geldelijke uitkering te berekenen aan de hand van de in bijlage II bij deze regeling vastgestelde bepalingen.\n3. De tewerkstelling bij een aanvullend werkvoorzieningsproject geschiedt onder het toekennen van een geldelijke uitkering te berekenen aan de hand van de in bijlage III bij deze regeling vastgestelde bepalingen.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "36",
+   "anchor": "section-37"
+  },
+  {
+   "id": "pb-2026-9-rsection-38",
+   "title": "Artikel 37",
+   "text": "Met betrekking tot de door de tewerkgestelde te verrichten opdrachten en werkzaamheden wordt door het hoofd van dienst een rooster vastgesteld en bekendgemaakt, waarbij zoveel mogelijk rekening gehouden wordt met:\na. een totaal aantal uren van maximaal veertig per week;\nb. een vrije zaterdag en zondag;\nc. met de zondag gelijkgestelde feestdagen, waaronder zijn te verstaan de dagen welke als zodanig voor de landsdienaren gelden.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "37",
+   "anchor": "section-38"
+  },
+  {
+   "id": "pb-2026-9-rsection-39",
+   "title": "Artikel 38",
+   "text": "Het hoofd van de dienst kan ten behoeve van de tewerkgestelden voorlichtings- en vormingsactiviteiten in het rooster opnemen.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "38",
+   "anchor": "section-39"
+  },
+  {
+   "id": "pb-2026-9-rsection-40",
+   "title": "Artikel 39",
+   "text": "Na een jaar onafgebroken tewerkstelling heeft de tewerkgestelde recht op twaalf dagen vrijstelling van werk met behoud van de geldelijke uitkering. Deze vrijstelling wordt ten minste voor de helft aaneensluitend verleend. Ongeacht de duur van de tewerkstelling kan het hoofd van dienst de tewerkgestelde buitengewone vrijstelling van werk met behoud van de geldelijke uitkering toestaan volgens de regels welke gelden voor het verlenen van buitengewone verlof met behoud van het volle loon aan arbeiders in landsdienst.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "39",
+   "anchor": "section-40"
+  },
+  {
+   "id": "pb-2026-9-rsection-41",
+   "title": "Artikel 40",
+   "text": "a. In geval van ziekte of ongeval wordt de tewerkgestelden, gedurende ten hoogste één jaar, geneeskundige behandeling, geneesmiddelen en verpleging in de derde klasse van een daartoe aangewezen ziekeninrichting op kosten van het Land verstrekt, indien en voor zover de behandelende geneeskundige zulks nodig acht. Indien het ongeval de tewerkgestelde is overkomen in verband met de hem opgedragen werkzaamheden, wordt hem geneeskundige behandeling, geneesmiddelen en verpleging in de derde klasse van een daartoe aangewezen ziekeninrichting op kosten van het Land verstrekt indien voor zover en zo lang de behandelende geneeskundige zulks nodig acht.\nb. In geval van arbeidsongeschiktheid als gevolg van ziekte of ongeval behoudt de tewerkgestelde gedurende ten hoogste één jaar recht op de hem toegekende minimumuitkering. Indien het ongeval de tewerkgestelde is overkomen in verband met de hem opgedragen werkzaamheden heeft de tewerkgestelde na verloop van het bovenbedoelde jaar recht op een uitkering in geld welke wordt toegekend en berekend op de wijze als vastgelegd in artikel 5 van de Landsverordening Ongevallenverzekering met dien verstande dat bij de berekening in plaats van het dagloon wordt genomen het bedrag van de aan de tewerkgestelde toegekende minimumuitkering per week gedeeld door vijf.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "40",
+   "anchor": "section-41"
+  },
+  {
+   "id": "pb-2026-9-rsection-42",
+   "title": "Artikel 41",
+   "text": "Bij het overlijden van een tewerkgestelde, die kostwinner is voor gezins- of familieleden, wordt aan laatstgenoemden de uitkering uitbetaald tot en met vier weken na het overlijden.\nIn het geval bedoelde gezins- of familieleden minderjarig zijn geschiedt de uitbetaling aan de voogd. Bij het overlijden van een tewerkgestelde die geen kostwinner voor gezins- of familieleden is wordt de uitkering tot en met de dag van overlijden uitbetaald aan de nabestaanden, die daarvoor in aanmerking komen. Indien het overlijden van de tewerkgestelde het gevolg is van een ongeval hem in verband met de hem opgedragen werkzaamheden overkomen hebben zijn nagelaten betrekkingen recht op een uitkering in geld toegekend en berekend op de wijze als vastgelegd in de bepalingen van artikel 5 van de Landsverordening Ongevallenverzekering met dien verstande dat bij de berekening in plaats van het dagloon wordt genomen het bedrag van de aan de tewerkgestelde toegekende minimumuitkering per week gedeeld door vijf.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "41",
+   "anchor": "section-42"
+  },
+  {
+   "id": "pb-2026-9-rsection-43",
+   "title": "Artikel 42",
+   "text": "De tewerkgestelde, die de hem bekende voorschriften van de dienst niet nakomt of de hem gegeven dienstopdrachten niet of niet op de juiste wijze uitvoert, dan wel zich in andere zin misdraagt, kan door het hoofd van dienst disciplinair worden gestraft met:\na. mondelinge berisping;\nb. schriftelijke berisping;\nc. schorsing gedurende ten hoogste twee weken onder verlies van de geldelijke uitkering;\nd. beëindiging van de tewerkstelling.\nDe reden van schorsing of beëindiging van de tewerkstelling dient schriftelijk te worden vastgelegd.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "42",
+   "anchor": "section-43"
+  },
+  {
+   "id": "pb-2026-9-rsection-44",
+   "title": "Artikel 43",
+   "text": "Het hoofd van de dienst kan indien de omstandigheden dit wenselijk of noodzakelijk maken de tewerkstelling beëindigen of wijzigen.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "43",
+   "anchor": "section-44"
+  },
+  {
+   "id": "pb-2026-9-rsection-45",
+   "title": "Artikel 44",
+   "text": "Tewerkstelling, wijziging van de tewerkstelling, wijziging van de uitkering en beëindiging van de tewerkstelling, door het hoofd van dienst geschiedt bij beschikking. Het origineel van de beschikking wordt toegezonden aan de Minister van Sociale Ontwikkeling, Arbeid en Welzijn.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "44",
+   "anchor": "section-45"
+  },
+  {
+   "id": "pb-2026-9-rsection-46",
+   "title": "Artikel 44a",
+   "text": "1. Van een beschikking tot wijziging van de tewerkstelling, wijziging van de uitkering en beëindiging van de tewerkstelling van het hoofd van dienst staat voor de belanghebbende beroep open op de Minister van Sociale Ontwikkeling, Arbeid en Welzijn binnen veertien dagen na de datum waarop een afschrift van de beschikking is verzonden.\n2. De Minister van Sociale Ontwikkeling, Arbeid en Welzijn beslist zo spoedig mogelijk, doch in ieder geval binnen een maand na de dagtekening van het beroepschrift.\nHoofdstuk X\nSlotbepalingen",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "44a",
+   "anchor": "section-46"
+  },
+  {
+   "id": "pb-2026-9-rsection-47",
+   "title": "Artikel 45",
+   "text": "(vervallen)",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "45",
+   "anchor": "section-47"
+  },
+  {
+   "id": "pb-2026-9-rsection-48",
+   "title": "Artikel 46",
+   "text": "1. Dit landsbesluit, houdende algemene maatregelen, wordt aangehaald als: Landsbesluit Regeling Hulpverlening Arbeidszorg Curaçao .\n2. (vervallen)",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "46",
+   "anchor": "section-48"
+  },
+  {
+   "id": "pb-2026-9-r3",
+   "title": "BIJLAGE I",
+   "text": "1. Een tewerkgestelde bij de vakopleiding beroepsmusicus ontvangt een geldelijke uitkering van Cg 75,- (vijfenzeventig gulden) per week.\n2. De Minister van Sociale Ontwikkeling, Arbeid en Welzijn kan op voorstel van het hoofd van dienst een tewerkgestelde een geldelijke uitkering toekennen, die de uitkering, bedoeld sub 1 overschrijdt.\n3. Wanneer er sprake is van de een of andere vorm van samenwerking met bedrijven en/of een leerlingenstelsel, kan de Minister van Sociale Ontwikkeling, Arbeid en Welzijn op voorstel van het hoofd van dienst de geldelijke uitkering gelijkstellen aan die, welke geldt voor werkzaamheden verricht door geschoolde tewerkgestelden bij de aanvullende werkvoorzieningsprojecten.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "",
+   "anchor": "3"
+  },
+  {
+   "id": "pb-2026-9-r4",
+   "title": "BIJLAGE II",
+   "text": "De geldelijke uitkering aan tewerkgestelden bij de sociale werkplaatsen wordt vastgesteld als volgt:\n1. De tewerkgestelde ontvangt per week een geldelijke uitkering welke mede afhankelijk is van de door hem gedurende die week bij het werk geleverde prestatie.\n2. De hoogte van de geldelijke uitkering is zodanig vastgesteld, dat mede wordt voldaan aan de voorwaarde, dat de prikkel om een werkkring in de particuliere sector te blijven zoeken, voor de tewerkgestelde aanwezig blijft.\n3. De geldelijke uitkering welke aan de tewerkgestelde in verband met de door hem verrichte werkzaamheden bij een veertigurige werkweek wordt toegekend is gebonden aan het minimum van Cg 76,- per week en Cg 1,90 per uur.\n4. De vaststelling van de geldelijke uitkering geschiedt door aan de tewerkgestelde boven het minimum een premie toe te kennen te bepalen naar de geleverde productie om de veertien dagen.\n5. Over de uren van afwezigheid van het werk in verband met ziekte, ongeval, vakantie, buitengewone vrijstelling van werk e.d. wordt aan een tewerkgestelde de minimumuitkering toegekend, vermeerderd met de toegekende premie over een termijn van achtentwintig dagen berekend, dit geoorloofd verzuim van het werk voorafgaande.\n6. Bij gedwongen stilstand van het werk wordt aan de tewerkgestelde de minimumuitkering toegekend, vermeerderd met de toegekende premie over een termijn van achtentwintig dagen berekend, deze geoorloofde onproductieve omstandigheid voorafgaande.\n7. a. Ingeval van onwettig verzuim van werkuren of gedeelten daarvan binnen de vastgestelde werktijden wordt aan de tewerkgestelde geen uitkering over deze uren of gedeelten daarvan toegekend. Dertig minuten of minder worden als een gedeelte van een uur beschouwd.\nb. Geen korting op de uitkering wordt toegepast voor de werkuren, dat de tewerkgestelde door overmacht zijn werkzaamheden niet heeft kunnen uitvoeren.\nVan overmacht zal er sprake zijn wanneer bewezen is dat de overmacht aanwezig is en dat het voor de tewerkgestelde redelijkerwijs door die overmacht niet mogelijk is aan zijn verplichtingen te voldoen.\nVerzuim van werk door dagen waarop niet is gewerkt, zware regens of andere weersinvloeden wordt slechts als overmacht aangemerkt, voor zover dat verzuim van ongewone duur is geweest en niet het gevolg is van schuld of nalatigheid van de tewerkgestelde.\n8. Om de veertien dagen zal de door de tewerkgestelde geleverde productie worden gewaardeerd.\n9. a. Het premiebedrag per uur voor verrichte werkzaamheden bedraagt als volgt:\nA. voor ruim voldoende Cg 0,95\nB. voor voldoende productie Cg 0,67\nC. voor onvoldoende productie Cg 0,48\nb. onder ruim voldoende productie wordt verstaan een productie die een gemiddelde arbeidsproductie overschrijdt;\nc. onder voldoende productie wordt verstaan een productie die gelijk is aan een gemiddelde arbeidsproductie;\nd. onder onvoldoende productie wordt verstaan een productie die beneden een gemiddelde arbeidsproductie blijft.\n10. a. Boven en behalve de geldelijke uitkering genieten de gehuwde tewerkgestelden een kindertoelage:\n1o. voor hun ongehuwde wettige, gewettigde en/of stiefkinderen beneden de leeftijd van 18 jaar; laatstgenoemden voor zover zij geheel ten laste van de tewerkgestelde komen;\n2o. voor kinderen beneden de leeftijd van achttien jaar, die deel uitmaken van het gezin van het tewerkgestelde en die hij geheel als eigen kinderen onderhoudt en opvoedt en die niet door hun eigen ouders of hun voogden kunnen worden onderhouden en opgevoed.\nb. Het bepaalde sub a is niet van toepassing op natuurlijke kinderen van de tewerkgestelde, tenzij een van de ouders is overleden en de tewerkgestelde deze kinderen heeft erkend, dan wel voogdij over deze kinderen uitoefent en bedoelde kinderen deel uitmaken van zijn gezin en geheel als eigen kinderen door hem wordt onderhouden en opgevoed.\nc. Voor de toepassing van het bepaalde sub a worden met kinderen beneden de leeftijd van achttien jaar gelijkgesteld:\n1o. kinderen van achttien tot vijfentwintig jaar, wier tijd behoudens in geval van ziekte of vakantie geheel of grotendeels in beslag wordt genomen door of in verband met het volgen van onderwijs;\n2o. kinderen van achttien tot vijfentwintig jaar, die naar het oordeel van het bevoegde gezag ten gevolge van ziekte of lichaamsgebreken blijvend buiten staat zijn om met arbeid die voor hun krachtens is berekend, eenderde te verdienen van hetgeen lichamelijk en geestelijk gezonde kinderen van gelijke leeftijd in staat zijn met arbeid te verdienen.\nd. De kindertoelage bedraagt Cg 10,- per week per kind.\ne. Het recht op kindertoelage is aanwezig over dezelfde tijd als die waarvoor de tewerkgestelde recht heeft op de geldelijke uitkering.\nf. Onverminderd het bepaalde sub 5 wordt de kindertoelage volledig genoten zolang de tewerkgestelde in het genot is van de ziekteverlofsuitkering, de geldelijke uitkering in verband met een dienstongeval dan wel ziekengeld.\ng. De kindertoelage wordt toegekend met ingang van de dag, waarop de aanspraak ontstaat.\nh. De kindertoelage wordt gelijktijdig met de geldelijke uitkering uitbetaald.\ni. Indien de tewerkgestelde heeft nagelaten opgave te verstrekken van een kind of van kinderen voor wie aanspraak op kindertoelage bestaat, zal indien deze nalatigheid wordt hersteld, de datum van ingang van de kindertoelage worden bepaald met ingang van de dag, waarop de aanspraak is ontstaan.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "",
+   "anchor": "4"
+  },
+  {
+   "id": "pb-2026-9-r5",
+   "title": "BIJLAGE III",
+   "text": "De geldelijke uitkering aan tewerkgestelden bij de aanvullende werkvoorzieningsprojecten wordt vastgesteld als volgt:\n1. De tewerkgestelde ontvangt per week een geldelijke uitkering welke mede afhankelijk is van de door hem gedurende die week bij het werk geleverde prestatie.\n2. De hoogte van de geldelijke uitkering is zodanig vastgesteld dat mede wordt voldaan aan de voorwaarden dat de prikkel om een werkkring in het vrije bedrijf te aanvaarden voor de tewerkgestelde aanwezig blijft.\n3. De geldelijke uitkering welke aan de tewerkgestelde in verband met de door hem verrichte werkzaamheden bij een veertigurige werkweek wordt toegekend is gebonden aan het minimum van Cg 94,40 per week en Cg 2,36 per uur.\n4. De vaststelling van de geldelijke uitkering geschiedt door aan de tewerkgestelde boven het minimum een premie toe te kennen te bepalen naar het aantal gewerkte uren, naar de aard van de gedurende deze uren verrichte werkzaamheden en naar een behaald prestatiecijfer.\n5. Over de uren van afwezigheid van het werk in verband met ongeval, ziekte, buitengewone vrijstelling van werk, de krachtens de Arbeidsregeling 2000 met de zondag gelijkgestelde dagen en de dag van verkiezing voor de Staten wordt aan een tewerkgestelde de minimum uitkering per uur toegekend, vermeerderd met de laatst genoten premie.\nIngeval van ziekte of ongeval is voor elke dag dat de tewerkgestelde afwezig is overlegging van een geneeskundige verklaring door de tewerkgestelde verplicht.\n6. Ingeval van onwettig verzuim van werkuren wordt aan de tewerkgestelde geen uitkering over de verzuimde uren toegekend.\n7. Aan het eind van elke werkweek wordt het gedrag, de werkijver en de prestaties van een tewerkgestelde tezamen in een prestatiecijfer gewaardeerd en aan de hand daarvan wordt vastgesteld in welke mate aan een tewerkgestelde een premie wordt toegekend.\nHet onderstaande schema wordt gevolgd:\n1. (slecht) : geen premie\n2. (onvoldoende) : geen premie\n3. (twijfelachtig) : 50 % van de premie\n4. (voldoende) : 100% van de premie\n5. (goed) : 100% van de premie\n8. a. Het premiebedrag per uur voor de gedurende dat uur verrichte categorieën der werkzaamheden bedraagt voor:\ngeschoolde werkzaamheden Cg 1,66 per uur\nongeschoolde werkzaamheden Cg 1,36 per uur\nb. Onder geschoolde werkzaamheden wordt verstaan:\ntimmerwerk schilderwerk\nmetselwerk pijpfitterswerk\ntegelzetten betonvlechtwerk\nrioleringsaanleg dakbedekking\nlassen en branden elektra-aanleg\nglas inzetten metaalbewerking.\nc. Onder ongeschoolde werkzaamheden wordt verstaan:\ngraafwerk (gaas) terreinscheiding aanbrengen\nsaneringswerk beton en metselspecie aanmaken\nhakwerk verbrandingswerkzaamheden\nsnoeien magazijnwerkzaamheden\ntransportwerkzaamheden grond bewerken\nschoonmaakwerkzaamheden overige niet-geschoolde werkzaamheden\n9. a. Boven en behalve de geldelijke uitkering genieten de gehuwde tewerkgestelden een kindertoelage:\n1o. voor hun ongehuwde wettige, gewettigde en/of stiefkinderen beneden de leeftijd van 18 jaar, laatstgenoemden voor zover zij geheel ten laste van de tewerkgestelde komen;\n2o. voor kinderen beneden de leeftijd van achttien jaar die deel uitmaken van het gezin van de tewerkgestelde die hij geheel als eigen kinderen onderhoudt en opvoedt en die niet door hun eigen ouders of voogden kunnen worden onderhouden en opgevoed, elk afzonderlijk geval door de Minister van Sociale Ontwikkeling, Arbeid en Welzijn te beoordelen.\nb. Het bepaalde in sub-a is niet van toepassing op natuurlijke kinderen van de tewerkgestelde, tenzij de moeder van deze kinderen is overleden en de tewerkgestelde deze kinderen heeft erkend, dan wel voogdij over deze kinderen uitoefent en bedoelde kinderen deel uitmaken van zijn gezin en geheel als eigen kinderen door hem worden onderhouden en opgevoed, elk afzonderlijk geval door de Minister van Sociale Ontwikkeling, Arbeid en Welzijn te beoordelen.\nc. Voor de toepassing van het bepaalde sub-a worden met kinderen beneden de leeftijd van achttien jaar gelijkgesteld:\n1o. kinderen van achttien tot vijfentwintig jaar, wier tijd behoudens in geval van ziekte of vakantie geheel of grotendeels in beslag wordt genomen door of in verband met het volgen van onderwijs:\n2o. kinderen van achttien tot vijfentwintig jaar, die naar het oordeel van het bevoegde gezag ten gevolge van ziekte of gebreken blijvend buiten staat zijn om met arbeid, die voor hun krachten is berekend, een derde te verdienen van hetgeen lichamelijk en geestelijk gezonde kinderen van gelijke leeftijd in staat zijn met arbeid te verdienen.\nd. De kindertoelage bedraagt Cg 10,- per week per kind.\ne. Het recht op kindertoelage is aanwezig over dezelfde tijd als die waarover de tewerkgestelde recht heeft op de geldelijke uitkering.\nf. Onverminderd het bepaalde sub 5 wordt de kindertoelage volledig genoten zolang de tewerkgestelde in het genot is van de ziekteverlofsuitkering, de geldelijke uitkering in verband met een dienstongeval dan wel ziekengeld.\ng. De kindertoelage wordt toegekend met ingang van de dag, waarop de aanspraak ontstaat.\nh. De kindertoelage wordt gelijktijdig met de geldelijke uitkering uitbetaald.\ni. Indien de tewerkgestelde heeft nagelaten opgave te verstrekken van een kind of van kinderen voor wie aanspraak op kindertoelage bestaat zal, indien deze nalatigheid wordt hersteld, de datum van ingang van de kindertoelage worden bepaald met ingang van de dag, waarop de aanspraak is ontstaan.",
+   "path": [
+    "Hoofdstuk I Algemene bepalingen"
+   ],
+   "number": "",
+   "anchor": "5"
+  }
+ ]
+}

@@ -7,10 +7,11 @@
   "article_count": 26,
   "sha256": "9fc66021607cd6a71e4ac8aa95ef81bfc28a550284a2cd4a6ef572f1752226f6",
   "category": "Arbeid",
-  "status": "Ingetrokken volgens de Klapper, hoofdstuk XI. Zie P.B. 2025, no. 105.",
+  "status": "Ingetrokken volgens de Klapper, hoofdstuk XI. Zie P.B. 2025, no. 105. De bron vermeldt artikel 22 tweemaal.",
   "related": "pb-2025-105",
   "evidence": "https://gobiernu.cw/wp-content/uploads/2026/04/Klapper-P.B.-Hoofdstuk.-XI.-ARBEID-1-Update-tot-en-met-P.B.-2026-no.-98-GT.pdf",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "99ae858c5a3679812be785e38ed10d544b40740973c2a28ada202c2b6d925265"
  },
  "articles": [
   {

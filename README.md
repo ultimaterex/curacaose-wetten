@@ -13,3 +13,7 @@ De zoekfunctie voor het [publicatieregister](https://gobiernu.cw/nl/themas/wet-r
 Bij PDF- en XML-bestanden bevat de catalogus de SHA-256 van het bronbestand. Bij uit de online regeling overgenomen onderdelen staat een hash van de verwerkte tekst. Het register kan afzonderlijke versies en datums tonen. Controleer deze bij de overheid.
 
 
+
+## Arbeid
+
+De [leesversie van Boek 7A](https://ultimaterex.github.io/curacaose-wetten/#/law/bw7a-arbeid) verwerkt alleen de wijzigingen uit P.B. 2012, no. 24 in de historische titel over arbeid. De bron uit 2010 blijft apart beschikbaar. De leesversie is geen officiële consolidatie. In het dekkingsrapport staan ook de verschillen tussen bronnen, de besluiten over cessantia en verwijzingen naar verwante wetgeving.

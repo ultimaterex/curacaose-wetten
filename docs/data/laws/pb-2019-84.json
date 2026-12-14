@@ -1,0 +1,49 @@
+{
+ "law_info": {
+  "name": "Regeling indexering minimumloon 2020",
+  "slug": "pb-2019-84",
+  "citation": "P.B. 2019, no. 84",
+  "source": "https://gobiernu.cw/nl/laws/regeling-indexering-minimumloon-2020/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2019/12/84.-Regeling-indexering-minimumloon-2020.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2019, no. 84",
+   "Categorie": "Ministeriële regeling met algemene werking",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "19-12-2019",
+   "Datum inwerktreding": "01-01-2020",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
+  },
+  "content_sha256": "317f64972a9e9e606c0155efbad22d3918d9fb5fcbc5dd5e92acdd7cfd5db9b3",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XI"
+ },
+ "articles": [
+  {
+   "id": "pb-2019-84-r1",
+   "title": "Artikel 1",
+   "text": "Met ingang van 1 januari 2020 treedt voor het bedrag van het minimumuurloon, bedoeld in artikel 9, eerste lid, tweede lid, onderdeel c, derde lid, onderdeel c, en vierde lid, onderdeel c, van de Landsverordening minimumlonen telkens in de plaats: NAf 9,62.",
+   "path": [],
+   "number": "1",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2019-84-r2",
+   "title": "Artikel 2",
+   "text": "Deze ministeriële regeling treedt in werking per 1 januari 2020.",
+   "path": [],
+   "number": "2",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2019-84-r3",
+   "title": "Artikel 3",
+   "text": "Deze ministeriële regeling wordt aangehaald als: Regeling indexering minimumloon 2020.",
+   "path": [],
+   "number": "3",
+   "anchor": "3"
+  }
+ ]
+}

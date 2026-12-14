@@ -17,6 +17,7 @@ For reproducibility, append a commit hash after a # in the GitHub argument. An e
 
 | Tool | Example arguments |
 | --- | --- |
+| get_labor_coverage | `{}` |
 | search_register | `{"query":"minimumloon"}` |
 | list_all_laws | `{"category":"Arbeid","offset":0}` |
 | search_legislation | `{"query":"minimumloon","archive":false,"limit":5}` |

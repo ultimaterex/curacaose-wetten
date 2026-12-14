@@ -8,7 +8,8 @@
   "sha256": "5fc96f10c0881a9d97111b4d7c2127a8a0ddc59ff7daf7af49ed9ba595e998c5",
   "category": "Maatschappelijke zorg en welzijn",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XII"
+  "klapper_chapter": "XII",
+  "labor_related": true
  },
  "articles": [
   {

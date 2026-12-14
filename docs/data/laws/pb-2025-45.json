@@ -8,7 +8,8 @@
   "sha256": "5a45393de7f381bbabe1ed8616c2f08d6d34157f9d01bdb7d27e85d51ef46a3e",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "79d5d7d1efe72e3a1870373cd643c5b0cf4886a6d0c939489a3a488a01ad48bc"
  },
  "articles": [
   {
@@ -174,7 +175,7 @@
   {
    "id": "pb-2025-45-18",
    "title": "Artikel 18",
-   "text": "Met de afgifte van monsterboekjes zijn belast de ambtenaren van aanmonstering genoemd in",
+   "text": "Met de afgifte van monsterboekjes zijn belast de ambtenaren van aanmonstering genoemd in artikel 1.",
    "page": 8,
    "path": [
     "Hoofdstuk III"
@@ -182,12 +183,13 @@
   },
   {
    "id": "pb-2025-45-19",
-   "title": "artikel 1.",
-   "text": "Wijze van aanvragen monsterboekjes",
+   "title": "Wijze van aanvragen monsterboekjes",
+   "text": "",
    "page": 8,
    "path": [
     "Hoofdstuk III"
-   ]
+   ],
+   "heading_only": true
   },
   {
    "id": "pb-2025-45-20",

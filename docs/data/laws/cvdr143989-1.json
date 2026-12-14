@@ -9,10 +9,11 @@
   "subject": "bestuur en recht",
   "effective": "2010-10-10",
   "end": "",
-  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "status": "Historische versie uit 2010. De wijzigingen over gelijke behandeling en zwangerschap uit P.B. 2012, no. 24 ontbreken hier.",
   "sha256": "99b63f76f264a057fd28d70161dc677e333141a203f662420d78e2827944b314",
   "article_count": 292,
-  "category": "Arbeid"
+  "category": "Arbeid",
+  "related": "pb-2012-24"
  },
  "articles": [
   {

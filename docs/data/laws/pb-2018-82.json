@@ -1,0 +1,58 @@
+{
+ "law_info": {
+  "name": "Landsbesluit permanente verhoging minimumloon 2018",
+  "slug": "pb-2018-82",
+  "citation": "P.B. 2018, no. 82",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-permanente-verhoging-minimumloon-2018/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._2018__no._82.pdf",
+  "article_count": 4,
+  "register_info": {
+   "Publicatienummer": "P.B. 2018, no. 82",
+   "Categorie": "Landsbesluit, houdende algemene maatregelen",
+   "Onderwerp(en)": "Minimumlonen",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "28-12-2018",
+   "Datum inwerktreding": "01-01-2019",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
+  },
+  "content_sha256": "f90610dab8d67f88fcc362e3fd90836acbcca944492c6d0a473c1fa190dda30b",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XI"
+ },
+ "articles": [
+  {
+   "id": "pb-2018-82-r1",
+   "title": "Artikel 1",
+   "text": "Voor het bedrag van het minimumuurloon, bedoeld in artikel 9, eerste lid, tweede lid, onderdeel c, derde lid, onderdeel c, en vierde lid, onderdeel c, van de Landsverordening minimumlonen treedt telkens in de plaats: NAf 9,175.",
+   "path": [],
+   "number": "1",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2018-82-r2",
+   "title": "Artikel 2",
+   "text": "De Ministeriële regeling met algemene werking van de 27ste december 2017 ter uitvoering artikel 9, zevende lid, en 13, eerste lid, van de Landsverordening minimumlonen wordt ingetrokken.",
+   "path": [],
+   "number": "2",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2018-82-r3",
+   "title": "Artikel 3",
+   "text": "Dit landsbesluit treedt in werking met ingang van de eerste dag van de maand volgende op de datum van bekendmaking. Indien de datum van bekendmaking is gelegen op of na 1 januari 2019, werkt dit landsbesluit terug tot en met 1 januari 2019.",
+   "path": [],
+   "number": "3",
+   "anchor": "3"
+  },
+  {
+   "id": "pb-2018-82-r4",
+   "title": "Artikel 4",
+   "text": "Dit landsbesluit wordt aangehaald als: Landsbesluit permanente verhoging minimumlonen 2018.",
+   "path": [],
+   "number": "4",
+   "anchor": "4"
+  }
+ ]
+}

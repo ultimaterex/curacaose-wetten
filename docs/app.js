@@ -218,8 +218,10 @@ async function loadSearchIndex() {
 // -------------------------------------------------------------
 
 const topics=[
+  ['Arbeidsvoorwaarden overheid',/inkorting arbeidsvoorwaarden|vakantie-uitkering|vakantie en vrijstelling/],
+  ['Arbeidsovereenkomst',/boek 7a.*(?:arbeidsovereenkomst|zwangerschap)/],
   ['Loon en indexering',/minimumlo|indexering (?:van )?lonen|minimumjeugdlo/],
-  ['Arbeid vreemdelingen',/arbeid vreemdelingen|tewerkstelling.*vreemdeling/],
+  ['Arbeid vreemdelingen',/arbeid vreemdelingen|tewerkstelling.*vreemdeling|tewerkstellingsvergunning/],
   ['Uitzendwerk',/ter beschikking stellen (?:van )?arbeidskrachten|uitzendwezen/],
   ['Ontslag en cessantia',/cessantia|beeindiging arbeidsovereenkomsten/],
   ['Veiligheid op het werk',/veiligheids(?:landsverordening|besluit)/],
@@ -423,13 +425,16 @@ function renderLawReaderPage(data, pageNum) {
   el.readerSlugBadge.innerHTML = '<a class="underline" target="_blank" rel="noopener"> </a>';
   const pdf = el.readerSlugBadge.firstElementChild;
   pdf.href = meta.source;
-  pdf.textContent = meta.citation + (meta.archive||meta.portal?' ↗ Bron':' ↗ PDF');
+  pdf.textContent = meta.citation + (meta.archive||meta.portal||meta.editorial?' ↗ Bron':' ↗ PDF');
   const note=document.querySelector('.notice');
   note.textContent=meta.status+' ';
   if(meta.klapper_chapter)note.append('Klapper · hoofdstuk '+meta.klapper_chapter+'. ');
-  if(meta.pdf)note.insertAdjacentHTML('beforeend',`<a class="underline" href="${escapeHtml(meta.pdf)}" target="_blank" rel="noopener">Officiële PDF ↗</a> `);
+  if(meta.pdf)note.insertAdjacentHTML('beforeend',`<a class="underline" href="${escapeHtml(meta.pdf)}" target="_blank" rel="noopener">${meta.editorial?"Wijzigingswet (PDF)":"Officiële PDF"} ↗</a> `);
   if(meta.register_info)note.insertAdjacentHTML('beforeend',`<details><summary>Gegevens uit het register</summary>${Object.entries(meta.register_info).map(([k,v])=>'<p><strong>'+escapeHtml(k)+'</strong> · '+escapeHtml(v)+'</p>').join('')}</details>`);
-  if(meta.related)note.insertAdjacentHTML('beforeend',`<a class="underline" href="#/law/${meta.related}">Gerelateerde publicatie ↗</a> `);
+  for(const id of [meta.related,...(meta.companions||[])].filter(Boolean)){
+    const law=state.allLaws.find(x=>x.slug===id);
+    if(law)note.insertAdjacentHTML('beforeend',`<div><a class="underline" href="#/law/${id}">${escapeHtml(law.name+' · '+law.citation)} ↗</a></div>`);
+  }
   if(meta.evidence)note.insertAdjacentHTML('beforeend',`<a class="underline" href="${meta.evidence}">Klapper ↗</a>`);
 
   // Build Inhoudsopgave with quick jump links
@@ -498,7 +503,7 @@ function renderLawReaderPage(data, pageNum) {
       htmlChunks.push(`<h3 class="heading" id="art-${art.id}">${escapeHtml(art.title)} <small>· Zonder aparte tekst in de bronextractie</small></h3>`);
       continue;
     }
-    const formattedText = formatLegalText(art.text);
+    const formattedText = (art.amendment?`<a class="underline text-sm" href="#/law/pb-2012-24/art-pb-2012-24-p1">P.B. 2012, no. 24 · art. I (${escapeHtml(art.amendment)}) ↗</a>`:'')+formatLegalText(art.text);
 
     // Article Card with muted zinc styling and micro-interactions
     htmlChunks.push(`
@@ -948,10 +953,13 @@ async function showCoverage(){
    const lookup=new Map(state.laws.map(l=>[l.slug,l]));
    const list=ids=>ids.filter(id=>archiveToggle.checked||!id.startsWith('cvdr')).map(id=>{const l=lookup.get(id);return l?`<li><a href="#/law/${id}">${escapeHtml(l.name)} · ${escapeHtml(l.citation)}</a></li>`:`<li>${id} ontbreekt</li>`}).join('');
    el.innerHTML=`<h2>Dekking van de collectie</h2>
-   <p>${state.allLaws.length-archive} publicaties uit Curaçao en ${archive} van de ${r.registry} historische registerversies van 10 oktober 2010. Het afzonderlijke register op de startpagina bevat ${r.references} verwijzingen uit de jaaroverzichten. Dit is geen telling van alle geldende wetten.</p>
+   <p>${state.allLaws.length-archive} documenten over Curaçao en ${archive} van de ${r.registry} historische registerversies van 10 oktober 2010. Het afzonderlijke register op de startpagina bevat ${r.references} verwijzingen uit de jaaroverzichten. Dit is geen telling van alle geldende wetten.</p>
    <h2>Arbeid</h2><p>De hoofdstukken XI van de <a href="${r.chapter}">Klapper P.B. (t/m 2026, nr. 98)</a> en de <a href="${r.island}">Klapper A.B. (t/m 2026, nr. 61)</a> bevatten samen ${r.gt.length} unieke verwijzingen naar geconsolideerde teksten (GT). De vergelijking telt alleen deze verwijzingen. Andere regelingen, besluiten, verdragen en latere wijzigingen zijn niet volledig gecontroleerd.</p>
    <details><summary>${r.gt.filter(id=>lookup.has(id)).length} van ${r.gt.length} GT-publicaties opgenomen</summary><ul>${list(r.gt)}</ul></details>
-   <details><summary>Aanvullende arbeidswetgeving</summary><ul>${list(['pb-2022-65','pb-2025-95','pb-2025-236','cvdr143989-1','cvdr143671-1','pb-2026-196','pb-2026-8'])}</ul></details>
+   ${r.labor?`<details><summary>Alle ${r.labor.publications.length} documenten in Arbeid</summary><ul>${list(r.labor.publications)}</ul></details>
+   <details><summary>Verwante regelingen in andere rubrieken</summary><ul>${list(r.labor.related)}</ul></details>
+   <h3>Welke teksten vragen extra controle?</h3>
+   ${r.labor.issues.map(x=>`<p>${escapeHtml(x.text)}</p><ul>${x.links.map(id=>{const m=state.allLaws.find(v=>v.slug===id);return m?`<li><a href="#/law/${id}">${m.archive?'Archief 2010 · ':''}${escapeHtml(m.name+' · '+m.citation)}</a></li>`:''}).join('')}</ul>`).join('')}`:''}
    <details><summary>${r.missing.length} registerteksten zonder leesbare import</summary><ul>${r.missing.map(x=>`<li><a href="${escapeHtml(x.source)}">${escapeHtml(x.name)}</a></li>`).join('')}</ul></details>`;
  }catch{el.textContent='Dekkingsrapport niet beschikbaar.'}
 }

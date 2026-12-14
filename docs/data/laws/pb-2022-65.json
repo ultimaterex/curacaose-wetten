@@ -8,7 +8,12 @@
   "sha256": "24c0341adb319b5dc441e1aba92d1d3718551b5351d93cf50bcbec118fb24c34",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XII"
+  "klapper_chapter": "XII",
+  "companions": [
+   "pb-2026-49",
+   "pb-2026-63"
+  ],
+  "content_sha256": "780d4a2a1027550d1cdf616fee1f0df48ab3690fd641080559c5767c9ac0bfe1"
  },
  "articles": [
   {

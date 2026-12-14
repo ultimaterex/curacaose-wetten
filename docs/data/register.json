@@ -1693,7 +1693,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-beheers-en-beleggingsregelen-cessantiafonds/",
   "ref": "P.B. 2026, no. 63",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-62",
@@ -1837,7 +1837,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-7-eerste-lid-van-de-cessantialandsverordening/",
   "ref": "P.B. 2026, no. 49",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-45",
@@ -2093,7 +2093,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-regeling-hulpverlening-arbeidszorg-curacao/",
   "ref": "P.B. 2026, no. 9",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-17",
@@ -2725,7 +2725,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-verhoging-vakantie-uitkering-2025/",
   "ref": "P.B. 2025, no. 200",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-199",
@@ -3021,7 +3021,7 @@
   "url": "https://gobiernu.cw/nl/laws/regeling-vakantie-en-vrijstelling-van-dienst-werknemers/",
   "ref": "P.B. 2025, no. 163",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-167",
@@ -3501,7 +3501,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-inwerkingtreding-van-de-landsverordening-bevordering-arbeidsparticipatie-jongeren-en-jong-volwassenen/",
   "ref": "P.B. 2025, no. 96",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-96",
@@ -3509,7 +3509,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-bevordering-arbeidsparticipatie-jongeren-en-jong-volwassenen/",
   "ref": "P.B. 2025, no. 96",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-95",
@@ -3669,7 +3669,7 @@
   "url": "https://gobiernu.cw/nl/laws/regeling-moratorium-tewerkstellingsvergunningen-voor-specifieke-beroepen-en-functies/",
   "ref": "P.B. 2025, no. 78",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-75",
@@ -5821,7 +5821,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-ongevallenverzekering-premiepercentage-en-premie-inkomensgrens-2010-tot-en-met-2022/",
   "ref": "P.B. 2024, no. 2",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2024-1",
@@ -5973,7 +5973,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-inkorting-arbeidsvoorwaarden-2020/",
   "ref": "P.B. 2024, no. 141",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2024-41",
@@ -7605,7 +7605,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-inkorting-arbeidsvoorwaarden-2020/",
   "ref": "P.B. 2023, no. 4",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2023-13",
@@ -8493,7 +8493,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-premiepercentage-en-premie-inkomensgrens-ziekteverzekering-2010-tot-en-met-2022/",
   "ref": "P.B. 2022, no. 70",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2022-74",
@@ -9517,7 +9517,7 @@
   "url": "https://gobiernu.cw/nl/laws/ministeriele-beschikking-van-de-29ste-november-2021-ter-uitvoering-van-artikel-8-derde-lid-van-de-landsverordening-inkorting-arbeidsvoorwaarden-2020/",
   "ref": "P.B. 2021, no. 127",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2021-123",
@@ -9781,7 +9781,7 @@
   "url": "https://gobiernu.cw/nl/laws/regeling-moratorium-tewerkstellingsvergunningen-on-en-laaggeschoolde-buitenlandse-arbeidskrachten/",
   "ref": "P.B. 2021, no. 44",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2021-36",
@@ -10901,7 +10901,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-inkorting-arbeidsvoorwaarden-2020/",
   "ref": "P.B. 2020, no. 158",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2020-155",
@@ -12477,7 +12477,7 @@
   "url": "https://gobiernu.cw/nl/laws/regeling-indexering-minimumloon-2020/",
   "ref": "P.B. 2019, no. 84",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2019-82",
@@ -13685,7 +13685,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-permanente-verhoging-minimumloon-2018/",
   "ref": "P.B. 2018, no. 82",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2018-37",
@@ -13709,7 +13709,7 @@
   "url": "https://gobiernu.cw/nl/laws/uitvoering-van-artikel-13-eerste-lid-van-de-landsverordening-minimumlonen/",
   "ref": "P.B. 2018, no. 79",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2018-77",
@@ -14589,7 +14589,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-verhoging-minimumlonen-2017/",
   "ref": "P.B. 2017, no. 100",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2017-101",
@@ -14597,7 +14597,7 @@
   "url": "https://gobiernu.cw/nl/laws/uitvoering-van-artikel-9-zevende-lid-en-13-eerste-lid-van-de-landsverordening-minimumlonen/",
   "ref": "P.B. 2017, no. 101",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2017-96",
@@ -14765,7 +14765,7 @@
   "url": "https://gobiernu.cw/nl/laws/goedkeuring-van-het-op-11-juni-2014-te-geneve-tot-stand-gekomen-protocol-van-2014-bij-het-verdrag-betreffende-de-gedwongen-of-verplichte-arbeid/",
   "ref": "P.B. 2017, no. 63",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2017-64",
@@ -15453,7 +15453,7 @@
   "url": "https://gobiernu.cw/nl/laws/ministeriele-regeling-met-algemene-werking-van-de-29ste-maart-2016-ter-uitvoering-van-artikel-8-eerste-lid-onder-a-van-landsverordening-arbeid-vreemdelingen-en-artikel-11-onderdeel-d-van-het-eila/",
   "ref": "P.B. 2016, no. 15",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2016-79",
@@ -15469,7 +15469,7 @@
   "url": "https://gobiernu.cw/nl/laws/uitvoering-van-artikel-9-zevende-lid-van-de-landsverordening-minimumlonen/",
   "ref": "P.B. 2016, no. 46",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2016-63",
@@ -15925,7 +15925,7 @@
   "url": "https://gobiernu.cw/nl/laws/landbesluit-aanwijzing-van-de-toezichthouder-arbeidsinspectie/",
   "ref": "P.B. 2016, no. 62",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2016-16",
@@ -15997,7 +15997,7 @@
   "url": "https://gobiernu.cw/nl/laws/wijziging-van-het-arbeidsvredebesluit-i/",
   "ref": "P.B. 2016, no. 1",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2016-79",
@@ -16829,7 +16829,7 @@
   "url": "https://gobiernu.cw/nl/laws/uitvoering-van-artikel-2-tweede-derde-en-vijfde-lid-van-de-veiligheidslandverordening-1958/",
   "ref": "P.B. 2015, no. 49",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2015-34",
@@ -16997,7 +16997,7 @@
   "url": "https://gobiernu.cw/nl/laws/uitvoering-van-artikel-6-derde-lid-van-de-landsverordening-ter-bevordering-van-de-werkgelegenheid-voor-jeugdige-werkzoekenden/",
   "ref": "P.B. 2015, no. 6",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2015-82",
@@ -17085,7 +17085,7 @@
   "url": "https://gobiernu.cw/nl/laws/toepassing-van-artikel-13-eerste-lid-van-de-landsverordening-minimumlonen/",
   "ref": "P.B. 2015, no. 85",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2015-83",
@@ -17765,7 +17765,7 @@
   "url": "https://gobiernu.cw/nl/laws/wijziging-van-de-arbeidsregeling-2000/",
   "ref": "P.B. 2014, no. 87",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2014-87",
@@ -17773,7 +17773,7 @@
   "url": "https://gobiernu.cw/nl/laws/wijziging-van-de-advocatenlandsverordening/",
   "ref": "P.B. 2014, no. 87",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2014-87",
@@ -17781,7 +17781,7 @@
   "url": "https://gobiernu.cw/nl/laws/wijziging-van-de-landsverordening-tot-vaststelling-van-aanvullende-bepalingen-voor-de-ambtenaren-van-de-scheepvaartinspectie/",
   "ref": "P.B. 2014, no. 87",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2014-87",
@@ -17789,7 +17789,7 @@
   "url": "https://gobiernu.cw/nl/laws/wijziging-van-de-regeling-ambtenarenrechtspraak/",
   "ref": "P.B. 2014, no. 87",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2014-87",
@@ -17797,7 +17797,7 @@
   "url": "https://gobiernu.cw/nl/laws/wijziging-van-de-landsverordening-tot-inschrijving-van-arbeidskrachten-1945/",
   "ref": "P.B. 2014, no. 87",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2014-110",
@@ -17829,7 +17829,7 @@
   "url": "https://gobiernu.cw/nl/laws/inwerkingtreding-van-de-werkgelegenheid-voor-jeugdige-werkzoekenden/",
   "ref": "P.B. 2014, no. 68",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2014-74",
@@ -17901,7 +17901,7 @@
   "url": "https://gobiernu.cw/nl/laws/regeling-zeearbeid/",
   "ref": "P.B. 2014, no. 46",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2014-52",
@@ -17989,7 +17989,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-koningsdag/",
   "ref": "P.B. 2014, no. 34",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2014-33",
@@ -18245,7 +18245,7 @@
   "url": "https://gobiernu.cw/nl/laws/toepassing-van-artikel-13-eerste-lid-van-de-landsverordening-minimumlonen/",
   "ref": "P.B. 2014, no. 106",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2014-18",
@@ -18285,7 +18285,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-materieel-ambtenarenrecht-bijlage-f-2/",
   "ref": "P.B. 2014, no. 87",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2014-86",
@@ -18301,7 +18301,7 @@
   "url": "https://gobiernu.cw/nl/laws/bekendmakingsverordening-bijlage-i/",
   "ref": "P.B. 2014, no. 87",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2014-28",
@@ -19509,7 +19509,7 @@
   "url": "https://gobiernu.cw/nl/laws/ministeriele-regeling-met-algemene-werking-houdende-de-toepassing-van-artikel-13-eerste-lid-van-de-landsverordening-minimumlonen/",
   "ref": "P.B. 2012, no. 93",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2012-91",
@@ -19629,7 +19629,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-van-de-3de-april-2012-tot-wijziging-van-boek-7a-van-het-burgerlijk-wetboek-van-de-nederlandse-antillen/",
   "ref": "P.B. 2012, no. 24",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2012-22",
@@ -21117,7 +21117,7 @@
   "url": "https://gobiernu.cw/nl/laws/toepassing-van-artikel-13-eerste-lid-van-de-landsverordening-minimumlonen/",
   "ref": "P.B. 2011, no. 76",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2011-2",
@@ -21165,7 +21165,7 @@
   "url": "https://gobiernu.cw/nl/laws/toepassing-van-artikel-13-eerste-lid-van-de-landsverordening-minimumlonen/",
   "ref": "P.B. 2010, no. 4",
   "gt": false,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2010-3",

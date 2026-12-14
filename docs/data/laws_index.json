@@ -555,6 +555,28 @@
   "category": "Staats- en bestuursrecht"
  },
  {
+  "slug": "pb-2016-62",
+  "name": "Aanwijzing toezichthouders Inspectie Arbeid en Veiligheid",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._2016__no._62.pdf",
+  "citation": "P.B. 2016, no. 62",
+  "article_count": 6,
+  "sha256": "276528a03362862d1ac4f6bfcc2fd631e4a3d269b587d83a502bfe61fc892170",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "83001b2ddb4fda4deeb9c18d1f6fa8199909637b72e677d6f845f32603057651"
+ },
+ {
+  "slug": "pb-2015-49",
+  "name": "Aanwijzing toezichthouders Veiligheidslandsverordening 1958",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._20015__no._49.pdf",
+  "citation": "P.B. 2015, no. 49",
+  "article_count": 5,
+  "sha256": "d426b0fde35ab04746bc11536b392dd87c8e7bb13ca564b21b3ae268b9a7c969",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "955bba9474211bed6a4cf6dadcdadec882ed82d4cb81d07df11e2a63c3b1bf4d"
+ },
+ {
   "name": "Aanwijzingsbeschikking Gestichten 1999",
   "official_title": "MINISTERIELE BESCHIKKING met algemene werking van de 6de augustus 1999 houdende aanwijzing van gestichten als bedoeld in de Landsverordening beginselen gevangeniswezen (Aanwijzingsbeschikking Gestichten 1999)",
   "slug": "cvdr143899-1",
@@ -734,7 +756,8 @@
   "sha256": "f0b8af2f475f192f4f583d3235d66fb1d5e929ccc8ed3fc74c6b76a6ad594515",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "c435be390e83ca25274328a3bc1fb93824b0d464bdab621f82ec95236392073d"
  },
  {
   "name": "Arbeidsbesluit hotels, restaurants en casino’s 2000",
@@ -760,7 +783,8 @@
   "sha256": "923b00ef3aa225b8d224d79c6ae6205084125a8a809ece34e0ba75f02b716922",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "fc3cdb57627601cbbca7006a1899c8761f033c4bb0baf7d35153064ded9c09a0"
  },
  {
   "name": "Arbeidsbesluit jeugdige personen",
@@ -801,7 +825,8 @@
   "sha256": "45325061415beff56ead693466bead4bf5f9f17096b82dcd50e7cb9a2ef6b361",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "f46d8ecb3fe97f8433f5c30529f6e59b2344af8d6f8481eb7df5973109498e75"
  },
  {
   "name": "Arbeidsbureaulandsverordening 1946",
@@ -828,10 +853,11 @@
   "subject": "maatschappelijke zorg en welzijn",
   "effective": "2010-10-10",
   "end": "",
-  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "status": "Historische versie. De wijzigingsopdracht voor de artikelen 16 en 17 in P.B. 2011, no. 49, artikel XXXVII sluit niet volledig aan op de registertekst. Controleer de bronnen.",
   "sha256": "6086b80d9a9c108c3a80e12182f2d43ba4c8063f6cd2ed8a3e777e25c9a1e7ea",
   "article_count": 30,
-  "category": "Arbeid"
+  "category": "Arbeid",
+  "related": "pb-2011-49"
  },
  {
   "name": "Arbeidsregeling 2000",
@@ -842,7 +868,8 @@
   "sha256": "cd9091aa7cb700aacbfab4e4027fafad401c2c65174a0f3305a941851f080eed",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "363f4d8375bb302db2f1df6b586ee804d8cf4ab5262edcc2c4d5a697a98c1f5b"
  },
  {
   "name": "Arbeidsregeling 2000",
@@ -890,7 +917,7 @@
    "Datum inwerktreding": "25-08-1946",
    "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
   },
-  "content_sha256": "9a53cbe7fa675aa82c11679f284ff52965b20282cb97c3dd370aa6cc61300b7d",
+  "content_sha256": "3c30fa9bdf207a4d6a753cea4e878b6b49fd4670fafae75e216bb610dad1d557",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XI"
@@ -926,7 +953,7 @@
    "Datum inwerktreding": "09-11-1957",
    "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
   },
-  "content_sha256": "f4b8d5edf7372386bef8736b5b06136c7130ccc001ddb82efcbfa08bd45e7fa9",
+  "content_sha256": "88d684972f643dd2fa78d40294b93f6afd39adcd0076ec23bed039a72ea84c8f",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XI"
@@ -962,7 +989,7 @@
    "Datum inwerktreding": "24-08-1978",
    "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
   },
-  "content_sha256": "4606f9c2fe26e9b289d32b451e6b12b97195fdfebcc956172aeb119a92140224",
+  "content_sha256": "8e79d2d16dbe28caa52ce1b4a4f637e86bdc10e7e3addbd0e4938b8074ba1918",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XI"
@@ -3883,7 +3910,7 @@
    "Datum inwerktreding": "15-05-1946",
    "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
   },
-  "content_sha256": "ce87d4c4e0a6d9e61f5af2fb344dce9d7f38f2ef94035d7f60822d39699a15d0",
+  "content_sha256": "20cc271b574f4d737262c08dfb805d1b8a4f336826c4c270cec25a64e4703723",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XI"
@@ -4902,10 +4929,24 @@
   "subject": "bestuur en recht",
   "effective": "2010-10-10",
   "end": "",
-  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "status": "Historische versie uit 2010. De wijzigingen over gelijke behandeling en zwangerschap uit P.B. 2012, no. 24 ontbreken hier.",
   "sha256": "99b63f76f264a057fd28d70161dc677e333141a203f662420d78e2827944b314",
   "article_count": 292,
-  "category": "Arbeid"
+  "category": "Arbeid",
+  "related": "pb-2012-24"
+ },
+ {
+  "slug": "bw7a-arbeid",
+  "name": "Burgerlijk Wetboek Boek 7A – arbeidsovereenkomst en aanneming van werk",
+  "category": "Arbeid",
+  "citation": "Leesversie · CVDR 2010 + P.B. 2012, no. 24",
+  "source": "https://lokaleregelgeving.overheid.nl/CVDR143989/1",
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/10/24.-Lv.-wijz.-Boek-7A-BW-Lv.-zwangerschapsverlof.pdf",
+  "related": "pb-2012-24",
+  "article_count": 101,
+  "editorial": true,
+  "status": "Onofficiële leesversie van titel 7A. Alleen de wijzigingen uit P.B. 2012, no. 24 zijn verwerkt in de registertekst van 2010. De bron vermeldt artikel 1613c tweemaal. Controleer de toepasselijke versie.",
+  "content_sha256": "4baf0cc2557f411248422334564e65b9d9b6d69324a21ac54af0da19c9dc1df2"
  },
  {
   "name": "Burgerlijk Wetboek Boek 8",
@@ -4988,7 +5029,12 @@
   "sha256": "24c0341adb319b5dc441e1aba92d1d3718551b5351d93cf50bcbec118fb24c34",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XII"
+  "klapper_chapter": "XII",
+  "companions": [
+   "pb-2026-49",
+   "pb-2026-63"
+  ],
+  "content_sha256": "780d4a2a1027550d1cdf616fee1f0df48ab3690fd641080559c5767c9ac0bfe1"
  },
  {
   "name": "Cessantia-landsverordening",
@@ -5270,7 +5316,8 @@
   "article_count": 16,
   "sha256": "251758a2d6bf81225ce2030b8a66d49a4f0f83aa0e383556375a9da2748cacde",
   "category": "Openbare orde en veiligheid",
-  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
+  "labor_related": true
  },
  {
   "name": "Dienstplichtbesluit I",
@@ -5436,7 +5483,8 @@
   "article_count": 15,
   "sha256": "3317af6fdc47e585288703c8414d5d30a8b850a56089d987e34fcf794d2b5ce5",
   "category": "Arbeid",
-  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
+  "content_sha256": "02e625bcfbf7869b5e699932238514ced577b373609c97391343fe564a8788f3"
  },
  {
   "name": "Eilandsbesluit Brandveilig gebruik Curaçao",
@@ -5467,7 +5515,8 @@
   "article_count": 7,
   "sha256": "08b29c392581749f46cf8167631a27c8df96082f59d45786fbda717b1c86ea78",
   "category": "Arbeid",
-  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
+  "content_sha256": "89cd9765d3a6a0a9a58d0161f07898f976c69e1dabf6a0bf5d5151d4ffdc2b36"
  },
  {
   "name": "Eilandsbesluit gebruik volkslied",
@@ -5881,6 +5930,17 @@
   "sha256": "0ca7a2eecde191fc514b4c665b4916330f5fa0f950f42e96f67b9084c4d1233d",
   "article_count": 4,
   "category": "Maatschappelijke zorg en welzijn"
+ },
+ {
+  "slug": "pb-2017-63",
+  "name": "Goedkeuring van het op 11 juni 2014 te Genève tot stand gekomen Protocol van 2014 bij het Verdrag betreffende de gedwongen of verplichte arbeid",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/63._Vedrag_betreffende_de_gedwongen_of_verplichte_arbeid_2.pdf",
+  "citation": "P.B. 2017, no. 63",
+  "article_count": 3,
+  "sha256": "fbfcdb1a16a7ff69eb29bc910a62968e5e657f781e85c5bd898d4333a012dc92",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "815e01de9d21e52b890855c4f9ab705ada52cb970ed3718e476f57e235e36685"
  },
  {
   "name": "Grondbelastingverordening 1908",
@@ -6517,6 +6577,38 @@
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  {
+  "name": "Inwerkingtreding Landsverordening bevordering arbeidsparticipatie jongeren en jong volwassenen",
+  "slug": "pb-2025-96",
+  "citation": "P.B. 2025, no. 96",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-inwerkingtreding-van-de-landsverordening-bevordering-arbeidsparticipatie-jongeren-en-jong-volwassenen/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2025/07/96.-Lb.-inwtr.-Lvo-bev.-arbeidspart.-j-en-jv-1.pdf",
+  "article_count": 4,
+  "register_info": {
+   "Publicatienummer": "P.B. 2025, no. 96",
+   "Categorie": "Landsbesluit",
+   "Ministerie": "FinanciënSociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "08-07-2025",
+   "Datum inwerktreding": "09-07-2025",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
+  },
+  "content_sha256": "fcbd3eda6df09e11e37aa58ea65ed091aa4a15131235ac28380e197c5436be0d",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XI"
+ },
+ {
+  "slug": "pb-2014-68",
+  "name": "Inwerkingtreding van de Landsverordening ter bevordering van de werkgelegenheid voor jeugdige werkzoekenden",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B_2014__no._68.pdf",
+  "citation": "P.B. 2014, no. 68",
+  "article_count": 3,
+  "sha256": "2bdd8439f1aa25d9555e85d9a611b2d63b38b110e4ffd45a749ac679bc29d3bf",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "9b8495d675cc85be6784639c115f0191077d41c16de73dbd0c4fa8ec9ab2e79b"
+ },
+ {
   "name": "Kaasbesluit 1932",
   "official_title": "BESLUIT van den 28sten Juni 1932, ter uitvoering van de artt. 8 en 9 van de verordening van den 7den Augustus 1917 (P.B. 1917 No. 58) voorzoover kaas betreft.",
   "slug": "cvdr144349-1",
@@ -6741,7 +6833,7 @@
    "Datum inwerktreding": "08-04-1997",
    "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK XI Arbeid)"
   },
-  "content_sha256": "89817b059122140e15e1a34e4715153ba3b0061eb3085f705d0827083d8ca153",
+  "content_sha256": "1bd766dc9dc7e52c1974410248c10847ac6a00b2d37b7b70830c134a4dd47294",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XI"
@@ -7413,6 +7505,31 @@
   "sha256": "ccbff48dd92282a2f52675dc24ffb003fa1dba7d114f4e1a3874c32c064f4f71",
   "article_count": 13,
   "category": "Arbeid"
+ },
+ {
+  "name": "Landsbesluit Beheers- en Beleggingsregelen Cessantiafonds",
+  "slug": "pb-2026-63",
+  "citation": "P.B. 2026, no. 63 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-beheers-en-beleggingsregelen-cessantiafonds/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/03/63-GT.-Lb-Beheers-en-Beleggingsregelen-Cessantiafonds.pdf",
+  "article_count": 14,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 63 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "07-08-2025",
+   "Datum inwerktreding": "05-12-1983",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XII Maatschappelijke zorg; verzekeringswezen)"
+  },
+  "content_sha256": "ea0c5b8f8baf7de6f1b5b248a56989e26e7e26fb02a9555d3e321ed4c44488b8",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "companions": [
+   "pb-2022-65",
+   "pb-2026-49"
+  ],
+  "klapper_chapter": "XII"
  },
  {
   "name": "Landsbesluit bemanningssamenstelling zeeschepen",
@@ -9516,7 +9633,8 @@
   "article_count": 3,
   "sha256": "805db953910fba48bf0c92af1bf6583e6a3f43882c7b9197882287b1ac50c9b2",
   "category": "Maatschappelijke zorg en welzijn",
-  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
+  "labor_related": true
  },
  {
   "name": "LANDSBESLUIT HOUDENDE ALGEMENE MAATREGELEN van de 21ste februari 1963 ter uitvoering van artikel 8 van de Verordening van de 7de augustus 1917 (P.B. 1917, no. 58)",
@@ -9793,7 +9911,8 @@
   "sha256": "5ce26ae6ae2b39059dea115baaf3190e58d341b14d79c1d9de4b66a7008fa0c6",
   "category": "Maatschappelijke zorg en welzijn",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XII"
+  "klapper_chapter": "XII",
+  "labor_related": true
  },
  {
   "name": "Landsbesluit houdende algemene maatregelen van de 23ste oktober 1975 houdende voorschriften met betrekking tot het van toepassing verklaren van de artikelen 16 tot en met 19 van hoofdstuk III van de Regeling Vakantie en Vrijstelling van Dienst Werknemers (P.B. 1971, no. 85) op werknemers met gedeeltelijke dag-, week- of jaartaken in dienst van de Nederlandse Antillen",
@@ -9804,7 +9923,8 @@
   "sha256": "d3f5d6f93dc5b90b02e378fe02264f0df01043e3cae2041e2896acaf1948df3b",
   "category": "Personeel en organisatie",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XIX"
+  "klapper_chapter": "XIX",
+  "labor_related": true
  },
  {
   "name": "LANDSBESLUIT HOUDENDE ALGEMENE MAATREGELEN van de 23ste oktober 1985 ter uitvoering van artikel 14, tweede lid, van de IJklandsverordening 1956 (P.B. 1956, no. 38)",
@@ -10374,7 +10494,8 @@
   "sha256": "5fc96f10c0881a9d97111b4d7c2127a8a0ddc59ff7daf7af49ed9ba595e998c5",
   "category": "Maatschappelijke zorg en welzijn",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XII"
+  "klapper_chapter": "XII",
+  "labor_related": true
  },
  {
   "name": "LANDSBESLUIT HOUDENDE ALGEMENE MAATREGELEN van de 29ste mei 1987 ter uitvoering van artikel 14, tweede lid, van de IJklandsverordening 1965 (P.B. 1956, no. 38)",
@@ -10516,7 +10637,8 @@
   "sha256": "12b58272efb4fbf4969456ccfedcf836f6d73ac30f2930806cbe630c1229d6ab",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "2817ae622dcd3f50d5a390d96f5a0cbc8622afed16f690c1c1d84edf84d09a09"
  },
  {
   "name": "LANDSBESLUIT HOUDENDE ALGEMENE MAATREGELEN van de 30ste juli 1969 ter uitvoering van artikel 6 van de Landsverordening Winkelsluiting (P.B. 1969, no. 58)",
@@ -10602,7 +10724,8 @@
   "sha256": "e4baf2f115ca8c8b08481de66891986f0c06e250bab019a91cc1323cb1d5d3f1",
   "category": "Maatschappelijke zorg en welzijn",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XII"
+  "klapper_chapter": "XII",
+  "labor_related": true
  },
  {
   "name": "LANDSBESLUIT HOUDENDE ALGEMENE MAATREGELEN van de 3de oktober 1957 houdende de toekenning van de bevoegdheid aan de Ministers, hoofden van departementen van algemeen bestuur of aan door deze aan te wijzen personen, tot indienstneming van personeel op arbeidsovereenkomst en tot opzegging en beëindiging van de dienstbetrekking van dit personeel",
@@ -11263,6 +11386,17 @@
   "category": "Maatschappelijke zorg en welzijn"
  },
  {
+  "slug": "pb-2014-34",
+  "name": "Landsbesluit Koningsdag",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B_2014__no._34.pdf",
+  "citation": "P.B. 2014, no. 34",
+  "article_count": 4,
+  "sha256": "865b5335e02e6d186bd60b8313e9a995110a01bb58218d9daccdb9aef30d535a",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "6ef25af12c9f456a35320c8c041595ea1e920fb534f7eb760d746862bc513c5e"
+ },
+ {
   "name": "Landsbesluit kosteloze rechtskundige bijstand",
   "official_title": "Landsbesluit houdende algemene maatregelen van de 24ste december 1959 (P.B. 1959, no. 198) tot regeling van de kosteloze rechtskundige bijstand",
   "slug": "cvdr144321-1",
@@ -11587,7 +11721,8 @@
   "sha256": "5a45393de7f381bbabe1ed8616c2f08d6d34157f9d01bdb7d27e85d51ef46a3e",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "79d5d7d1efe72e3a1870373cd643c5b0cf4886a6d0c939489a3a488a01ad48bc"
  },
  {
   "name": "Landsbesluit monstering schepelingen",
@@ -11717,6 +11852,27 @@
   "category": "Maatschappelijke zorg en welzijn"
  },
  {
+  "name": "Landsbesluit ongevallenverzekering premiepercentage en premie-inkomensgrens 2010 tot en met 2022",
+  "slug": "pb-2024-2",
+  "citation": "P.B. 2024, no. 2",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-ongevallenverzekering-premiepercentage-en-premie-inkomensgrens-2010-tot-en-met-2022/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2024/01/2.-Lb.-ongevallenverzekering-premiepercentage-en-premie-inkomensgrens.pdf",
+  "article_count": 17,
+  "register_info": {
+   "Publicatienummer": "P.B. 2024, no. 2",
+   "Categorie": "Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "05-01-2024",
+   "Datum inwerktreding": "16-01-2024",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XII Maatschappelijke zorg; verzekeringswezen)"
+  },
+  "content_sha256": "34743c6de31ec68e958e2ce16f18af7cb8cf664661a6149784b551e72717317e",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XII"
+ },
+ {
   "name": "Landsbesluit op het ter beschikking stellen arbeidskrachten",
   "slug": "pb-2022-93",
   "citation": "P.B. 2022, no. 93 (GT)",
@@ -11725,7 +11881,8 @@
   "sha256": "86a308147910f2a94abe361c406d21cb16a29f5291f2f3c26ca71a1f02ce4fb1",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "85c1eab4e41b4cdff3239fcbfac2cd8b6cd6e44353731674f87f559e5afed487"
  },
  {
   "name": "Landsbesluit op het ter beschikking stellen arbeidskrachten",
@@ -12293,6 +12450,28 @@
   "category": "Personeel en organisatie"
  },
  {
+  "name": "Landsbesluit permanente verhoging minimumloon 2018",
+  "slug": "pb-2018-82",
+  "citation": "P.B. 2018, no. 82",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-permanente-verhoging-minimumloon-2018/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._2018__no._82.pdf",
+  "article_count": 4,
+  "register_info": {
+   "Publicatienummer": "P.B. 2018, no. 82",
+   "Categorie": "Landsbesluit, houdende algemene maatregelen",
+   "Onderwerp(en)": "Minimumlonen",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "28-12-2018",
+   "Datum inwerktreding": "01-01-2019",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
+  },
+  "content_sha256": "f90610dab8d67f88fcc362e3fd90836acbcca944492c6d0a473c1fa190dda30b",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XI"
+ },
+ {
   "name": "Landsbesluit postzendingen",
   "official_title": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN, van de 27ste december 2004 ter regeling van het gewicht en de afmetingen van postzendingen en tot vaststelling van de bedragen ter limitering van de aansprakelijkheid, bedoeld in de artikelen 2, tweede lid, onder a, en 7, vierde lid, van de Postlandsverordening 1998 (P.B. 1997, no. 319)",
   "slug": "cvdr144494-1",
@@ -12327,6 +12506,27 @@
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Ruimtelijke ordening, verkeer en vervoer",
   "klapper_chapter": "IX"
+ },
+ {
+  "name": "Landsbesluit premiepercentage en premie-inkomensgrens ziekteverzekering  2010 tot en met 2022",
+  "slug": "pb-2022-70",
+  "citation": "P.B. 2022, no. 70",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-premiepercentage-en-premie-inkomensgrens-ziekteverzekering-2010-tot-en-met-2022/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2022/07/70.-Lb-premiepercentage-en-inkomensgrens-ZV-2011-2022.pdf",
+  "article_count": 33,
+  "register_info": {
+   "Publicatienummer": "P.B. 2022, no. 70",
+   "Categorie": "Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "17-05-2022",
+   "Datum inwerktreding": "28-07-2022",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XII Maatschappelijke zorg; verzekeringswezen)"
+  },
+  "content_sha256": "1bba6c85555894a6553fd0afd071b39da70a14b1c8e6c3267e65cc57378cb12c",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XII"
  },
  {
   "name": "Landsbesluit productie en uitvoer producten op basis van melk",
@@ -12506,6 +12706,27 @@
   "sha256": "f77a284f0a2d62e50d7f9019750fa441b4b5189bca9da11034b547f5fa2af93c",
   "article_count": 17,
   "category": "Algemeen"
+ },
+ {
+  "name": "Landsbesluit Regeling Hulpverlening Arbeidszorg Curaçao",
+  "slug": "pb-2026-9",
+  "citation": "P.B. 2026, no. 9 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-regeling-hulpverlening-arbeidszorg-curacao/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/01/9-GT.-Regeling-Hulpverlening-Arbeidszorg-Curacao.pdf",
+  "article_count": 51,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 9 (Geconsolideerde Tekst)",
+   "Categorie": "Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "21-10-2025",
+   "Datum inwerktreding": "20-01-1971",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK XII Maatschappelijke zorg; verzekeringswezen)"
+  },
+  "content_sha256": "ce3e3e8c005ef3d9be6d00d437453d9d5fecbb1f1705f2a35a5e184347f719e1",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XII"
  },
  {
   "name": "Landsbesluit regels betaling pensioenen overheidsdienaren",
@@ -15081,6 +15302,17 @@
   "category": "Personeel en organisatie"
  },
  {
+  "slug": "pb-2017-100",
+  "name": "Landsbesluit verhoging minimumlonen 2017",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._2017__no._100.pdf",
+  "citation": "P.B. 2017, no. 100",
+  "article_count": 6,
+  "sha256": "8a8663bb591bc94dc5789d2bc391e89366f5ff763f50cc15a3359f786584be84",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "dbc75b5800f0e3eec6b6f8f013c357d8c10f910f2f774c37694b788f0d14c1e6"
+ },
+ {
   "name": "Landsbesluit verklaring derdenbeslag",
   "official_title": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN, van 3de november 2005 ter uitvoering van artikel 475, tweede lid, en artikel 476b, eerste lid, van het Wetboek van Burgerlijke Rechtsvordering.",
   "slug": "cvdr143954-1",
@@ -15453,7 +15685,8 @@
   "content_sha256": "dfebf70922a1f78b3b710a0fd07a7284200220e2939fd9ba713c6ae55e0ef400",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Personeel en organisatie",
-  "klapper_chapter": "XIX"
+  "klapper_chapter": "XIX",
+  "labor_related": true
  },
  {
   "name": "Landsbesluit, houdende algemene maatregelen t.u.v. art. 17, lid 4, Landsverordening Casinowezen Curaçao",
@@ -15939,7 +16172,8 @@
   "sha256": "04868f3e6a49d18f670ffb207c55a0a0620d7f02867a91ab31a980981fb99da2",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "f5807d204ef8e676f05de4f0c87b58df590c9d774da36a2a47e61a2248a269b2"
  },
  {
   "name": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN, van de 13de maart 1990, ter uitvoering van artikel 6 van de Landsverordening beëindiging arbeidsovereenkomsten (P.B. 1972, no. 111)",
@@ -17177,7 +17411,8 @@
   "sha256": "a73f4f995eada457542f9534743f2f421491acdb17f368b136fc1d324737aef9",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "c5b0783c753b4ef82377d49319c76e9ac63983ea9cd1f7456fec37bee3dd2d11"
  },
  {
   "name": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN, van de 6de augustus 1993 houdende toepassing van artikel 8, tweede lid, van de Landsverordening minimumlonen (P.B. 1972, no. 110).",
@@ -17248,7 +17483,8 @@
   "sha256": "bdc1dd87c75ad6b871a0abee18520a6f5a4d9377b0713cc5205c07fa368f9055",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "47eb6a505599799f8ac6ab2b11b049898a4c8025101c52dd5ff5063946190adb"
  },
  {
   "name": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN, van de 7de augustus 2000, houdende toepassing van artikel 7, derde lid, van de Landsverordening minimumlonen (P.B. 1972, no. 110)",
@@ -17732,8 +17968,9 @@
   "article_count": 26,
   "sha256": "6ceae1fb97c7eb7b7053bdfb08b4675059b918b226b07b61e8a051137472a2b7",
   "category": "Arbeid",
-  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding. De bron vermeldt artikel 22 tweemaal.",
+  "klapper_chapter": "XI",
+  "content_sha256": "2e3c2cc856d2ffc288306e0fb5dfde8c9fd9c83c08d6c8466efc02505fef7bf6"
  },
  {
   "name": "Landsverordening arbeid vreemdelingen",
@@ -17743,10 +17980,11 @@
   "article_count": 26,
   "sha256": "9fc66021607cd6a71e4ac8aa95ef81bfc28a550284a2cd4a6ef572f1752226f6",
   "category": "Arbeid",
-  "status": "Ingetrokken volgens de Klapper, hoofdstuk XI. Zie P.B. 2025, no. 105.",
+  "status": "Ingetrokken volgens de Klapper, hoofdstuk XI. Zie P.B. 2025, no. 105. De bron vermeldt artikel 22 tweemaal.",
   "related": "pb-2025-105",
   "evidence": "https://gobiernu.cw/wp-content/uploads/2026/04/Klapper-P.B.-Hoofdstuk.-XI.-ARBEID-1-Update-tot-en-met-P.B.-2026-no.-98-GT.pdf",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "99ae858c5a3679812be785e38ed10d544b40740973c2a28ada202c2b6d925265"
  },
  {
   "name": "landsverordening arbeid vreemdelingen",
@@ -18011,7 +18249,9 @@
   "article_count": 14,
   "sha256": "355e3e920ad55343a4136f8d8fe5a7a9efb1b8c0f31717cbe04816ae748d304a",
   "category": "Arbeid",
-  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
+  "status": "Zie P.B. 2025, no. 96, artikel 1, voor de ingangsdatum, terugwerkende kracht en uitzonderingen.",
+  "related": "pb-2025-96",
+  "content_sha256": "d011fc84c4eed995ef973feafd10832d6f07264134894a80f340eb744ebc09ec"
  },
  {
   "name": "Landsverordening bevriezing indexering",
@@ -18036,8 +18276,9 @@
   "article_count": 16,
   "sha256": "29f20dbe5dbb0c18f8cbef1830925614eb42f96e6056ab307c4088adfd8fe250",
   "category": "Arbeid",
-  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "status": "De bron vermeldt artikel 11 tweemaal. Beide vermeldingen zijn behouden. Controleer de PDF.",
+  "klapper_chapter": "XI",
+  "content_sha256": "56e3c1b3bb83cad48189ef0ad9779bf30d33ed08094f15d2b7d61a610ef90608"
  },
  {
   "name": "Landsverordening beëindiging arbeidsovereenkomsten",
@@ -18053,6 +18294,21 @@
   "sha256": "de98f9857d008c4303c87e48de6c24e010115d99f74b4c1650fa09e933507190",
   "article_count": 15,
   "category": "Arbeid"
+ },
+ {
+  "slug": "pb-2024-141",
+  "name": "Landsverordening beëindiging inkorting arbeidsvoorwaarden",
+  "source": "https://gobiernu.cw/wp-content/uploads/2020/12/141.-Lv-beeindiging-inkorting-arbeidsvoorwaarden.pdf",
+  "citation": "P.B. 2024, no. 141",
+  "article_count": 4,
+  "sha256": "1ebf38f29d1d1365658f22cd6201432b06df4e50152a801ed4bf395e560657ba",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "companions": [
+   "pb-2020-158",
+   "pb-2023-4"
+  ],
+  "content_sha256": "c2d89ae664afc1319e5712bfd04f8ff9935cfd70a93db7b1010d8f86f7830cc0"
  },
  {
   "name": "Landsverordening buitengaatse hazardspelen",
@@ -18155,7 +18411,8 @@
   "sha256": "ab17daf1378eb781ef895753b280d503fc690e0a5e4867d7012a3d48f2b3940e",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "aff2e4c7df96172e31120df03dfe12c4bbdc0ce858b49456d7b2e3cea938a2af"
  },
  {
   "name": "Landsverordening collectieve arbeidsovereenkomst",
@@ -18648,6 +18905,21 @@
   "category": "Financiën en economie"
  },
  {
+  "slug": "pb-2020-158",
+  "name": "Landsverordening inkorting arbeidsvoorwaarden 2020",
+  "source": "https://gobiernu.cw/wp-content/uploads/2020/12/158.-Lv.-inkorting-arbeidsvoorwaarden-2020.pdf",
+  "citation": "P.B. 2020, no. 158",
+  "article_count": 12,
+  "sha256": "62a558c879f2998b0ca7dbabbd867a8841b09796b55e876413e80d4d9c0015f5",
+  "category": "Arbeid",
+  "status": "Oorspronkelijke publicatie. Zie P.B. 2023, no. 4 en P.B. 2024, no. 141 voor vervallen bepalingen.",
+  "companions": [
+   "pb-2023-4",
+   "pb-2024-141"
+  ],
+  "content_sha256": "5bbe891136de0e3e4bdf56ee97071f8c7acee78c52232ddb754494a9b68fb928"
+ },
+ {
   "name": "Landsverordening Inspectie voor de Volksgezondheid",
   "official_title": "LANDSVERORDENING van de 18de december 2002, houdende regels inzake de inspectie voor de volksgezondheid",
   "slug": "cvdr143935-1",
@@ -18939,7 +19211,8 @@
   "sha256": "24133617e0d7cbb39ffee80efa8b283f81db45a6f5049a9e6a3f845d22f7e20f",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "8fae3542ca71d498af5ffefc8b8750060f2e15b73c580ba4715584b02e6a5d31"
  },
  {
   "name": "Landsverordening minimumlonen",
@@ -19320,7 +19593,8 @@
   "sha256": "3eb4a4987bce9ad0425fb838943570e650c92f473fc4f28b0120cd13baf4e335",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "e81391650c84b5b052098f7b3ec3ec662cce259485259cf457e5e5f03bba0470"
  },
  {
   "name": "Landsverordening op het ter beschikking stellen van arbeidskrachten",
@@ -19602,7 +19876,7 @@
    "Datum inwerktreding": "15-08-1996",
    "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
   },
-  "content_sha256": "041d2eadc58fe48590c55e879fe0e9b302ff839866a8d56379a75bfd5863ae55",
+  "content_sha256": "2d1bc5ff1d8bc13720a93fe76f5612207421307cc34786bf449b54af7c30041b",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XI"
@@ -19827,7 +20101,8 @@
   "sha256": "a31cdcf756a43ec4c4c26522383319ca184a01b4fa7f0e19315b124ecf783909",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XIII"
+  "klapper_chapter": "XIII",
+  "content_sha256": "85bdad76b04ec4d0a296a53984037de1bca6814a2a2f323beed8306b0297d048"
  },
  {
   "name": "Landsverordening spaarvermogensheffing",
@@ -19915,7 +20190,8 @@
   "status": "Ingetrokken volgens de Klapper, hoofdstuk XI. Zie P.B. 2025, no. 95.",
   "related": "pb-2025-95",
   "evidence": "https://gobiernu.cw/wp-content/uploads/2026/04/Klapper-P.B.-Hoofdstuk.-XI.-ARBEID-1-Update-tot-en-met-P.B.-2026-no.-98-GT.pdf",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "d09733b83dea213fdf76d7eb7f8eeaf2a4bd282381abbdfdfacd922deba64be7"
  },
  {
   "name": "Landsverordening ter bevordering van de werkgelegenheid voor jeugdige werzoekenden",
@@ -20148,7 +20424,7 @@
    "Datum inwerktreding": "15-04-1946",
    "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
   },
-  "content_sha256": "a8e5d3dd0a85c8178b8c04e827fdcd930377a3e780ebcd7edef80255e7d90fc7",
+  "content_sha256": "3e8ed7f11070f4d3aab52705b9d9ccb9313a324693db1b49530cef9145413b68",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XI"
@@ -20167,6 +20443,17 @@
   "sha256": "6a684ea427d2b949999bd33d1760ead83786601f87986d922ee7f2d87edd3788",
   "article_count": 5,
   "category": "Financiën en economie"
+ },
+ {
+  "slug": "pb-2014-87",
+  "name": "Landsverordening troonopvolging",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B_2014__no._87-8.pdf",
+  "citation": "P.B. 2014, no. 87",
+  "article_count": 12,
+  "sha256": "8fd9ca79921a55edc3d49014c12f143b2aedd79277ec7294ca17c08239a8c67b",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "c70c9298f39dc9bd6d0fb7ff18e7abdf5638dc6298d12a7874b4d0e01002a0e1"
  },
  {
   "name": "Landsverordening tuchtrechtspraak in de zeevaart",
@@ -21998,6 +22285,27 @@
   "category": "Personeel en organisatie"
  },
  {
+  "name": "Landsverordening verhoging vakantie-uitkering 2025",
+  "slug": "pb-2025-200",
+  "citation": "P.B. 2025, no. 200",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-verhoging-vakantie-uitkering-2025/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2025/12/200.-Landsverordening-verhoging-vakantie-uitkering-2025.pdf",
+  "article_count": 5,
+  "register_info": {
+   "Publicatienummer": "P.B. 2025, no. 200",
+   "Categorie": "Landsverordening",
+   "Ministerie": "Bestuur, Planning & Dienstverlening",
+   "Datum ondertekening": "09-12-2025",
+   "Datum inwerktreding": "11-12-2025",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XIX Personeel)"
+  },
+  "content_sha256": "0d7dfc71cd471614ec778ab42e08dfe9853a34c1feb88e69512747782edcc971",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XIX"
+ },
+ {
   "name": "Landsverordening vernieuwing hypothecaire inschrijvingen",
   "official_title": "LANDSVERORDENING van de 16de maart 1967 tot vernieuwing van hypothecaire inschrijvingen en van overschrijvingen van processen-verbaal van beslag",
   "slug": "cvdr144863-1",
@@ -22132,7 +22440,8 @@
   "sha256": "06a39f6d6b19f61a803ba8a2868deb00c7d3e522cfe50bc96bc1b88266483a71",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "b00c30eae6fb252f4672f1c06048f747d75c59791f980bd17e22a86077637443"
  },
  {
   "name": "Landsverordening Winkelsluiting",
@@ -22209,7 +22518,8 @@
   "content_sha256": "bf882eae9b00c9d4e35928424d76e0b0ff316bea1e3220472ac3d4cd91ca89e3",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Maatschappelijke zorg en welzijn",
-  "klapper_chapter": "XII"
+  "klapper_chapter": "XII",
+  "labor_related": true
  },
  {
   "name": "Landsverordening zorginstellingen",
@@ -23939,7 +24249,8 @@
   "sha256": "0b55b82c3a36ab40b1a68bc21b9a2399a6714c94f2035fd2a2a3156e6b7c7fd7",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "80cde144c30a78ca8bb8dd192106c255c44e09dc646d80354fff7a038fe82023"
  },
  {
   "name": "Ministeriële beschikking met algemene werking van de 29ste december 1998 ter uitvoering van artikel 24, eerste lid, van de Landsverordening voortgezet onderwijs (P.B. 1979, no. 29)",
@@ -25231,6 +25542,27 @@
   "category": "Maatschappelijke zorg en welzijn"
  },
  {
+  "name": "MINISTERIËLE BESCHIKKING van de 29ste november 2021 ter uitvoering van artikel 8, derde lid, van de Landsverordening inkorting arbeidsvoorwaarden 2020",
+  "slug": "pb-2021-127",
+  "citation": "P.B. 2021, no. 127",
+  "source": "https://gobiernu.cw/nl/laws/ministeriele-beschikking-van-de-29ste-november-2021-ter-uitvoering-van-artikel-8-derde-lid-van-de-landsverordening-inkorting-arbeidsvoorwaarden-2020/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2021/11/127.-MR-tuv-art.-8-lid-3-Lv.-inkorting-arbeidsvwd-2020.pdf",
+  "article_count": 6,
+  "register_info": {
+   "Publicatienummer": "P.B. 2021, no. 127",
+   "Categorie": "Ministeriële Beschikking",
+   "Ministerie": "Algemene Zaken en Minister President",
+   "Datum ondertekening": "29-11-2021",
+   "Datum inwerktreding": "Nog niet bekend",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XIX Personeel)"
+  },
+  "content_sha256": "bda205ef72a016623541fe5dce071a9b12cf8e258373e62ef4871a3938fd0623",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XIX"
+ },
+ {
   "name": "MINISTERIËLE BESCHIKKING van de 2de november 1982 ter uitvoering van artikel 10 van het Curaçaosch Luchtvaartbesluit 1935 (P.B. 1935, no. 96)",
   "official_title": "MINISTERIËLE BESCHIKKING van de 2de november 1982 ter uitvoering van artikel 10 van het Curaçaosch Luchtvaartbesluit 1935 (P.B. 1935, no. 96)",
   "slug": "cvdr144700-1",
@@ -25591,7 +25923,8 @@
   "article_count": 3,
   "sha256": "d90b3ca307c61ea9d009c0ac7104b43a625e00241b94217d3b51b081e7e90f1e",
   "category": "Arbeid",
-  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
+  "content_sha256": "a0a124a3b5ebf49d5c5d4955e2f16429b3ccab98a7220ff159bb46b3fd610574"
  },
  {
   "slug": "pb-2022-134",
@@ -25601,7 +25934,8 @@
   "article_count": 3,
   "sha256": "7185bab45f0beaf27e9f69516d0ba7958ceda9c95bc1256bab68cffaa8c79a38",
   "category": "Arbeid",
-  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
+  "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
+  "content_sha256": "7335ad33922b4cdc462009f8f4a35e5db0e05f782421562c97358280f04b1225"
  },
  {
   "name": "Ministeriële regeling van de 29ste november 2000, ter uitvoering van artikel 9a, vierde lid, van de Gezondheidslandsverordening 1952",
@@ -25623,6 +25957,17 @@
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Maatschappelijke zorg en welzijn",
   "klapper_chapter": "X"
+ },
+ {
+  "slug": "pb-2012-93",
+  "name": "MINISTERIËLE REGELING, MET ALGEMENE WERKING, houdende de toepassing van artikel 13, eerste lid, van de Landsverordening minimumlonen · 2012",
+  "source": "https://gobiernu.cw/wp-content/uploads/2026/10/93.-MRmaw-art-13-eerste-lid-Lvo.-Minimumlonen.pdf",
+  "citation": "P.B. 2012, no. 93",
+  "article_count": 3,
+  "sha256": "1ed9da5ffd0a137597e9c5b0dee544206dd922dca72194d72363e597a1b05821",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "a9d7e6cbda324da443b204d6a1e7071855774201d52e411eaa8fb454f534c8d6"
  },
  {
   "name": "MINISTERIËLE-BESCHIKKING met algemene werking van de 27ste maart 2003 ter uit-voering van artikel 2, tweede lid, van de Landsverordening aanmeldingsplicht van grens-overschrijdende geldtransporten (P.B. 2002, no. 74)",
@@ -25800,6 +26145,27 @@
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Onderwijs en erediensten",
   "klapper_chapter": "XIII"
+ },
+ {
+  "name": "Moratorium tewerkstellingsvergunningen voor laag- en ongeschoolde beroepen",
+  "slug": "pb-2016-15",
+  "citation": "P.B. 2016, no. 15",
+  "source": "https://gobiernu.cw/nl/laws/ministeriele-regeling-met-algemene-werking-van-de-29ste-maart-2016-ter-uitvoering-van-artikel-8-eerste-lid-onder-a-van-landsverordening-arbeid-vreemdelingen-en-artikel-11-onderdeel-d-van-het-eila/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2021/04/15.-Moratorium-arbeid-vreemdelingen-laag-en-ongeschoolde-beroepen.pdf",
+  "article_count": 4,
+  "register_info": {
+   "Publicatienummer": "P.B. 2016, no. 15",
+   "Categorie": "Ministeriële regeling met algemene werking",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "29-03-2016",
+   "Datum inwerktreding": "01-05-2016"
+  },
+  "content_sha256": "cd2317fb17192080ac63d08c3d261d21e64879bc3687e1c3c17607b62a8c4d9d",
+  "status": "Ingetrokken volgens de Klapper. Zie P.B. 2021, no. 44.",
+  "category": "Arbeid",
+  "related": "pb-2021-44",
+  "evidence": "https://gobiernu.cw/wp-content/uploads/2026/04/Klapper-A.B.-Hoofdstuk-XI-Arbeid-Update-tot-en-met-P.B.-2026-no.-61-GT.pdf"
  },
  {
   "name": "Motorrijtuig- en motorbootbelastingverordening 1928",
@@ -27044,6 +27410,27 @@
   "category": "Volkshuisvesting en woningbouw"
  },
  {
+  "name": "Regeling indexering minimumloon 2020",
+  "slug": "pb-2019-84",
+  "citation": "P.B. 2019, no. 84",
+  "source": "https://gobiernu.cw/nl/laws/regeling-indexering-minimumloon-2020/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2019/12/84.-Regeling-indexering-minimumloon-2020.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2019, no. 84",
+   "Categorie": "Ministeriële regeling met algemene werking",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "19-12-2019",
+   "Datum inwerktreding": "01-01-2020",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
+  },
+  "content_sha256": "317f64972a9e9e606c0155efbad22d3918d9fb5fcbc5dd5e92acdd7cfd5db9b3",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XI"
+ },
+ {
   "slug": "pb-2024-160",
   "name": "Regeling indexering minimumloon 2025",
   "source": "https://gobiernu.cw/wp-content/uploads/2024/12/160.-Regeling-indexering-minimumloon-2025-2.pdf",
@@ -27052,7 +27439,8 @@
   "sha256": "6776a9f730018c402f83444c3876d6eac0ff7bde3d44f946192b5ecf190129bb",
   "category": "Arbeid",
   "status": "Regeling voor 2025. Zie ook de indexering voor 2026.",
-  "related": "pb-2025-236"
+  "related": "pb-2025-236",
+  "content_sha256": "102ab7e966de0b4a31f7ba47699afecdad08f6c6aecdff350feff2255f01f370"
  },
  {
   "slug": "pb-2025-236",
@@ -27064,7 +27452,8 @@
   "category": "Arbeid",
   "status": "Inwerkingtreding op 1 januari 2026 volgens artikel 2. Controleer latere wijzigingen.",
   "effective": "2026-01-01",
-  "related": "pb-2022-135"
+  "related": "pb-2022-135",
+  "content_sha256": "2ee428b9508441fee948acca095a8a6a1a2a9d7f82e8aaafb077422f1145a5d2"
  },
  {
   "name": "Regeling kinder- en kostwinnerstoelagen landsdienaren ten kabinette van de Gevolmachtigde Minister van de Nederlandse Antillen in Nederland",
@@ -27142,6 +27531,48 @@
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Ruimtelijke ordening, verkeer en vervoer",
   "klapper_chapter": "IX"
+ },
+ {
+  "name": "Regeling moratorium tewerkstellingsvergunningen on- en laaggeschoolde buitenlandse arbeidskrachten",
+  "slug": "pb-2021-44",
+  "citation": "P.B. 2021, no. 44",
+  "source": "https://gobiernu.cw/nl/laws/regeling-moratorium-tewerkstellingsvergunningen-on-en-laaggeschoolde-buitenlandse-arbeidskrachten/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2021/04/44.-MRMAW-Regeling-moratorium-tewerkstellingsvergunningen-on-en-laaggeschoolde-buitenlandse-arbeidskrachten.pdf",
+  "article_count": 5,
+  "register_info": {
+   "Publicatienummer": "P.B. 2021, no. 44",
+   "Categorie": "Ministeriële regeling met algemene werking",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "07-04-2021",
+   "Datum inwerktreding": "27-04-2021"
+  },
+  "content_sha256": "29a6a2ac2d9a9435793f3d3b00494963b660046e6406f8ba6c754424f1b26631",
+  "status": "Ingetrokken volgens de Klapper. Zie P.B. 2025, no. 78.",
+  "category": "Arbeid",
+  "related": "pb-2025-78",
+  "evidence": "https://gobiernu.cw/wp-content/uploads/2026/04/Klapper-A.B.-Hoofdstuk-XI-Arbeid-Update-tot-en-met-P.B.-2026-no.-61-GT.pdf"
+ },
+ {
+  "name": "Regeling moratorium tewerkstellingsvergunningen voor specifieke beroepen en functies",
+  "slug": "pb-2025-78",
+  "citation": "P.B. 2025, no. 78",
+  "source": "https://gobiernu.cw/nl/laws/regeling-moratorium-tewerkstellingsvergunningen-voor-specifieke-beroepen-en-functies/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2025/06/78.-Reg.moratorium-tewerkst.vergun.-specif.beroepen-en-functies-2.pdf",
+  "article_count": 6,
+  "register_info": {
+   "Publicatienummer": "P.B. 2025, no. 78",
+   "Categorie": "Ministeriële regeling met algemene werking",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "19-06-2025",
+   "Datum inwerktreding": "20-06-2025",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK XI Arbeid)"
+  },
+  "content_sha256": "373aacb7a1c8ad350d5f5eb9bbff4d0b4f4beba5f02d07feeca11b627b181549",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XI"
  },
  {
   "name": "Regeling muntstelsel Nederlandse Antillen 1989",
@@ -27268,7 +27699,8 @@
   "content_sha256": "f9d53bc2f83b5d4572b4d189b1be4fd7bbb467b576e92aaeff9aeed922e9c06d",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Personeel en organisatie",
-  "klapper_chapter": "XIX"
+  "klapper_chapter": "XIX",
+  "labor_related": true
  },
  {
   "name": "Regeling Vakantie en Vrijstelling van Dienst Wachtdienstpersoneel Brandweer Curaçao",
@@ -27279,7 +27711,8 @@
   "sha256": "97180daedb07f9cdce3b126c904f7d78da34204aeeffce23ec57e17015f3fe5a",
   "category": "Openbare orde en veiligheid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "VIII"
+  "klapper_chapter": "VIII",
+  "labor_related": true
  },
  {
   "name": "Regeling Vakantie en Vrijstelling van Dienst Werknemers",
@@ -27294,6 +27727,26 @@
   "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
   "sha256": "01f9aef7ceff26e5b5a76bccd63a2633a3390775df8c42a69b933c6dd37b6a7e",
   "article_count": 54,
+  "category": "Arbeid"
+ },
+ {
+  "name": "Regeling Vakantie en Vrijstelling van Dienst Werknemers",
+  "slug": "pb-2025-163",
+  "citation": "P.B. 2025, no. 163 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/regeling-vakantie-en-vrijstelling-van-dienst-werknemers/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2025/12/163-GT.-Lv-Regeling-Vakantie-en-Vrijstelling-van-Dienst-Werknemers.pdf",
+  "article_count": 48,
+  "register_info": {
+   "Publicatienummer": "P.B. 2025, no. 163 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Bestuur, Planning & Dienstverlening",
+   "Datum ondertekening": "21-10-2025",
+   "Datum inwerktreding": "16-07-1971",
+   "Geregistreerd in": "Klapper Publicatieblad ( XIX. Personeel)"
+  },
+  "content_sha256": "ee74c43e4dfe3d66129049192b2d9b52fe6d2f9f32a9e28758cd3fcfbbc1fee6",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
   "category": "Arbeid"
  },
  {
@@ -27381,6 +27834,27 @@
   "sha256": "43d0fbbfcbc96d74e1c18ac6ee707abda678054c2a6cd4f26ee6ef235a075c05",
   "article_count": 10,
   "category": "Personeel en organisatie"
+ },
+ {
+  "name": "Regeling zeearbeid",
+  "slug": "pb-2014-46",
+  "citation": "P.B. 2014, no. 46",
+  "source": "https://gobiernu.cw/nl/laws/regeling-zeearbeid/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B_2014__no._46.pdf",
+  "article_count": 30,
+  "register_info": {
+   "Publicatienummer": "P.B. 2014, no. 46",
+   "Categorie": "Landsbesluit",
+   "Ministerie": "Verkeer, Vervoer & Ruimtelijke Planning",
+   "Datum ondertekening": "06-06-2014",
+   "Datum inwerktreding": "24-06-2014",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IX Verkeer en vervoer)"
+  },
+  "content_sha256": "b0548dea16922dc309873c359b293228fe17dd6e0f289a62b17fbb044ded6971",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "IX"
  },
  {
   "name": "Registratieverordening 1908",
@@ -27952,7 +28426,7 @@
    "Datum inwerktreding": "01-07-1946",
    "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
   },
-  "content_sha256": "a2cc3593de363d3c7f9a717d9838718a0ed7a4b6ba8bda9e958dbd846e1342c0",
+  "content_sha256": "33b76f8c5aa540289a43759826b3776e042b95593a1a7524962211dd24d97054",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XI"
@@ -28003,7 +28477,7 @@
    "Datum inwerktreding": "15-05-1946",
    "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
   },
-  "content_sha256": "669a67dab510119705728b664307b7fe66745cfdcae3ce5d4c07c2a8526ac82c",
+  "content_sha256": "c1e06f2db282919bf9194efb68187c1b6cffdf0fccea482563f1757fe596c8d5",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XI"
@@ -28210,6 +28684,50 @@
   "category": "Bestuur en recht"
  },
  {
+  "slug": "pb-2010-4",
+  "name": "Toepassing van artikel 13, eerste lid, van de Landsverordening minimumlonen · 2010",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._2010__no._4.pdf",
+  "citation": "P.B. 2010, no. 4",
+  "article_count": 4,
+  "sha256": "b92c2928de89cff5aa3700954c391d6ed3cdf1e6d61fc56c09eda9c50bfbc0c9",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "36aebc173fdadd2b9c62f7eebe11e8221f653491539765bc2dcbf324f9c6b1da"
+ },
+ {
+  "slug": "pb-2011-76",
+  "name": "Toepassing van artikel 13, eerste lid, van de Landsverordening minimumlonen · 2011",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._2011__no._76.pdf",
+  "citation": "P.B. 2011, no. 76",
+  "article_count": 3,
+  "sha256": "46fe17f569faca3b62b9288f2ed1af4c1539b175e3b096f59d86d6ba1d2b1f79",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "b96a779a6cee65ce9a7b354105a24844e11dd7cef9c60809e575a94221c9454f"
+ },
+ {
+  "slug": "pb-2014-106",
+  "name": "Toepassing van artikel 13, eerste lid, van de Landsverordening minimumlonen · 2014",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B_2014__no._106.pdf",
+  "citation": "P.B. 2014, no. 106",
+  "article_count": 4,
+  "sha256": "95c06b3f64aa0ab1e15ddbaa42b5985382b6813bd883428304111d255b22ce37",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "a3fc7f2086d16d219833d1be2af8373181d3662d283b506083126cd6c0e93b4b"
+ },
+ {
+  "slug": "pb-2015-85",
+  "name": "Toepassing van artikel 13, eerste lid, van de Landsverordening minimumlonen · 2015",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._20015__no._85_met_Verbeterbladpdf-1.pdf",
+  "citation": "P.B. 2015, no. 85",
+  "article_count": 3,
+  "sha256": "d6770c1c6cf19a20f083b6c5d5d0d2de14fe09a8734c589bcf1a1eb495d58744",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "849c19cbe02a143ceb1fa6aafdb48a154aad918af7ea417225c8b1cd0b05f9fc"
+ },
+ {
   "name": "Uitleenreglement Openbare Bibliotheek",
   "slug": "pb-2023-59",
   "citation": "P.B. 2023, no. 59 (GT)",
@@ -28218,6 +28736,50 @@
   "sha256": "e6a120b0dd8c2d32514314212843a66a8db6ed174d3ca28b6c31985440d8a1d9",
   "category": "Overig",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
+ },
+ {
+  "slug": "pb-2018-79",
+  "name": "Uitvoering van artikel 13, eerste lid, van de Landsverordening minimumlonen · 2018",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._2018__no._79.pdf",
+  "citation": "P.B. 2018, no. 79",
+  "article_count": 4,
+  "sha256": "9ffc813bc9962ceed35be169f38255b3860672b60c44a710f978373986bcfac3",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "c6ec5a25cc6695cb8cb3f61296609e69b3ac10052632464ce4c1dce0e66aa4d9"
+ },
+ {
+  "slug": "pb-2015-6",
+  "name": "Uitvoering van artikel 6, derde lid, van de Landsverordening ter bevordering van de werkgelegenheid voor jeugdige werkzoekenden",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._2015__no._6.pdf",
+  "citation": "P.B. 2015, no. 6",
+  "article_count": 4,
+  "sha256": "4d6f65fef3c090418bac5b3e66c5433f4e610a4aa2c451d55bc61798289800af",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "e92a14466967607ba21bdd7e932e4ba37552ac33bad1024f60920fa1eb5cdb54"
+ },
+ {
+  "slug": "pb-2017-101",
+  "name": "Uitvoering van artikel 9, zevende lid, en 13, eerste lid, van de Landsverordening minimumlonen · 2017",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._2017__no._101.pdf",
+  "citation": "P.B. 2017, no. 101",
+  "article_count": 4,
+  "sha256": "93bb214c71d736a622bdbe53629ffef0a60b39705fc8b479523ee9fd36d31467",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "1acbe8d0903c677d66a66002c82fd359f67771776dea3dae26ab8b98271e7c50"
+ },
+ {
+  "slug": "pb-2016-46",
+  "name": "Uitvoering van artikel 9, zevende lid, van de Landsverordening minimumlonen · 2016",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._2016__no._46.pdf",
+  "citation": "P.B. 2016, no. 46",
+  "article_count": 4,
+  "sha256": "ff056969d2ab2347bc747b4816597d1dfc40e4b066b4ca969808bafc2d0b7daa",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "content_sha256": "aed57360c2a72780abeef8bb2c9a2ca6c86769e057efddffb2ffc314683682cc"
  },
  {
   "name": "Uitvoeringsbeschikking artikel 13 Rijkswet administratieve bijstand douane",
@@ -28315,6 +28877,31 @@
   "category": "Ruimtelijke ordening, verkeer en vervoer",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
   "klapper_chapter": "IX"
+ },
+ {
+  "name": "Uitvoeringsbesluit artikel 7, eerste lid, Cessantialandsverordening",
+  "slug": "pb-2026-49",
+  "citation": "P.B. 2026, no. 49 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-7-eerste-lid-van-de-cessantialandsverordening/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/03/49-GT.-Lbham-tuv-art-7-eerste-lid-Cessantialandsverordening.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 49 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "01-10-2025",
+   "Datum inwerktreding": "13-04-1985",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XII Maatschappelijke zorg; verzekeringswezen)"
+  },
+  "content_sha256": "c615f693ea91387cb045582544a08954a63fcbcd9e95390251169a80cda182d7",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "category": "Arbeid",
+  "companions": [
+   "pb-2022-65",
+   "pb-2026-63"
+  ],
+  "klapper_chapter": "XII"
  },
  {
   "name": "Uitvoeringsbesluit Eilandenregeling Bonaire, Saba, Sint Eustatius en Sint Maarten",
@@ -28517,7 +29104,8 @@
   "sha256": "d5c2d05b668b1c95b86553f738621f21b72cdc9f213a286595ded61b32cbc845",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "44cd2d7436de171fc26867a4b570768241c79050a5e28e82bb80fdc499637bcf"
  },
  {
   "name": "Vakantieregeling 1949",
@@ -28543,7 +29131,8 @@
   "sha256": "469cad5397d4e88330a2a8cb02fa8e0dd46414f3f977b102ceb4531e67ffbe97",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "07577f57f001fa4e537483d7a1a3cd6afbe948f9519e56b9c50f4d82615bd59f"
  },
  {
   "name": "Veiligheidsbesluit I",
@@ -28591,7 +29180,7 @@
    "Datum inwerktreding": "01-06-1959",
    "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
   },
-  "content_sha256": "89eb3d059a246443a8600b549f038af7c532b117cf185bc966649843c5e4d264",
+  "content_sha256": "0cb5e9a9cfda480b616c1b764ecf463a2ec0e9b5f06f81383f26c28dea4fe1e6",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XI"
@@ -28618,7 +29207,7 @@
   "source": "https://gobiernu.cw/nl/laws/veiligheidsbesluit-iii/",
   "portal": true,
   "pdf": "https://gobiernu.cw/wp-content/uploads/2026/01/8-GT.-Veiligheidsbesluit-III.pdf",
-  "article_count": 2,
+  "article_count": 10,
   "register_info": {
    "Publicatienummer": "P.B. 2026, no. 8 (Geconsolideerde Tekst)",
    "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
@@ -28627,7 +29216,7 @@
    "Datum inwerktreding": "01-11-1963",
    "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XI Arbeid)"
   },
-  "content_sha256": "be362ce65045700add01ec1f5bd42e933ab5490ce26bc370b7729327ce187058",
+  "content_sha256": "9425390b2d68bbe4a102f2790ae96ff7c3d41a1b5749fc42186cd5f152bb71d2",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XI"
@@ -28641,7 +29230,8 @@
   "sha256": "d45b47f4b0bc922bcf54fbe96ca14a7548347950ec3fed713ca99026e9dc8fe7",
   "category": "Arbeid",
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding.",
-  "klapper_chapter": "XI"
+  "klapper_chapter": "XI",
+  "content_sha256": "54e38ca4df9768ce8588963339840cc5e27c41ac39991c4b35186bd3741a5f9b"
  },
  {
   "name": "Veiligheidslandsverordening 1958",
@@ -29322,6 +29912,21 @@
   "category": "Burgerlijk recht"
  },
  {
+  "slug": "pb-2023-4",
+  "name": "Vervallenverklaring artikelen 2 tot en met 8 van de Landsverordening inkorting arbeidsvoorwaarden 2020",
+  "source": "https://gobiernu.cw/wp-content/uploads/2020/12/4.-Lb.-vervallenverklaring-artt.-2-8-Lv.-inkort.arb_.vwd_.pdf",
+  "citation": "P.B. 2023, no. 4",
+  "article_count": 3,
+  "sha256": "b50f2e76c2f2a378fa82b43fae75c71f08bde1263ffa788740c2ce81e9b11dde",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "companions": [
+   "pb-2020-158",
+   "pb-2024-141"
+  ],
+  "content_sha256": "b75defbfe4a355af31080a1bd819817afa7c7dcfbd621671551bba03c5036c2a"
+ },
+ {
   "name": "Vestigingsregeling voor bedrijven",
   "official_title": "Vestigingsregeling voor bedrijven",
   "slug": "cvdr144169-1",
@@ -29719,6 +30324,31 @@
   "sha256": "c1ab500efc739e9178c9c904acda0033f5e9076017763c09e4384151db48b228",
   "article_count": 691,
   "category": "Strafrecht"
+ },
+ {
+  "slug": "pb-2016-1",
+  "name": "Wijziging Arbeidsvredebesluit I",
+  "source": "https://gobiernu.cw/wp-content/uploads/2019/07/P.B._2016__no._1.pdf",
+  "citation": "P.B. 2016, no. 1",
+  "article_count": 4,
+  "sha256": "07611d398cff84ca0db1d4609ab7514f49d59bee9a762201427961b683d8930e",
+  "category": "Arbeid",
+  "status": "De Klapper noemt 2016, nr. 129. De wijziging hier is gepubliceerd als 2016, nr. 1. Controleer de geconsolideerde tekst.",
+  "related": "pb-2026-96",
+  "evidence": "https://gobiernu.cw/wp-content/uploads/2026/04/Klapper-P.B.-Hoofdstuk.-XI.-ARBEID-1-Update-tot-en-met-P.B.-2026-no.-98-GT.pdf",
+  "content_sha256": "ef3ea28de85e2e3bcfb50e9abf6ac4524938afc1ac4955506a21a96a0eb81eb5"
+ },
+ {
+  "slug": "pb-2012-24",
+  "name": "Wijziging Boek 7A BW – gelijke behandeling, zwangerschap en bevallingsverlof",
+  "source": "https://gobiernu.cw/wp-content/uploads/2026/10/24.-Lv.-wijz.-Boek-7A-BW-Lv.-zwangerschapsverlof.pdf",
+  "citation": "P.B. 2012, no. 24",
+  "article_count": 3,
+  "sha256": "181b1b0366ff53c297a9b16788a810868bbfaa7e4588e9c6a79a54e3245e092b",
+  "category": "Arbeid",
+  "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
+  "related": "bw7a-arbeid",
+  "content_sha256": "aad7bab6f9bfeea222a7be6b4a9a45ec42af793f31ac7d3c499eace65b0feffc"
  },
  {
   "name": "Zegelbesluit",

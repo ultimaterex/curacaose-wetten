@@ -9,10 +9,11 @@
   "subject": "maatschappelijke zorg en welzijn",
   "effective": "2010-10-10",
   "end": "",
-  "status": "Historische tekst uit het register. Latere wijzigingen zijn niet verwerkt.",
+  "status": "Historische versie. De wijzigingsopdracht voor de artikelen 16 en 17 in P.B. 2011, no. 49, artikel XXXVII sluit niet volledig aan op de registertekst. Controleer de bronnen.",
   "sha256": "6086b80d9a9c108c3a80e12182f2d43ba4c8063f6cd2ed8a3e777e25c9a1e7ea",
   "article_count": 30,
-  "category": "Arbeid"
+  "category": "Arbeid",
+  "related": "pb-2011-49"
  },
  "articles": [
   {
