@@ -433,8 +433,9 @@ function renderLawReaderPage(data, pageNum) {
   if(meta.klapper_chapter)note.append('Klapper · hoofdstuk '+meta.klapper_chapter+'. ');
   if(meta.pdf)note.insertAdjacentHTML('beforeend',`<a class="underline" href="${escapeHtml(meta.pdf)}" target="_blank" rel="noopener">${meta.editorial?"Wijzigingswet (PDF)":"Officiële PDF"} ↗</a> `);
   if(meta.register_info)note.insertAdjacentHTML('beforeend',`<details><summary>Gegevens uit het register</summary>${Object.entries(meta.register_info).map(([k,v])=>'<p><strong>'+escapeHtml(k)+'</strong> · '+escapeHtml(v)+'</p>').join('')}</details>`);
-  renderEvidence(note,meta);
   if(meta.evidence)note.insertAdjacentHTML('beforeend',`<a class="underline" href="${meta.evidence}">Klapper ↗</a>`);
+
+  renderEvidence(note,meta);
 
   // Build Inhoudsopgave with quick jump links
   const tocItems=[];
@@ -999,8 +1000,20 @@ function renderEvidence(note,meta){
   const fmt=d=>d.split('-').reverse().join('-');
   const year=meta.slug.match(/^pb-(\d{4})-/)?.[1];
   const when=info.effective?`Ingang regeling · ${fmt(info.effective)} (${esc(info.date_source)})`:meta.archive?'Historische bron · 2010':meta.editorial?'Alleen geselecteerde wijzigingen verwerkt':'Ingangsdatum niet vastgesteld';
-  const warning=info.alerts.map(a=>`<div class="signal">${esc(a)}</div>`).join('');
-  note.insertAdjacentHTML('afterbegin',`<div class="source-kind"><strong>${esc(info.kind)}${year?' · '+year:''}</strong><span>${when}</span></div>${warning}`);
+  const panel=document.createElement('details');
+  panel.className='source-panel';
+  const body=document.createElement('div');
+  body.className='source-body';
+  body.append(...note.childNodes);
+  const count=info.links.length+(info.external?.length||0);
+  panel.innerHTML=`<summary><strong>${esc(info.kind)}${year?' · '+year:''}</strong>
+    <span>Bronnen &amp; verbanden${count?' ('+count+')':''}</span></summary>`;
+  body.insertAdjacentHTML('afterbegin',`<div class="source-kind">${when}</div>`);
+  panel.append(body);
+  note.append(panel);
+  const warnings=[...info.alerts];
+  if(meta.editorial||meta.archive||/tweemaal|niet volledig|niet bevestigd|controleer de geconsolideerde/i.test(meta.status))warnings.push(meta.status);
+  if(warnings.length)note.insertAdjacentHTML('beforeend',`<div class="signal">${warnings.map(esc).join(' ')}</div>`);
   const rows=[];
   for(const edge of info.links){
     const law=state.allLaws.find(x=>x.slug===edge.slug);
@@ -1013,7 +1026,7 @@ function renderEvidence(note,meta){
   }
   for(const x of info.external||[])rows.push(`<li><span>Te controleren · latere vermelding op dezelfde registerpagina</span><a href="${esc(x.url)}">${esc(x.citation)} ↗</a></li>`);
   const visible=rows.slice(0,4);
-  note.insertAdjacentHTML('beforeend',`<div class="connections"><strong>Verwante publicaties · ${rows.length}</strong>
+  body.insertAdjacentHTML('beforeend',`<div class="connections"><strong>Verwante publicaties · ${rows.length}</strong>
   ${rows.length?`<ul>${visible.join('')}</ul>`:'<div>Geen koppelingen gevonden. Er kunnen latere wijzigingen zijn.</div>'}
   ${rows.length>4?`<details><summary>Nog ${rows.length-4} bekijken</summary><ul>${rows.slice(4).join('')}</ul></details>`:''}
   <small>De koppelingen zijn onvolledig. De publicatievorm zegt niets over de huidige geldigheid. <a href="#/about">Over de dekking</a></small></div>`);
