@@ -38,5 +38,15 @@ try {
  assert(amended.text.includes('tenminste veertien')&&amended.amendment==='C–E'&&amended.status.includes('Onofficiële'));
  assert((await article('cvdr143989-1','1614ca')).text.includes('maximaal twaalf'));
  assert((await article('bw7a-arbeid','1613c')).ambiguous);
+ const wage=await call('get_law_relations',{slug:'pb-2022-135'});
+ assert.equal(wage.kind,'Officiële consolidatie');
+ for(const year of ['2025','2026'])assert(wage.related.some(x=>x.effective===year+'-01-01'&&x.role==='Indexering minimumloon'));
+ assert.equal(b.context.date_source,'Artikel 2');
+ assert((await article('pb-2021-44','3')).context.alerts.some(x=>x.includes('Ingetrokken')));
+ assert((await call('search_legislation',{query:'minimumloon',law_slug:'pb-2022-135'})).results[0].context.related.some(x=>x.slug==='pb-2025-236'));
+ const many=await call('get_law_relations',{slug:'pb-2011-49'});
+ assert.equal(many.next_offset,20);
+ assert((await call('get_law_relations',{slug:'pb-2011-49',offset:20})).related.length);
+ assert((await client.callTool({name:'get_law_relations',arguments:{slug:'__proto__'}})).isError);
  console.log('OK');
 }finally{await client.close()}

@@ -126,7 +126,8 @@ function toggleTheme() {
 // -------------------------------------------------------------
 async function loadLawsIndex() {
   try {
-    const res = await fetch('data/laws_index.json');
+    const [res,relations]=await Promise.all([fetch('data/laws_index.json'),fetch('data/relations.json').then(r=>r.json()).catch(()=>null)]);
+    state.relations=relations;
     if (!res.ok) throw new Error('Failed to load laws index');
     state.allLaws = (await res.json()).sort((a,b)=>Number(!!a.archive)-Number(!!b.archive));
     const category = document.querySelector('#category'), version = document.querySelector('#version');
@@ -388,6 +389,7 @@ async function openLaw(slug, targetArticleId = null) {
     }
   }
 
+  if(state.currentLawSlug!==slug)return;
   state.currentLawData = data;
   setLoading(false);
 
@@ -431,10 +433,7 @@ function renderLawReaderPage(data, pageNum) {
   if(meta.klapper_chapter)note.append('Klapper · hoofdstuk '+meta.klapper_chapter+'. ');
   if(meta.pdf)note.insertAdjacentHTML('beforeend',`<a class="underline" href="${escapeHtml(meta.pdf)}" target="_blank" rel="noopener">${meta.editorial?"Wijzigingswet (PDF)":"Officiële PDF"} ↗</a> `);
   if(meta.register_info)note.insertAdjacentHTML('beforeend',`<details><summary>Gegevens uit het register</summary>${Object.entries(meta.register_info).map(([k,v])=>'<p><strong>'+escapeHtml(k)+'</strong> · '+escapeHtml(v)+'</p>').join('')}</details>`);
-  for(const id of [meta.related,...(meta.companions||[])].filter(Boolean)){
-    const law=state.allLaws.find(x=>x.slug===id);
-    if(law)note.insertAdjacentHTML('beforeend',`<div><a class="underline" href="#/law/${id}">${escapeHtml(law.name+' · '+law.citation)} ↗</a></div>`);
-  }
+  renderEvidence(note,meta);
   if(meta.evidence)note.insertAdjacentHTML('beforeend',`<a class="underline" href="${meta.evidence}">Klapper ↗</a>`);
 
   // Build Inhoudsopgave with quick jump links
@@ -954,6 +953,8 @@ async function showCoverage(){
    const list=ids=>ids.filter(id=>archiveToggle.checked||!id.startsWith('cvdr')).map(id=>{const l=lookup.get(id);return l?`<li><a href="#/law/${id}">${escapeHtml(l.name)} · ${escapeHtml(l.citation)}</a></li>`:`<li>${id} ontbreekt</li>`}).join('');
    el.innerHTML=`<h2>Dekking van de collectie</h2>
    <p>${state.allLaws.length-archive} documenten over Curaçao en ${archive} van de ${r.registry} historische registerversies van 10 oktober 2010. Het afzonderlijke register op de startpagina bevat ${r.references} verwijzingen uit de jaaroverzichten. Dit is geen telling van alle geldende wetten.</p>
+   ${state.relations?`<h2>Versies en verwijzingen</h2><p>Van de ${state.allLaws.length-archive} documenten buiten het archief hebben ${state.allLaws.filter(l=>!l.archive&&state.relations[l.slug]?.effective).length} een ingangsdatum uit het register of een expliciete bepaling. Het jaartal bij een consolidatie is het publicatiejaar. Terugwerkende kracht en uitzonderingen kunnen per bepaling verschillen.</p>
+   <p>De koppelingen combineren broncontrole met automatische herkenning van titels en verwijzingen. “Te controleren” betekent dat het verband of het rechtsgevolg nog onzeker is. Het ontbreken van een waarschuwing bewijst niet dat een tekst nog geldt.</p>`:''}
    <h2>Arbeid</h2><p>De hoofdstukken XI van de <a href="${r.chapter}">Klapper P.B. (t/m 2026, nr. 98)</a> en de <a href="${r.island}">Klapper A.B. (t/m 2026, nr. 61)</a> bevatten samen ${r.gt.length} unieke verwijzingen naar geconsolideerde teksten (GT). De vergelijking telt alleen deze verwijzingen. Andere regelingen, besluiten, verdragen en latere wijzigingen zijn niet volledig gecontroleerd.</p>
    <details><summary>${r.gt.filter(id=>lookup.has(id)).length} van ${r.gt.length} GT-publicaties opgenomen</summary><ul>${list(r.gt)}</ul></details>
    ${r.labor?`<details><summary>Alle ${r.labor.publications.length} documenten in Arbeid</summary><ul>${list(r.labor.publications)}</ul></details>
@@ -983,3 +984,37 @@ panel.ontoggle=async()=>{
    render();panel.dataset.loaded='1';
  }catch{count.textContent='Sluit en open het register om opnieuw te proberen.'}
 };
+
+function renderEvidence(note,meta){
+  const info=state.relations?.[meta.slug];
+  if(!info){
+    note.append(' Relaties en versiegegevens niet beschikbaar.');
+    for(const id of [meta.related,...(meta.companions||[])].filter(Boolean)){
+      const l=state.allLaws.find(x=>x.slug===id);
+      if(l)note.insertAdjacentHTML('beforeend',`<div><a class="underline" href="#/law/${id}">${escapeHtml(l.name)}</a></div>`);
+    }
+    return;
+  }
+  const esc=escapeHtml;
+  const fmt=d=>d.split('-').reverse().join('-');
+  const year=meta.slug.match(/^pb-(\d{4})-/)?.[1];
+  const when=info.effective?`Ingang regeling · ${fmt(info.effective)} (${esc(info.date_source)})`:meta.archive?'Historische bron · 2010':meta.editorial?'Alleen geselecteerde wijzigingen verwerkt':'Ingangsdatum niet vastgesteld';
+  const warning=info.alerts.map(a=>`<div class="signal">${esc(a)}</div>`).join('');
+  note.insertAdjacentHTML('afterbegin',`<div class="source-kind"><strong>${esc(info.kind)}${year?' · '+year:''}</strong><span>${when}</span></div>${warning}`);
+  const rows=[];
+  for(const edge of info.links){
+    const law=state.allLaws.find(x=>x.slug===edge.slug);
+    if(!law)continue;
+    const src=edge.url||('#/law/'+edge.evidence+(edge.article?'/art-'+edge.article:''));
+    const start=state.relations[edge.slug]?.effective;
+    rows.push(`<li><span>${edge.review?'Te controleren · ':''}${esc(edge.role)}${law.archive?' · Archief':''}</span>
+    <a href="#/law/${edge.slug}">${esc(law.name)} · ${esc(law.citation)}</a>
+    <small>${start?'Ingang regeling '+fmt(start)+' · ':''}<a href="${esc(src)}">Bron · ${esc(edge.proof)}</a></small></li>`);
+  }
+  for(const x of info.external||[])rows.push(`<li><span>Te controleren · latere vermelding op dezelfde registerpagina</span><a href="${esc(x.url)}">${esc(x.citation)} ↗</a></li>`);
+  const visible=rows.slice(0,4);
+  note.insertAdjacentHTML('beforeend',`<div class="connections"><strong>Verwante publicaties · ${rows.length}</strong>
+  ${rows.length?`<ul>${visible.join('')}</ul>`:'<div>Geen koppelingen gevonden. Er kunnen latere wijzigingen zijn.</div>'}
+  ${rows.length>4?`<details><summary>Nog ${rows.length-4} bekijken</summary><ul>${rows.slice(4).join('')}</ul></details>`:''}
+  <small>De koppelingen zijn onvolledig. De publicatievorm zegt niets over de huidige geldigheid. <a href="#/about">Over de dekking</a></small></div>`);
+}

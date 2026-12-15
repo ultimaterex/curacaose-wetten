@@ -17,3 +17,9 @@ Bij PDF- en XML-bestanden bevat de catalogus de SHA-256 van het bronbestand. Bij
 ## Arbeid
 
 De [leesversie van Boek 7A](https://ultimaterex.github.io/curacaose-wetten/#/law/bw7a-arbeid) verwerkt alleen de wijzigingen uit P.B. 2012, no. 24 in de historische titel over arbeid. De bron uit 2010 blijft apart beschikbaar. De leesversie is geen officiële consolidatie. In het dekkingsrapport staan ook de verschillen tussen bronnen, de besluiten over cessantia en verwijzingen naar verwante wetgeving.
+
+## Versies en verbanden
+
+[Voorbeeld bij de minimumlonen](https://ultimaterex.github.io/curacaose-wetten/#/law/pb-2022-135) · [Gegevens](docs/data/relations.json)
+
+Het jaartal bij een officiële consolidatie is het publicatiejaar. De ingangsdatum betreft de regeling volgens het register of een expliciete bepaling. Controleer uitzonderingen, terugwerkende kracht en latere publicaties. Een thematische koppeling helpt bij het zoeken en heeft geen zelfstandig rechtsgevolg. Automatisch gevonden mogelijke wijzigingen en intrekkingen vragen broncontrole. Het ontbreken van koppelingen zegt niets over de geldigheid van een regeling.

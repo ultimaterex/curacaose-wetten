@@ -82,3 +82,13 @@ dialog p{margin:12px 0}
 #laws-list summary:hover,#laws-list .law-nav-item:hover{background:#8882}
 #laws-list .law-nav-item[aria-current]{background:#235ec51a;color:#154ca0;font-weight:600;box-shadow:inset 3px 0 #2462c7}
 .dark #laws-list .law-nav-item[aria-current]{color:#b9d6ff;background:#2458b53b}
+.notice{opacity:1;overflow-wrap:anywhere}
+.source-kind{display:flex;align-items:center;gap:.35rem 1rem;flex-wrap:wrap;margin-bottom:.5rem}
+.source-kind strong{background:#0d94881a;padding:.18rem .55rem;border-radius:.35rem}
+.signal{font-weight:600;margin-bottom:.3rem}
+.connections{margin-top:.85rem}
+.connections li{display:grid;gap:.15rem;border-top:1px solid #8884;padding:.55rem 0}
+.connections ul{margin:.4rem 0;list-style:none;padding:0}
+.connections li span,.connections small{font-size:.76rem}
+.connections a{text-decoration:underline;text-underline-offset:2px}
+.connections li>a{font-weight:600}
