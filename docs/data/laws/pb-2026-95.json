@@ -1,0 +1,504 @@
+{
+ "law_info": {
+  "name": "Landsloterijverordening 1949",
+  "slug": "pb-2026-95",
+  "citation": "P.B. 2026, no. 95 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsloterijverordening-1949/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/95GT.-Landsloterijverordening-1949.pdf",
+  "article_count": 44,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 95 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "20-03-2026",
+   "Datum inwerktreding": "02-10-1951",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "d404a8de137200dafc7c68a34985c40e771d0a63605e76c9b84af51afc20ae37",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-95-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n2 october 1951 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 95 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-95-r2",
+   "title": "Artikel 1",
+   "text": "Afdeling I\nVan de Landsloterij\n1. Er is een Landsloterij.\n2. De Landsloterij is rechtspersoon.\n3. De Landsloterij is gevestigd te Willemstad, Curaçao.",
+   "path": [
+    "Afdeling I"
+   ],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-95-r3",
+   "title": "Artikelen 2 tot en met 4",
+   "text": "(vervallen)",
+   "path": [
+    "Afdeling I"
+   ],
+   "number": "",
+   "anchor": "3"
+  },
+  {
+   "id": "pb-2026-95-r4",
+   "title": "Artikel 5",
+   "text": "Afdeling II\nVan het beheer, de begroting en de rekening van de Landsloterij\nDe Directeur vertegenwoordigt de Landsloterij in en buiten rechte.",
+   "path": [
+    "Afdeling I",
+    "Afdeling II"
+   ],
+   "number": "5",
+   "anchor": "4"
+  },
+  {
+   "id": "pb-2026-95-r5",
+   "title": "Artikel 6",
+   "text": "1. Het beheer van de geldmiddelen van de Landsloterij is opgedragen aan een Directeur.\n2. Het in het eerste lid bedoelde beheer wordt geheel afgescheiden van het beheer van de geldmiddelen van het Land Curaçao.",
+   "path": [
+    "Afdeling I",
+    "Afdeling II"
+   ],
+   "number": "6",
+   "anchor": "5"
+  },
+  {
+   "id": "pb-2026-95-r6",
+   "title": "Artikel 7",
+   "text": "De overtollige kasmiddelen worden door de Directeur in rekening-courant gestort bij de Centrale Bank van Curaçao en Sint Maarten.",
+   "path": [
+    "Afdeling I",
+    "Afdeling II"
+   ],
+   "number": "7",
+   "anchor": "6"
+  },
+  {
+   "id": "pb-2026-95-r7",
+   "title": "Artikel 8",
+   "text": "1. De Directeur dient jaarlijks voor de dertigste mei in overeenstemming met de Raad van Toezicht en Advies door tussenkomst van de Secretaris-generaal van het Ministerie van Financiën bij de Gouverneur een begroting in van de inkomsten en uitgaven van het volgende dienstjaar.\n2. De begroting, zoals door de Gouverneur voor zover nodig gewijzigd en aangevuld wordt, de Raad van Advies gehoord, uiterlijk op de eerste augustus aan de Staten ter goedkeuring aangeboden.\n3. De begroting wordt, zoals zij door de Staten is goedgekeurd, vastgesteld bij landsbesluit en treedt in werking met ingang van 1 januari van het dienstjaar, waarop zij betrekking heeft.\n4. Zolang de begroting niet is vastgesteld, strekt de begroting van het voorafgaande dienstjaar tot grondslag van het beheer.",
+   "path": [
+    "Afdeling I",
+    "Afdeling II"
+   ],
+   "number": "8",
+   "anchor": "7"
+  },
+  {
+   "id": "pb-2026-95-r8",
+   "title": "Artikel 9",
+   "text": "1. Over elk dienstjaar wordt een rekening van ontvangsten en uitgaven opgemaakt, welke vergezeld van een rapport van de Stichting Overheidsaccountantsbureau vóór de eerste juli van het jaar volgende op het dienstjaar waarop de rekening betrekking heeft, ter goedkeuring aan de Algemene Rekenkamer wordt toegezonden.\n2. Na verkregen goedkeuring van de Algemene Rekenkamer wordt de rekening, de Raad van Advies gehoord, aan de Staten ter goedkeuring voorgelegd en zij wordt zoals door de Staten goedgekeurd, bij landsbesluit vastgesteld.",
+   "path": [
+    "Afdeling I",
+    "Afdeling II"
+   ],
+   "number": "9",
+   "anchor": "8"
+  },
+  {
+   "id": "pb-2026-95-r9",
+   "title": "Artikel 10",
+   "text": "De Directeur is belast met de leiding van de Landsloterij onder toezicht van de Raad van Toezicht en Advies. Hij ziet toe op de werkzaamheden van het aan hem ondergeschikt personeel.",
+   "path": [
+    "Afdeling I",
+    "Afdeling II"
+   ],
+   "number": "10",
+   "anchor": "9"
+  },
+  {
+   "id": "pb-2026-95-r10",
+   "title": "Artikel 11",
+   "text": "De Directeur is verantwoordelijk en rekenplichtig aan de Minister van Financiën.",
+   "path": [
+    "Afdeling I",
+    "Afdeling II"
+   ],
+   "number": "11",
+   "anchor": "10"
+  },
+  {
+   "id": "pb-2026-95-r11",
+   "title": "Artikel 12",
+   "text": "Het ontvangen van gelden voor de Landsloterij, voortvloeiende uit de uitgifte van loten aan de wederverkopers, geschiedt op de wijze als bepaald in de artikelen 28, 29 en 31 van deze landsverordening.",
+   "path": [
+    "Afdeling I",
+    "Afdeling II"
+   ],
+   "number": "12",
+   "anchor": "11"
+  },
+  {
+   "id": "pb-2026-95-r12",
+   "title": "Artikel 13",
+   "text": "Het uitbetalen van prijzen en premies geschiedt op de wijze als bepaald in artikel 22.",
+   "path": [
+    "Afdeling I",
+    "Afdeling II"
+   ],
+   "number": "13",
+   "anchor": "12"
+  },
+  {
+   "id": "pb-2026-95-r13",
+   "title": "Artikel 14",
+   "text": "1. Alle andere ontvangsten dan die, welke genoemd zijn in artikel 12, geschieden niet dan tegen afgifte van kwijtingsbewijzen.\n2. Alle andere betalingen dan die, welke genoemd zijn in artikel 13 geschieden niet dan tegen ontvangst van behoorlijke kwijtingsbewijzen.",
+   "path": [
+    "Afdeling I",
+    "Afdeling II"
+   ],
+   "number": "14",
+   "anchor": "13"
+  },
+  {
+   "id": "pb-2026-95-r14",
+   "title": "Artikel 15",
+   "text": "1. De boeken van de Landsloterij geven een volledig en nauwkeurig overzicht van de bezittingen en schulden en ontvangsten en uitgaven van het bedrijf.\n2. Voor de inrichting van de boekhouding richt de Directeur zich naar de aanwijzingen, door de Directeur van de Stichting Overheidsaccountantsbureau gegeven.\n3. In de boekhouding mogen geen wijzigingen worden aangebracht zonder goedkeuring van de Directeur van de Stichting Overheidsaccountantsbureau.",
+   "path": [
+    "Afdeling I",
+    "Afdeling II"
+   ],
+   "number": "15",
+   "anchor": "14"
+  },
+  {
+   "id": "pb-2026-95-r15",
+   "title": "Artikel 16",
+   "text": "1. De Secretaris-generaal van het Ministerie van Financiën doet de kas van de Landsloterij ten minste tweemaal per jaar door de Directeur van de Stichting Overheidsaccountantsbureau of degene die hem van zijnentwege vervangt, opnemen.\n2. De Directeur is verplicht aan de Directeur van de Stichting Overheidsaccountantsbureau of degene, die hem van zijnentwege vervangt, zo dikwijls deze het wenst in de ruimste zin inzage te geven in de boekhouding en de administratie en hem bij de opneming van de kas elke door hem gewenste inlichting en hulp te verschaffen.",
+   "path": [
+    "Afdeling I",
+    "Afdeling II"
+   ],
+   "number": "16",
+   "anchor": "15"
+  },
+  {
+   "id": "pb-2026-95-r16",
+   "title": "Artikel 17",
+   "text": "Afdeling III\nVan de Directeur en het personeel van de Landsloterij\n1. De Gouverneur benoemt, schorst en ontslaat, de Raad van Toezicht en Advies gehoord, de Directeur van de Landsloterij.\n2. Bij landsbesluit, houdende algemene maatregelen, worden, de Raad van Toezicht en Advies gehoord, nadere voorschriften gegeven met betrekking tot de bevoegdheden en verplichtingen van de Directeur.\n3. De Gouverneur benoemt, schorst en ontslaat, de Raad van Toezicht en Advies en de Directeur gehoord, een onderdirecteur. Deze vervangt de Directeur tijdens diens afwezigheid of ontstentenis.\n4. Het overige personeel van de Landsloterij wordt op voordracht van de Directeur door de Gouverneur benoemd, geschorst en ontslagen en geniet een bezoldiging gelijk aan die, welke voor personeel van gelijke of gelijksoortige rang in dienst van het Land Curaçao is of nader zal worden bepaald.",
+   "path": [
+    "Afdeling I",
+    "Afdeling III"
+   ],
+   "number": "17",
+   "anchor": "16"
+  },
+  {
+   "id": "pb-2026-95-r17",
+   "title": "Artikel 18",
+   "text": "Alle wettelijke regelingen in de zin van artikel 2 van de Staatsregeling van Curaçao, welke voor de landsdienaren gelden en betrekking hebben op hun rechtstoestand, alsmede alle andere algemeen verbindende voorschriften in de zin van artikel 35, eerste lid, van de Regeling ambtenarenrechtspraak 1951 zijn, voor zover niet bij deze landsverordening anders is bepaald, op de Directeur en het overige personeel van de Landsloterij van overeenkomstige toepassing, met dien verstande dat de toepassing van deze regelingen en voorschriften geschiedt voor wat betreft de Directeur na overleg met de Raad van Toezicht en Advies en voor wat betreft het overige personeel na overleg met de Directeur.",
+   "path": [
+    "Afdeling I",
+    "Afdeling III"
+   ],
+   "number": "18",
+   "anchor": "17"
+  },
+  {
+   "id": "pb-2026-95-r18",
+   "title": "Artikel 19",
+   "text": "De uitgaven in verband met de inkomens en overige aanspraken van de Directeur, de onderdirecteur en het overige personeel worden gedragen door de Landsloterij.",
+   "path": [
+    "Afdeling I",
+    "Afdeling III"
+   ],
+   "number": "19",
+   "anchor": "18"
+  },
+  {
+   "id": "pb-2026-95-r19",
+   "title": "Artikel 20",
+   "text": "Afdeling IV\nVan de loterijen\n1. Het aantal jaarlijks te houden gewone en bijzondere loterijen, alsmede de tijdstippen waarop de trekkingen dienen te geschieden worden bij landsbesluit, houdende algemene maatregelen, bepaald.\n2. Het aantal loten in bedoelde loterijen alsmede het aantal en de hoegrootheid van de prijzen en premies, welke iedere loterij bevat, wordt bij landsbesluit, houdende algemene maatregelen, bepaald.\n3. Over het nominaal bedrag van de loten, bij de vaststelling van welk bedrag op de loten verschuldigde zegelbelasting buiten beschouwing wordt gelaten, wordt door de Directeur vóór de aanvang van elke trekking een vergunningsrecht van tien ten honderd in ’s landskas gestort.\n4. Vóór de aanvang van elke trekking stort de Directeur een belasting in ’s landskas ten bedragen van Cg 2,50 per geheel lot van een gewone trekking. Voor de loten van een bijzondere trekking wordt het bedrag van de verschuldigde belasting bepaald naar de verhouding tussen de prijs van de loten van een gewone trekking en die van de loten van een bijzondere trekking.",
+   "path": [
+    "Afdeling I",
+    "Afdeling IV"
+   ],
+   "number": "20",
+   "anchor": "19"
+  },
+  {
+   "id": "pb-2026-95-r20",
+   "title": "Artikel 21",
+   "text": "1. Indien bij een trekking op een nummer een prijs of premie valt, geeft het lot of gedeelte van het lot, dat dit nummer draagt, recht op die prijs of premie of op een evenredig gedeelte daarvan.\n2. De premies vallen op het naasthogere respectievelijk het naastlagere nummer van het nummer, waarop de prijs, waaraan zij zijn toegevoegd, is gevallen.\n3. De toekenning van andere dan bij het tweede lid van dit artikel bedoelde premies kan bij landsbesluit, houdende algemene maatregelen, worden geregeld.",
+   "path": [
+    "Afdeling I",
+    "Afdeling IV"
+   ],
+   "number": "21",
+   "anchor": "20"
+  },
+  {
+   "id": "pb-2026-95-r21",
+   "title": "Artikel 22",
+   "text": "1. De prijzen of premies zijn betaalbaar daags na de trekking en gedurende zes maanden daarna ten kantore van de Directeur of ten kantore van de in artikel 31 bedoelde depothouder tegen inname van het lot of gedeelte van het lot, waarop een prijs of premie is gevallen. De uitbetaling vindt echter niet plaats voordat de trekkingslijst in het bezit is van de betrokken depothouder.\n2. Bij de uitbetaling behoeft niet onderzocht te worden of de aanbieder van het lot of gedeelte van het lot dit op rechtsgeldige wijze heeft verkregen. De Directeur en de depothouder zijn echter bevoegd, de betaling uit te stellen, indien er voldoende redenen bestaan tot twijfel of de aanbieder het recht heeft om over het lot te beschikken.\n3. In geval van verlies van loten of gedeelten van loten moet hiervan vóór de trekkingsdatum bij de kassier aangifte worden gedaan onder opgave van het nummer en trekkingsdatum van het lot of gedeelte van het lot. Van deze aangifte wordt door de kassier aantekening gehouden in een register. Indien op het lot of gedeelte van het lot een prijs of premie valt, zal daarvan, met machtiging van de Secretaris-generaal van het Ministerie van Financiën, na de vervaldag van de onafgehaalde prijzen, mits het lot of gedeelte van het lot niet is uitbetaald, uitbetaling plaatsvinden, indien door de rechthebbende daartoe vóór de vervaldag bij de Directeur een schriftelijk verzoek wordt ingediend en ten genoegen van hem wordt aannemelijk gemaakt, dat de verzoeker uitsluitend rechthebbende is.\n4. Wegens verlies van loten of gedeelten van loten, nadat de trekking van de loterij, waarop zij betrekking hebben, reeds heeft plaats gevonden, wordt geen vergoeding verleend, behoudens het bepaalde in het vijfde lid.\n5. In zeer bijzondere gevallen kan de Gouverneur, op voorstel van de Raad van Toezicht en Advies, uitbetaling gelasten, indien de termijn, bedoeld in het eerste lid, is verstreken.",
+   "path": [
+    "Afdeling I",
+    "Afdeling IV"
+   ],
+   "number": "22",
+   "anchor": "21"
+  },
+  {
+   "id": "pb-2026-95-r22",
+   "title": "Artikel 23",
+   "text": "1. De depothouder stelt de uitbetaalde loten op de vervaldag van de onafgehaalde prijzen ter hand aan de Directeur.\n2. Na ontvangst van de uitbetaalde loten, bedoeld in het eerste lid, stelt de Directeur alle uitbetaalde loten ter hand aan de Directeur van de Stichting Overheidsaccountantsbureau. Hij doet hem tevens opgave van het bedrag van de onafgehaalde prijzen.\n3. Bij akkoord-bevinding legt de Directeur van de Stichting Overheidsaccountantsbureau door tussenkomst van de Secretaris-generaal van het Ministerie van Financiën een schriftelijke verklaring over aan de Directeur. Bij niet akkoord-bevinding doet hij daarvan onverwijld mededeling aan de Secretaris-generaal van het Ministerie van Financiën.",
+   "path": [
+    "Afdeling I",
+    "Afdeling IV"
+   ],
+   "number": "23",
+   "anchor": "22"
+  },
+  {
+   "id": "pb-2026-95-r23",
+   "title": "Artikel 24",
+   "text": "Afdeling V\nVan de trekkingen\nDe voorschriften met betrekking tot de wijze waarop en de middelen waarmede de trekkingen moeten plaats vinden worden bij landsbesluit, houdende algemene maatregelen, gegeven.",
+   "path": [
+    "Afdeling I",
+    "Afdeling V"
+   ],
+   "number": "24",
+   "anchor": "23"
+  },
+  {
+   "id": "pb-2026-95-r24",
+   "title": "Artikel 25",
+   "text": "Binnen een week na de trekking legt de Directeur daarvan rekening en verantwoording af aan de Secretaris-generaal van het Ministerie van Financiën.",
+   "path": [
+    "Afdeling I",
+    "Afdeling V"
+   ],
+   "number": "25",
+   "anchor": "24"
+  },
+  {
+   "id": "pb-2026-95-r25",
+   "title": "Artikel 26",
+   "text": "Ten spoedigste na de trekking doet de Directeur een of meer exemplaren van de betrokken trekkingslijst op de snelst mogelijke wijze aan de in de artikelen 11 en 31 bedoelde kassier en depothouder toekomen.",
+   "path": [
+    "Afdeling I",
+    "Afdeling V"
+   ],
+   "number": "26",
+   "anchor": "25"
+  },
+  {
+   "id": "pb-2026-95-r26",
+   "title": "Artikel 27",
+   "text": "Afdeling VI\nVan de loten, de wederverkopers van loten en de depothouders\n1. Het drukken van de loten en van de trekkingslijsten geschiedt door de zorg van de Directeur. De loten worden vóór de uitgifte genummerd en voorzien van het ambtsstempel van de Secretaris-generaal van het Ministerie van Financiën. Alle kosten komen ten laste van de geldmiddelen van de Landsloterij.\n2. Onmiddellijk nadat de voorafgaande trekking heeft plaatsgevonden kan met de uitgifte van de loten een aanvang worden gemaakt.",
+   "path": [
+    "Afdeling I",
+    "Afdeling VI"
+   ],
+   "number": "27",
+   "anchor": "26"
+  },
+  {
+   "id": "pb-2026-95-r27",
+   "title": "Artikel 28",
+   "text": "1. De loten van iedere gewone loterij en die van de bijzondere loterij worden uitgegeven aan de wederverkopers der Landsloterij tegen een bij landsbesluit, houdende algemene maatregelen, vastgestelde inleg.\n2. Aan de wederverkopers worden geen loten uitgegeven dan tegen betaling van de inleg, tenware de Directeur een afwijkende regeling toestaat. In het laatste geval behoeft de Directeur de toestemming van de Raad van Toezicht en Advies.\n3. Bij het toestaan van een afwijkende regeling als in het vorige lid bedoeld, wordt geen langer krediet verleend dan voor de duur van de trekking, waarop de uitgegeven loten betrekking hebben.",
+   "path": [
+    "Afdeling I",
+    "Afdeling VI"
+   ],
+   "number": "28",
+   "anchor": "27"
+  },
+  {
+   "id": "pb-2026-95-r28",
+   "title": "Artikel 29",
+   "text": "1. Om als wederverkoper te worden toegelaten dienen belanghebbenden zich schriftelijk te wenden tot de Raad van Toezicht en Advies.\n2. De uitgifte van loten aan de wederverkopers rechtstreeks of door tussenkomst van depothouders geschiedt door de Raad van Toezicht en Advies, na overleg met de Directeur.\n3. Bij de uitgifte van loten wordt voorrang verleend aan de wederverkopers, die minder vermogend zijn. Tevens zal naar billijkheid rekening worden gehouden met de bestaande vraag naar de wederverkoop van loten van de min- of onvermogenden. Aan een wederverkoper worden niet meer dan 75 loten per trekking uitgegeven.\n4. Kunnen niet alle loten op de in het derde lid bepaalde wijze worden uitgegeven, dan kan de Raad van Toezicht en Advies, na overleg met de Directeur, overgaan tot uitgifte van een groter aantal loten aan een wederverkoper.",
+   "path": [
+    "Afdeling I",
+    "Afdeling VI"
+   ],
+   "number": "29",
+   "anchor": "28"
+  },
+  {
+   "id": "pb-2026-95-r29",
+   "title": "Artikel 30",
+   "text": "Jaarlijks legt de Directeur in de maand januari een door de Raad van Toezicht en Advies geviseerde lijst, houdende een opsomming van de namen van de wederverkopers, hun woonplaatsen, alsmede het aantal van de aan hen over het afgelopen dienstjaar in iedere loterij uitgegeven loten, door tussenkomst van de Secretaris-generaal van het Ministerie van Financiën, over aan de Gouverneur ter publicatie in het blad, waarin van Landswege de officiële berichten worden geplaatst.",
+   "path": [
+    "Afdeling I",
+    "Afdeling VI"
+   ],
+   "number": "30",
+   "anchor": "29"
+  },
+  {
+   "id": "pb-2026-95-r30",
+   "title": "Artikel 31",
+   "text": "(vervallen)",
+   "path": [
+    "Afdeling I",
+    "Afdeling VI"
+   ],
+   "number": "31",
+   "anchor": "30"
+  },
+  {
+   "id": "pb-2026-95-r31",
+   "title": "Artikel 32",
+   "text": "1. De niet verkochte loten kunnen tot en met de dag vóór de trekking bij de Directeur worden ingeleverd tegen teruggave van de inleg.\n2. Tenminste één uur vóór de aanvang van de trekking stelt de Directeur alle onverkochte loten of gedeelten van loten ter hand aan de Directeur van de Stichting Overheidsaccountantsbureau benevens een door hem ondertekende met inkt geschreven lijst, bevattende de nummers van die loten en indien het gedeelten van loten betreft bovendien de hoegrootheid van die gedeelten.\n3. De onverkochte loten of gedeelten van loten worden door de Directeur van de Stichting Overheidsaccountantsbureau vóór de trekking van een vernietigingsstempel voorzien.\n4. (vervallen)\n5. (vervallen)\n6. De prijzen of premies, welke op de onverkochte loten of gedeelten van loten vallen, blijven ten bate van de Landsloterij.",
+   "path": [
+    "Afdeling I",
+    "Afdeling VI"
+   ],
+   "number": "32",
+   "anchor": "31"
+  },
+  {
+   "id": "pb-2026-95-r32",
+   "title": "Artikel 33",
+   "text": "Afdeling VII\nVan de reserve van de Landsloterij\n1. Uit de opbrengst van de Landsloterij wordt een bedrag gereserveerd, tenminste gelijk aan het totaal bedrag, dat bestemd is voor de uitkering aan prijzen en premies voor de gewone trekking.\n2. Het bedrag bedoeld in het vorige lid wordt op een afzonderlijke rekening „Waarborgfonds voor de Uitkering van Prijzen en Premies Landsloterij” gedeponeerd bij een plaatselijke bank, dan wel belegd in staatspapieren, en dient ter zekerheidstelling voor de uitbetaling van de prijzen en premies.",
+   "path": [
+    "Afdeling I",
+    "Afdeling VII"
+   ],
+   "number": "33",
+   "anchor": "32"
+  },
+  {
+   "id": "pb-2026-95-r33",
+   "title": "Artikel 34",
+   "text": "Afdeling VIII\nVan de verdeling van de opbrengst van de Landsloterij\n1. De opbrengst van de Landsloterij is bestemd om aan rechtspersoonlijkheid bezittende verenigingen of stichtingen, uitsluitend strekkend tot een liefdadig doel of ter bevordering van wetenschap, kunst of ander algemeen belang, jaarlijkse dan wel eenmalige uitkeringen te doen.\n2. Bij het doen van uitkeringen wordt naar billijkheid rekening gehouden met de behoeften van de in het eerste lid bedoelde rechtspersonen.\n3. Het deel van de opbrengst van de Landsloterij, dat in een dienstjaar niet is uitgekeerd, wordt op een afzonderlijke rekening „Reserve Uitkeringen Landsloterij˝ bij een plaatselijke bank gedeponeerd dan wel belegd in staatspapieren.",
+   "path": [
+    "Afdeling I",
+    "Afdeling VIII"
+   ],
+   "number": "34",
+   "anchor": "33"
+  },
+  {
+   "id": "pb-2026-95-r34",
+   "title": "Artikel 35",
+   "text": "1. Ter verkrijging van een jaarlijkse dan wel een eenmalige uitkering of verhoging van een reeds toegekende uitkering in enig dienstjaar kunnen door de in artikel 34 bedoelde rechtspersonen verzoekschriften bij de Gouverneur worden ingediend onder overlegging van een begroting van baten en lasten.\n2. Geen verzoek wordt ingewilligd dan nadat door de Directeur van de Stichting Overheidsaccountantsbureau schriftelijk rapport is uitgebracht.\n3. De rechtspersonen zijn verplicht ter zake van hun verzoeken aan de Directeur van de Stichting Overheidsaccountantsbureau of aan degene, die hem van zijnentwege vervangt, inzage te geven in hun boekhouding en administratie in de ruimste zin en hem daarbij elke gewenste inlichting en hulp te verschaffen. Deze verplichting blijft voortbestaan zolang een uitkering wordt genoten.\n4. De Gouverneur zendt het verzoek, vergezeld van het accountantsrapport, aan de Raad van Toezicht en Advies.",
+   "path": [
+    "Afdeling I",
+    "Afdeling VIII"
+   ],
+   "number": "35",
+   "anchor": "34"
+  },
+  {
+   "id": "pb-2026-95-r35",
+   "title": "Artikel 36",
+   "text": "1. Jaarlijks vóór 1 april dienen de voor een uitkering in aanmerking komende rechtspersonen als bedoeld in artikel 35 een rekening van baten en lasten over het voorafgegane kalenderjaar in te zenden aan de Raad van Toezicht en Advies. De Raad van Toezicht en Advies zendt deze rekeningen door tussenkomst van de Secretaris-generaal van het Ministerie van Financiën aan de Directeur van de Stichting Overheidsaccountantsbureau.\n2. De Directeur van de Stichting Overheidsaccountantsbureau doet deze rekeningen minstens eenmaal in drie jaar onderzoeken en brengt van zijn bevindingen schriftelijk rapport uit aan de Secretaris-generaal van het Ministerie van Financiën onder toezending van een afschrift aan de Gouverneur en de Algemene Rekenkamer.\n3. De Gouverneur zendt het accountantsrapport bedoeld in het tweede lid aan de Raad van Toezicht en Advies.\n4. Rechtspersonen, die de gegevens, als in het eerste lid bedoeld, niet vóór 1 maart van enig jaar hebben ingediend, kunnen voor dat jaar niet voor enige uitkering in aanmerking komen, tenzij zij vóór 1 april daaraanvolgend ten genoegen van de Raad van Toezicht en Advies hebben aangetoond, daartoe buiten hun schuld niet in staat te zijn, in welk geval de termijn van indiening wordt verlengd tot 1 mei van datzelfde jaar.",
+   "path": [
+    "Afdeling I",
+    "Afdeling VIII"
+   ],
+   "number": "36",
+   "anchor": "35"
+  },
+  {
+   "id": "pb-2026-95-r36",
+   "title": "Artikel 37",
+   "text": "1. Uit de krachtens het bepaalde in de artikelen 35 en 36 ter beschikking staande gegevens wordt door de Gouverneur op voorstel van de Raad van Toezicht en Advies een lijst samengesteld, welke in de eerstvolgende begroting van de Landsloterij wordt opgenomen.",
+   "path": [
+    "Afdeling I",
+    "Afdeling VIII"
+   ],
+   "number": "37",
+   "anchor": "36"
+  },
+  {
+   "id": "pb-2026-95-r37",
+   "title": "Artikel 38",
+   "text": "Afdeling IX\nVan de Raad van Toezicht en Advies\n1. De Raad van Toezicht en Advies is samengesteld uit een voorzitter en ten hoogste zeven leden. De procureur-generaal en de Secretaris-generaal van het Ministerie van Financiën zijn ambtshalve lid. De Voorzitter en de overige leden worden benoemd en ontslagen door de Gouverneur. De benoeming geschiedt telkens voor de tijd van drie jaar. Een lid, dat ter vervulling van een tussentijds opengevallen plaats wordt benoemd, treedt af op het tijdstip, waarop diegene, in wiens plaats hij is benoemd, had moeten aftreden.\n2. Aan de Raad wordt een secretaris toegevoegd, die door de Gouverneur wordt benoemd en ontslagen.",
+   "path": [
+    "Afdeling I",
+    "Afdeling IX"
+   ],
+   "number": "38",
+   "anchor": "37"
+  },
+  {
+   "id": "pb-2026-95-r38",
+   "title": "Artikel 39",
+   "text": "Behalve de aan de Raad van Toezicht en Advies toegekende bevoegdheden en opgelegde verplichtingen, ziet deze toe op de nauwkeurige naleving van de bepalingen van deze landsverordening en van de landsbesluiten, houdende algemene maatregelen, welke ter uitvoering van de bepalingen van deze landsverordening mochten zijn of worden gegeven.",
+   "path": [
+    "Afdeling I",
+    "Afdeling IX"
+   ],
+   "number": "39",
+   "anchor": "38"
+  },
+  {
+   "id": "pb-2026-95-r39",
+   "title": "Artikel 40",
+   "text": "Jaarlijks, nadat de rekening van de Landsloterij is vastgesteld, stelt de Directeur een jaarverslag samen betreffende de werkzaamheden en de uitkomsten van de Landsloterij over het afgelopen dienstjaar, hetwelk na te zijn geviseerd door de Voorzitter van de Raad van Toezicht en Advies, wordt aangeboden aan de Gouverneur en aan de Staten.",
+   "path": [
+    "Afdeling I",
+    "Afdeling IX"
+   ],
+   "number": "40",
+   "anchor": "39"
+  },
+  {
+   "id": "pb-2026-95-r40",
+   "title": "Artikel 41",
+   "text": "Het presentiegeld voor het bijwonen van de vergaderingen van de Raad van Toezicht en Advies door de leden, alsmede de vergoeding aan de secretaris worden bij landsbesluit, houdende algemene maatregelen, geregeld en komen ten laste van de geldmiddelen van de Landsloterij.",
+   "path": [
+    "Afdeling I",
+    "Afdeling IX"
+   ],
+   "number": "41",
+   "anchor": "40"
+  },
+  {
+   "id": "pb-2026-95-r41",
+   "title": "Artikel 41a",
+   "text": "(vervallen)",
+   "path": [
+    "Afdeling I",
+    "Afdeling IX"
+   ],
+   "number": "41a",
+   "anchor": "41"
+  },
+  {
+   "id": "pb-2026-95-r42",
+   "title": "Artikel 42",
+   "text": "In geval van afwezigheid of ontstentenis van de Voorzitter wordt hij vervangen door het oudste lid naar reden van benoeming.",
+   "path": [
+    "Afdeling I",
+    "Afdeling IX"
+   ],
+   "number": "42",
+   "anchor": "42"
+  },
+  {
+   "id": "pb-2026-95-r43",
+   "title": "Artikelen 43 tot en met 45",
+   "text": "Overgangsbepalingen\n(vervallen)",
+   "path": [
+    "Afdeling I",
+    "Afdeling IX"
+   ],
+   "number": "",
+   "anchor": "43"
+  },
+  {
+   "id": "pb-2026-95-r44",
+   "title": "Artikel 46",
+   "text": "Slotbepaling\n1. Deze landsverordening wordt aangehaald als: Landsloterijverordening 1949.\n2. (vervallen)",
+   "path": [
+    "Afdeling I",
+    "Afdeling IX"
+   ],
+   "number": "46",
+   "anchor": "44"
+  }
+ ]
+}

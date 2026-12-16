@@ -1,0 +1,57 @@
+{
+ "law_info": {
+  "name": "Landsbesluit wettelijke rente",
+  "slug": "pb-2026-122",
+  "citation": "P.B. 2026, no. 122 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-wettelijke-rente/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/122-GT.-Lb-wettelijke-rente.pdf",
+  "article_count": 4,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 122 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Justitie",
+   "Datum ondertekening": "06-05-2026",
+   "Datum inwerktreding": "01-01-2001",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK I Recht)"
+  },
+  "content_sha256": "bebfba7c0830b5cac6d827e2ce4b149fe2015b2d45695bb1338f4231b991f981",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Bestuur en recht",
+  "klapper_chapter": "I"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-122-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n01-01-2001 | n.v.t | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 122 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-122-r2",
+   "title": "Artikel 1",
+   "text": "1. De wettelijke rente, bedoeld in artikel 120 van Boek 6 van het Burgerlijk Wetboek wordt tweemaal per jaar bepaald op de wijze als in de volgende leden beschreven.\n2. Met ingang van 1 januari tot en met 30 juni van ieder jaar wordt de hoogte van de wettelijke rente uitgedrukt in het percentage, gelijk aan dat van de beleningsrente, zoals vastgesteld door de directie van de Centrale Bank van Curaçao en Sint Maarten op 1 december van het voorgaande jaar, vermeerderd met twee.\n3. Met ingang van 1 juli tot en met 31 december van ieder jaar wordt de hoogte van de wettelijke rente uitgedrukt in het percentage, gelijk aan dat van de beleningsrente, zoals vastgesteld door de in het vorige lid bedoelde directie op 1 juni van het lopende jaar vermeerderd met twee.\n4. Indien op 1 december of 1 juni van enig jaar de beleningsrente als bedoeld in de beide voorgaande leden niet wordt vastgesteld, wordt in plaats daarvan als uitgangspunt genomen het percentage, zoals dit luidt op de eerstvolgende dag na 1 december, onderscheidenlijk 1 juni, waarop de beleningsrente wel wordt vastgesteld.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-122-r3",
+   "title": "Artikel 2",
+   "text": "(vervallen)",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  },
+  {
+   "id": "pb-2026-122-r4",
+   "title": "Artikel 3",
+   "text": "Dit landsbesluit, houdende algemene maatregelen, wordt aangehaald als: Landsbesluit wettelijke rente.",
+   "path": [],
+   "number": "3",
+   "anchor": "4"
+  }
+ ]
+}

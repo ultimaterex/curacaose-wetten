@@ -1,0 +1,73 @@
+{
+ "law_info": {
+  "name": "Landsbesluit invoerverbod asbest",
+  "slug": "pb-2026-107",
+  "citation": "P.B. 2026, no. 107 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-invoerverbod-asbest/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/06/107-GT.-Landsbesluit-invoerverbod-asbest.pdf",
+  "article_count": 6,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 107 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "10-05-2008",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VII Openbare gezondheid )"
+  },
+  "content_sha256": "f9ceb3fd4cbdbc38a5fe6839231dc01287c6f68edd0d846e34fe42b215e13c65",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare gezondheid",
+  "klapper_chapter": "VII"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-107-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n10-05-2008 | 21-04-2008 | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 107 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-107-r2",
+   "title": "Artikel 1",
+   "text": "Het is verboden asbest en asbesthoudende waren in Curaçao in te voeren.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-107-r3",
+   "title": "Artikel 2",
+   "text": "Het verbod, bedoeld in artikel 1, is niet van toepassing ten aanzien van asbest dat deel uitmaakt van verhuisgoederen in de zin van artikel 35 van de Landsverordening tarief van invoerrechten , die worden ingevoerd.",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  },
+  {
+   "id": "pb-2026-107-r4",
+   "title": "Artikel 3",
+   "text": "De Minister kan ontheffing van het verbod, bedoeld in artikel 1, verlenen ingeval het producten betreft die asbest bevatten waarvoor naar het oordeel van de Minister in technische zin geen alternatieven bestaan.",
+   "path": [],
+   "number": "3",
+   "anchor": "4"
+  },
+  {
+   "id": "pb-2026-107-r5",
+   "title": "Artikel 4",
+   "text": "(vervallen)",
+   "path": [],
+   "number": "4",
+   "anchor": "5"
+  },
+  {
+   "id": "pb-2026-107-r6",
+   "title": "Artikel 5",
+   "text": "Dit landsbesluit, houdende algemene maatregelen, wordt aangehaald als: Landsbesluit invoerverbod asbest.",
+   "path": [],
+   "number": "5",
+   "anchor": "6"
+  }
+ ]
+}

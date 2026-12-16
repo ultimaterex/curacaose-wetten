@@ -632,6 +632,27 @@
   "category": "Bestuur en recht"
  },
  {
+  "name": "Advocatenlandsverordening 1959",
+  "slug": "pb-2026-66",
+  "citation": "P.B. 2026, no. 66 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/advocatenlandsverordening-1959/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/04/66-GT.-Advocatenlandsverordening-1959-1.pdf",
+  "article_count": 56,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 66 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Justitie",
+   "Datum ondertekening": "13-11-2025",
+   "Datum inwerktreding": "15-01-1960",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XV Justitie )"
+  },
+  "content_sha256": "36c3f1da391de888e22f00f0e6cb66e596881d8edcf173b676fb291841d97a95",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Justitie",
+  "klapper_chapter": "XV"
+ },
+ {
   "name": "Aftrekregeling voor een specifieke categorie buitenlandse belastingplichtigen",
   "official_title": "MINISTERIËLE BESCHIKKING met algemene werking van de 29ste mei 1998 ter uitvoering van artikel 58, eerste lid, letter a, van de Landsverordening op de inkomstenbelasting 1943 (P.B. 1956, no. 9) en artikel 22 van de Landsverordening op de loonbelasting 1976 (P.B. 1975, no. 254)",
   "slug": "cvdr143604-1",
@@ -746,6 +767,27 @@
   "sha256": "d9ee93359ca3efa3b839809c1b8306f9cb90e5395a2dba1743ddbc995457baa8",
   "article_count": 342,
   "category": "Financiën en economie"
+ },
+ {
+  "name": "Ambts- en geweldinstructie KPC",
+  "slug": "pb-2026-105",
+  "citation": "P.B. 2026, no. 105 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/ambts-en-geweldinstructie-kpc/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/06/105GT-Ambts-en-geweldinstructie-KPC.pdf",
+  "article_count": 55,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 105 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Ministeriële regeling met algemene werking",
+   "Ministerie": "Justitie",
+   "Datum ondertekening": "22-05-2026",
+   "Datum inwerktreding": "18-08-2001",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK V Openbare orde )"
+  },
+  "content_sha256": "82ecccb2b0eb53bd8c13bb3df2802f90bf05717879380211f41c6f4b41b29035",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare orde en veiligheid",
+  "klapper_chapter": "V"
  },
  {
   "name": "Arbeidsbesluit hotels, restaurants en casino’s 2000",
@@ -3728,6 +3770,27 @@
   "category": "Burgerlijk recht"
  },
  {
+  "name": "Besluit huwelijksgoederenregister",
+  "slug": "pb-2026-130",
+  "citation": "P.B. 2026, no. 130 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/besluit-huwelijksgoederenregister/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/130-GT.-Besluit-huwelijksgoederenregister.pdf",
+  "article_count": 7,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 130 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Justitie",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "24-02-2001",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK I Recht)"
+  },
+  "content_sha256": "b7b9542e3b35b8b32d1516166f0abe1a7512353eeb3475963407c4082b55a110",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Bestuur en recht",
+  "klapper_chapter": "I"
+ },
+ {
   "name": "Besluit inschrijving arbeidskrachten",
   "official_title": "BESLUIT van den 5den april 1946 ter uitvoering van artikel 3, lid 2 en artikel 9, lid 1a, 1d en 1e van de \"Landsverordening tot inschrijving van arbeidskrachten 1945\" (P.B. 1945, no. 106), zooals aangevuld bij de Landsverordening van den 12den januari 1946 (P.B. 1946 no. 1)",
   "slug": "cvdr143665-1",
@@ -3895,6 +3958,27 @@
   "category": "Onderwijs en erediensten"
  },
  {
+  "name": "Besluit ter uitvoering van artikel 24 van de Landsloterijverordening 1949",
+  "slug": "pb-2026-124",
+  "citation": "P.B. 2026, no. 124 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/besluit-ter-uitvoering-van-artikel-24-van-de-landsloterijverordening-1949/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/124-GT.-Besluit-tuv-art-24-Landsloterijverordening-1949.pdf",
+  "article_count": 13,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 124 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "11-05-2026",
+   "Datum inwerktreding": "01-03-1952",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "afda3c80eb70b178fedf060f06e5f305a0a2b7d211dc391f159632c21c2a58dd",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ {
   "name": "Besluit ter uitvoering van artikel 4, lid 6 van de “Stuwadoorslandsverordening 1946”",
   "slug": "pb-2026-48",
   "citation": "P.B. 2026, no. 48 (GT)",
@@ -3914,6 +3998,27 @@
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XI"
+ },
+ {
+  "name": "Besluit ter uitvoering van de Gedistilleerdverordening 1908",
+  "slug": "pb-2026-121",
+  "citation": "P.B. 2026, no. 121 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/besluit-ter-uitvoering-van-de-gedistilleerdverordening-1908/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/121-GT.-Besluit-tuv-Gedistilleerdverordening-1908.pdf",
+  "article_count": 16,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 121 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "06-05-2026",
+   "Datum inwerktreding": "01-01-1909",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IV Belastingen)"
+  },
+  "content_sha256": "00fc368f23de812b9ad4009b234a57bec5318f873a8997093f26dcf277cdc356",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
  },
  {
   "name": "BESLUIT ter uitvoering van de Successiebelastingverordening 1908 (P.B. 1908, no. 48)",
@@ -4741,6 +4846,27 @@
   "category": "Personeel en organisatie"
  },
  {
+  "name": "Bingo- en Bon ku ne-besluit",
+  "slug": "pb-2026-135",
+  "citation": "P.B. 2026, no. 135 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/bingo-en-bon-ku-ne-besluit/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/135-GT.-Bingo-en-Bon-ku-ne-besluit.pdf",
+  "article_count": 27,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 135 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "28-05-2026",
+   "Datum inwerktreding": "10-10-1989",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "131f533e2b99f41bd3ce2607e6b7ea7f0a45c315e82666513f53ab782eade335",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ {
   "name": "Binnenvaartverordening Curaçao",
   "slug": "pb-2025-37",
   "citation": "P.B. 2025, no. 37 (GT)",
@@ -5151,6 +5277,27 @@
   "sha256": "fe6df079e355ae04040a6b8dc5ee09545ee9401fdfa372a7abcd53f9284ca8f9",
   "article_count": 39,
   "category": "Bestuur en recht"
+ },
+ {
+  "name": "Crematielandsverordening",
+  "slug": "pb-2026-73",
+  "citation": "P.B. 2026, no. 73 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/crematielandsverordening/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/04/73GT.-Crematielandsverordening.pdf",
+  "article_count": 39,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 73 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Gezondheid, Milieu & Natuur",
+   "Datum ondertekening": "16-04-2025",
+   "Datum inwerktreding": "30-12-1989",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VII Openbare gezondheid )"
+  },
+  "content_sha256": "b723ba530fc5ac587765eab4cdfd92fd5e97e7c849a7a66e40e1e7c9c39d2bd3",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare gezondheid",
+  "klapper_chapter": "VII"
  },
  {
   "name": "Curacaosch strandvonderij-besluit",
@@ -5767,6 +5914,27 @@
   "sha256": "6bdf913553bafb2affa16c69f7d5dfa4d857e6a0b1d1dfc352dcaaa4c0904ffb",
   "article_count": 283,
   "category": "Burgerlijk recht"
+ },
+ {
+  "name": "Faillissementsbesluit 1931",
+  "slug": "pb-2026-129",
+  "citation": "P.B. 2026, no. 129 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/faillissementsbesluit-1931/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/129-GT.-Faillisementsbesluit.pdf",
+  "article_count": 288,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 129 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Justitie",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "01-07-1932",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK X Economische aangelegenheden)"
+  },
+  "content_sha256": "2829830771abae2c17809e7937bd074598da99199e8464caeb1d8bc84f7df834",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Burgerlijk recht",
+  "klapper_chapter": "X"
  },
  {
   "name": "Garantieverordening Winstbelasting 1993",
@@ -11260,6 +11428,48 @@
   "category": "Algemeen"
  },
  {
+  "name": "Landsbesluit invoerverbod asbest",
+  "slug": "pb-2026-107",
+  "citation": "P.B. 2026, no. 107 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-invoerverbod-asbest/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/06/107-GT.-Landsbesluit-invoerverbod-asbest.pdf",
+  "article_count": 6,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 107 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "10-05-2008",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VII Openbare gezondheid )"
+  },
+  "content_sha256": "f9ceb3fd4cbdbc38a5fe6839231dc01287c6f68edd0d846e34fe42b215e13c65",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare gezondheid",
+  "klapper_chapter": "VII"
+ },
+ {
+  "name": "Landsbesluit Inzamelgebied afvalstoffenbelasting",
+  "slug": "pb-2026-84",
+  "citation": "P.B. 2026, no. 84 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-inzamelgebied-afvalstoffenbelasting/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/84-GT.-Lb-Inzamelgebied-afvalstoffenbelasting.pdf",
+  "article_count": 9,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 84 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "18-11-2025",
+   "Datum inwerktreding": "01-01-1996",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK IV Belastingen )"
+  },
+  "content_sha256": "a15b8ab90479834d10fe4f0a8c624f0d2cc5c7d124339999bd65041e099ec777",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
+ },
+ {
   "name": "Landsbesluit ISBN-nummers",
   "official_title": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN, van de 30ste november 1999 ter uitvoering van artikel 25a van de Auteursverordening 1913 (P.B. 1913, no. 3) (Landsbesluit ISBN-nummers).",
   "slug": "cvdr145001-1",
@@ -11871,6 +12081,27 @@
   "status": "Publicatieversie. Controleer toepassingsgebied, inwerkingtreding en latere wijzigingen.",
   "category": "Arbeid",
   "klapper_chapter": "XII"
+ },
+ {
+  "name": "Landsbesluit ontplofbare stoffen Curaçao 1963",
+  "slug": "pb-2026-79",
+  "citation": "P.B. 2026, no. 79 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-ontplofbare-stoffen-curacao-1963/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/04/79-GT.-Lb-ontplofbare-stoffen-Curacao-1963-1.pdf",
+  "article_count": 57,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 79 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Justitie",
+   "Datum ondertekening": "13-11-2025",
+   "Datum inwerktreding": "28-06-1963",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK VIII Openbare veiligheid)"
+  },
+  "content_sha256": "ffb71ca25916c6f18149f36596a7722bcf898ca1b8cf24003d963ec2bb7ca456",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare orde en veiligheid",
+  "klapper_chapter": "VIII"
  },
  {
   "name": "Landsbesluit op het ter beschikking stellen arbeidskrachten",
@@ -12596,6 +12827,27 @@
   "category": "Financiën en economie"
  },
  {
+  "name": "Landsbesluit Raad van Onderwijs en Arbeidsmarkt",
+  "slug": "pb-2019-20",
+  "citation": "P.B. 2019, no. 20",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-raad-van-onderwijs-en-arbeidsmarkt/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2019/07/20._Lb._Raad_van_Onderwijs_en_Arbeidsmarkt.pdf",
+  "article_count": 21,
+  "register_info": {
+   "Publicatienummer": "P.B. 2019, no. 20",
+   "Categorie": "Landsbesluit",
+   "Ministerie": "Onderwijs, Wetenschap, Cultuur & Sport",
+   "Datum ondertekening": "09-04-2019",
+   "Datum inwerktreding": "09-04-2019",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XIII Volksontwikkeling en opvoeding. erediensten)"
+  },
+  "content_sha256": "fc18d2e63efead334413652e809f5658f8b82e523559e15f4df76337885c356f",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Arbeid",
+  "klapper_chapter": "XIII"
+ },
+ {
   "name": "Landsbesluit radio-elektrische inrichtingen",
   "official_title": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN, van de 16de januari 1998 ter uitvoering van de artikelen 13 tot en met 16, 31 en 33 van de Landsverordening op de telecommunicatievoorzieningen (P.B. 1995, no. 196)",
   "slug": "cvdr144093-1",
@@ -13123,6 +13375,27 @@
   "category": "Maatschappelijke zorg en welzijn"
  },
  {
+  "name": "Landsbesluit Toezichtkosten Casinowezen.",
+  "slug": "pb-2026-93",
+  "citation": "P.B. 2026, no. 93 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-toezichtkosten-casinowezen/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/93-GT.-Lb-Toezichtkosten-Casinowezen.pdf",
+  "article_count": 13,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 93 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "01-04-2026",
+   "Datum inwerktreding": "01-01-2002",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "1996a55a0b8d5575a572ce3aa4ea66272b6d20adeed83d2d82e6a737b9e5a9d8",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ {
   "name": "Landsbesluit toezichtskosten verzekeringsbedrijf",
   "slug": "pb-2022-97",
   "citation": "P.B. 2022, no. 97 (GT)",
@@ -13165,6 +13438,27 @@
    "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VI Openbare Zedelijkheid)"
   },
   "content_sha256": "f24bdace1a8eaadc1afe12c83fa9c4086b0b2ec44bf65924f14a3ce4d7b6f2a7",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ {
+  "name": "Landsbesluit trekkingsprocedure Wega di Number Kòrsou",
+  "slug": "pb-2026-147",
+  "citation": "P.B. 2026, no. 147 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-trekkingsprocedure-wega-di-number-korsou/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/147-GT.-Landsbesluit.-trekkingsprocedure-WNK.pdf",
+  "article_count": 11,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 147 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "28-05-2026",
+   "Datum inwerktreding": "18-07-1996",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "525bb630cfe6b5e6964b3bc48fd709a92b23ab0a690b75939ead55aa95f58659",
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Openbare zedelijkheid",
   "klapper_chapter": "VI"
@@ -15497,6 +15791,27 @@
   "category": "Burgerlijk recht"
  },
  {
+  "name": "Landsbesluit voorkoming zeeverontreiniging door olie",
+  "slug": "pb-2026-76",
+  "citation": "P.B. 2026, no. 76 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-voorkoming-zeeverontreiniging-door-olie/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/04/76-GT.-Lb.-voorkoming-zeeverontreiniging-door-olie-1.pdf",
+  "article_count": 15,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 76 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Gezondheid, Milieu & NatuurVerkeer, Vervoer & Ruimtelijke Planning",
+   "Datum ondertekening": "28-11-2025",
+   "Datum inwerktreding": "20-01-1978",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VII Openbare gezondheid )"
+  },
+  "content_sha256": "4a43369d615bacc1418dd5d5e3eb1237a4088b2ad161694c48f3903a42bf5dde",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare gezondheid",
+  "klapper_chapter": "VII"
+ },
+ {
   "name": "Landsbesluit voorlopige akten van de burgerlijke stand",
   "slug": "pb-2025-48",
   "citation": "P.B. 2025, no. 48 (GT)",
@@ -15609,6 +15924,27 @@
   "sha256": "8f5f9b27e01eb8a5c0cd6cfd9c608bfce314b3555c5bea55ab0b3aa4de51659c",
   "article_count": 3,
   "category": "Burgerlijk recht"
+ },
+ {
+  "name": "Landsbesluit wettelijke rente",
+  "slug": "pb-2026-122",
+  "citation": "P.B. 2026, no. 122 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-wettelijke-rente/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/122-GT.-Lb-wettelijke-rente.pdf",
+  "article_count": 4,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 122 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Justitie",
+   "Datum ondertekening": "06-05-2026",
+   "Datum inwerktreding": "01-01-2001",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK I Recht)"
+  },
+  "content_sha256": "bebfba7c0830b5cac6d827e2ce4b149fe2015b2d45695bb1338f4231b991f981",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Bestuur en recht",
+  "klapper_chapter": "I"
  },
  {
   "name": "Landsbesluit zoetstoffen in levensmiddelen",
@@ -15773,6 +16109,48 @@
   "klapper_chapter": "XII"
  },
  {
+  "name": "Landsbesluit, houdende algemene maatregelen ter uitvoering van artikel 3 bis lid 4 van de Loterijverordening 1909",
+  "slug": "pb-2026-146",
+  "citation": "P.B. 2026, no. 146 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-3-bis-lid-4-van-de-loterijverordening-1909/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/146-GT.-Lbham-tuv-art-3-bis-lid-4-Loterijverordening-1909.pdf",
+  "article_count": 4,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 146 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "28-05-2026",
+   "Datum inwerktreding": "01-01-1987",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "ce6abb588b686bafaeef25d2bb1f248860e00b9270e3feb55fcf357f138d8c69",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ {
+  "name": "Landsbesluit, houdende algemene maatregelen ter uitvoering van artikel 3 bis, lid 2 van de Loterijverordening 1909",
+  "slug": "pb-2026-145",
+  "citation": "P.B. 2026, no. 145 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-3-bis-lid-2-van-de-loterijverordening-1909/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/145-GT.-Lbham-tuv-art-3-bis-lid-2-Loterijverordening-1909.pdf",
+  "article_count": 10,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 145 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "01-01-1987",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "81964adac93c7045c56528570fa581c981ac1713ddbb951bba9ceaa2b349d615",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ {
   "name": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN van de 10de december 1993 tot vaststelling van het tijdstip vòòr hetwelk de eilandsverordening van het eilandgebied St. Maarten tot wijziging van de eilandsverordening van de 25ste mei 1965 regelende de heffing van opcenten op de aanslagen in de inkomstenbelasting en de winstbelasting, waarbij de opcenten op de aanslagen in de inkomstenbelasting ingaande 1 januari 1994 op 30 zijn gebracht, moet zijn afgekondigd.",
   "official_title": "LANDSBESLUIT, HOUDENDE ALGEMENE MAATREGELEN van de 10de december 1993 tot vaststelling van het tijdstip vòòr hetwelk de eilandsverordening van het eilandgebied St. Maarten tot wijziging van de eilandsverordening van de 25ste mei 1965 regelende de heffing van opcenten op de aanslagen in de inkomstenbelasting en de winstbelasting, waarbij de opcenten op de aanslagen in de inkomstenbelasting ingaande 1 januari 1994 op 30 zijn gebracht, moet zijn afgekondigd.",
   "slug": "cvdr144768-1",
@@ -15896,6 +16274,90 @@
   "klapper_chapter": "V"
  },
  {
+  "name": "Landsbesluit, houdende algemene maatregelen, ter uitvoering van artikel 1, tweede lid, onder g, van de Landsverordening afvalstoffenbelasting en reinigingsrechten",
+  "slug": "pb-2026-82",
+  "citation": "P.B. 2026, no. 82 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-1-tweede-lid-onder-g-van-de-landsverordening-afvalstoffenbelasting-en-reinigingsrechten/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/82-GT.-Lbham-tuv-art-1-lid-2-ond-g-Lvo-afvalstoffenbelasting-en-reinigingsrechten.pdf",
+  "article_count": 4,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 82 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "18-11-2025",
+   "Datum inwerktreding": "01-01-1996",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK IV Belastingen )"
+  },
+  "content_sha256": "3037385346dcdb837c2bc0b93540b0887813de743a71f941a71e80f5916844d8",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
+ },
+ {
+  "name": "Landsbesluit, houdende algemene maatregelen, ter uitvoering van artikel 1, tweede lid, onder j en k, van de Landsverordening afvalstoffenbelasting en reinigingsrechten",
+  "slug": "pb-2026-83",
+  "citation": "P.B. 2026, no. 83 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-1-tweede-lid-onder-j-en-k-van-de-landsverordening-afvalstoffenbelasting-en-reinigingsrechten/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/83-GT.-Lbham-tuv-art-1-lid-2-ond-j-en-k-Lvo-afvalstoffenbelasting-en-reinigingsrechten.pdf",
+  "article_count": 4,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 83 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "18-11-2025",
+   "Datum inwerktreding": "01-01-1996",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK IV Belastingen )"
+  },
+  "content_sha256": "3d0ce59d05f466c8e475307291b16d38118ffe28883d1c8de61dabd8974a11d4",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
+ },
+ {
+  "name": "Landsbesluit, houdende algemene maatregelen, ter uitvoering van artikel 11 bis lid 1e van de Loterijverordening 1909",
+  "slug": "pb-2026-148",
+  "citation": "P.B. 2026, no. 148 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-11-bis-lid-1e-van-de-loterijverordening-1909/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/148-GT.-Lbham-tuv-art-11-bis-lid-1e-Loterijverordening-1909.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 148 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "28-05-2026",
+   "Datum inwerktreding": "17-04-1998",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "d2d8683c0bf271ebe5a3894f6dcfdc6c279a63e8f3714661ff7e5ae07479e7aa",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ {
+  "name": "Landsbesluit, houdende algemene maatregelen, ter uitvoering van artikel 13, vijfde lid van de landsverordening Algemene Ouderdomsverzekering",
+  "slug": "pb-2026-110",
+  "citation": "P.B. 2026, no. 110 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-13-vijfde-lid-van-de-landsverordening-algemene-ouderdomsverzekering/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/06/110-GT.-Lbham-tuv-art-13-lid-5-Lv.-AOV-1.pdf",
+  "article_count": 5,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 110 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "07-04-1979",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XII Maatschappelijke zorg; verzekeringswezen)"
+  },
+  "content_sha256": "72cb9d92c0b96a02296797ad0f3932c4708799e524bce819f08386ad37bc6ae0",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Maatschappelijke zorg en welzijn",
+  "klapper_chapter": "XII"
+ },
+ {
   "name": "Landsbesluit, houdende algemene maatregelen, ter uitvoering van artikel 15, vijfde lid van de Landsverordening Casinowezen Curaçao",
   "slug": "pb-2026-202",
   "citation": "P.B. 2026, no. 202 (GT)",
@@ -15936,6 +16398,48 @@
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Openbare gezondheid",
   "klapper_chapter": "VII"
+ },
+ {
+  "name": "Landsbesluit, houdende algemene maatregelen, ter uitvoering van artikel 27 van de IJklandsverordening 1956",
+  "slug": "pb-2026-109",
+  "citation": "P.B. 2026, no. 109 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-27-van-de-ijklandsverordening-1956/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/06/109GT.-Lbham-tuv-art-27-IJklandsverordening-1956-1.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 109 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Economische Ontwikkeling",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "01-10-1956",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK X Economische aangelegenheden)"
+  },
+  "content_sha256": "4445065a1cb2b56214dfb5b595535312cb3687b3f58d432e99f9e8040bbe8901",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Financiën en economie",
+  "klapper_chapter": "X"
+ },
+ {
+  "name": "Landsbesluit, houdende algemene maatregelen, ter uitvoering van artikel 36, eerste en vijfde lid, van de Advocatenlandsverordening 1959",
+  "slug": "pb-2026-131",
+  "citation": "P.B. 2026, no. 131 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-36-eerste-en-vijfde-lid-van-de-advocatenlandsverordening-1959/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/131GT.-Lbham-tuv-art-36-lid-1-en-5-Advocatenlvo-1959.pdf",
+  "article_count": 5,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 131 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Justitie",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "13-02-1973",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XV Justitie )"
+  },
+  "content_sha256": "a3d7709672abfba91fde1553a8cb18c249d0f6ccdd15911802e4fcf550e30f77",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Justitie",
+  "klapper_chapter": "XV"
  },
  {
   "name": "Landsbesluit, houdende algemene maatregelen, ter uitvoering van ondermeer artikel 17 van de Landsverordening Casinowezen Curaçao",
@@ -17738,6 +18242,27 @@
   "category": "Financiën en economie"
  },
  {
+  "name": "Landsloterijverordening 1949",
+  "slug": "pb-2026-95",
+  "citation": "P.B. 2026, no. 95 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsloterijverordening-1949/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/95GT.-Landsloterijverordening-1949.pdf",
+  "article_count": 44,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 95 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "20-03-2026",
+   "Datum inwerktreding": "02-10-1951",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "d404a8de137200dafc7c68a34985c40e771d0a63605e76c9b84af51afc20ae37",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ {
   "name": "Landsstudietoelagenregeling",
   "official_title": "LANDSVERORDENING van de 8ste mei 1961 tot regeling van de toekenning van landsstudietoelagen",
   "slug": "cvdr144014-1",
@@ -17819,6 +18344,26 @@
   "category": "Bestuur en recht"
  },
  {
+  "name": "Landsverordening aansprakelijkheidsverzekering motorrijtuigen",
+  "slug": "pb-2026-113",
+  "citation": "P.B. 2026, no. 113 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-aansprakelijkheidsverzekering-motorrijtuigen/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/06/113GT.-Lv.-aansprakelijkheidsverzekering-motorrijtuigen.pdf",
+  "article_count": 30,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 113 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "JustitieVerkeer, Vervoer & Ruimtelijke Planning",
+   "Datum inwerktreding": "01-01-1979",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XII Maatschappelijke zorg; verzekeringswezen)"
+  },
+  "content_sha256": "4b70d0764f806f12ec3918344b473dfb41f8bde4cdb22f37bb27c42072d74cb5",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Maatschappelijke zorg en welzijn",
+  "klapper_chapter": "XII"
+ },
+ {
   "name": "Landsverordening Accijns van Sigaretten 1970",
   "official_title": "Landsverordening Accijns van Sigaretten 1970",
   "slug": "cvdr143568-1",
@@ -17832,6 +18377,27 @@
   "sha256": "78c454c62d0907d53722f50af379463035f44c7eb57869f887634d1b70d6ecdd",
   "article_count": 34,
   "category": "Belastingen"
+ },
+ {
+  "name": "Landsverordening Accijns van Sigaretten 1970",
+  "slug": "pb-2026-139",
+  "citation": "P.B. 2026, no. 139 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-accijns-van-sigaretten-1970/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/139-GT.-Landsverordening-Accijns-van-Sigaretten-1970.pdf",
+  "article_count": 35,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 139 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "28-05-2026",
+   "Datum inwerktreding": "01-02-1971",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IV Belastingen )"
+  },
+  "content_sha256": "3c693c6ad9f053ea3bce5cdf7aee5be8bd1b348cfba142819a0e61bf14e91967",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
  },
  {
   "name": "Landsverordening administratieve rechtspraak",
@@ -17873,6 +18439,27 @@
   "sha256": "2e936760cd21e822c73d02e36d4c951d41d267d05c1665aae4d83ca260752cd9",
   "article_count": 9,
   "category": "Financiën en economie"
+ },
+ {
+  "name": "Landsverordening afvalstoffenbelasting en reinigingsrechten",
+  "slug": "pb-2026-81",
+  "citation": "P.B. 2026, no. 81 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-afvalstoffenbelasting-en-reinigingsrechten/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/81-GT.-Lvo.-afvalstoffenbelasting-en-reinigingsrechten.pdf",
+  "article_count": 21,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 81 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "18-11-2025",
+   "Datum inwerktreding": "01-01-1996",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK IV Belastingen )"
+  },
+  "content_sha256": "8f2e06b0c48ac29450d127f65f51a0559830e58cf17c0a5020d5cd842fd0e447",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
  },
  {
   "name": "Landsverordening Algemene Ouderdomsverzekering",
@@ -18731,6 +19318,27 @@
   "category": "Strafrecht"
  },
  {
+  "name": "Landsverordening Hazardspelen 1948",
+  "slug": "pb-2026-133",
+  "citation": "P.B. 2026, no. 133 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-hazardspelen-1948/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/P.B-2026-no.-133-GT.pdf",
+  "article_count": 8,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 133 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "28-05-2026",
+   "Datum inwerktreding": "18-11-1948",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "754ca5ad5d4124e6d08a8344b5a6f45531774d099052ecae575da6ad86d65771",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ {
   "name": "Landsverordening Hazardspelen II 1988",
   "official_title": "LANDSVERORDENING van de 25ste augustus 1988 houdende bepalingen betreffende het organiseren van hazardspelen ter bevordering van een sociaal of een kultureel doel",
   "slug": "cvdr143851-1",
@@ -18744,6 +19352,27 @@
   "sha256": "365818bbb85c7256e1199cbec015654cea7e20768664902998198dc27ac0849d",
   "article_count": 6,
   "category": "Financiën en economie"
+ },
+ {
+  "name": "Landsverordening Hazardspelen II 1988",
+  "slug": "pb-2026-134",
+  "citation": "P.B. 2026, no. 134 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-hazardspelen-ii-1988/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/134-GT.-Landsverordening-Hazardspelen-II-1988.pdf",
+  "article_count": 7,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 134 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "28-05-2026",
+   "Datum inwerktreding": "09-09-1988",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "2be52fb1f58a4a39659a4f7c58208c2b8d206a09d49652b002bb01316d7f9691",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
  },
  {
   "name": "LANDSVERORDENING houdende aanwijzing der plaatsen tot het ontvangen van consignatiën",
@@ -18791,6 +19420,27 @@
   "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
   "category": "Personeel en organisatie",
   "klapper_chapter": "XIX"
+ },
+ {
+  "name": "Landsverordening houdende regeling van de invordering van belastingen, bijdragen en vergoedingen door middel van dwangschriften alsmede van de rechtspleging inzake van belastingen, bijdragen en vergoedingen",
+  "slug": "pb-2026-106",
+  "citation": "P.B. 2026, no. 106 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-houdende-regeling-van-de-invordering-van-belastingen-bijdragen-en-vergoedingen-door-middel-van-dwangschriften-alsmede-van-de-rechtspleging-inzake-van-belastingen-bijdragen-en-vergoe/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/06/106-GT.-Lvo.-invordering-van-belastingen-dmv-dwangschriften.pdf",
+  "article_count": 17,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 106 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "01-01-1943",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IV Belastingen)"
+  },
+  "content_sha256": "239aead5b97a9467333eaf189ba801a28b7fae9f9c1c356e67879baeb8f0311a",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
  },
  {
   "name": "Landsverordening identificatie bij dienstverlening",
@@ -19004,6 +19654,27 @@
   "sha256": "6a471025f170d99130a3bf86942927de5db4bbaf82f8fb50b390bde9f4112d33",
   "article_count": 91,
   "category": "Onderwijs en erediensten"
+ },
+ {
+  "name": "Landsverordening Kruis van Verdienste Curaçao",
+  "slug": "pb-2026-108",
+  "citation": "P.B. 2026, no. 108 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-kruis-van-verdienste-curacao/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/06/108-GT.-Lvo.-Kruis-van-Verdienste-Curacao.pdf",
+  "article_count": 12,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 108 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Onderwijs, Wetenschap, Cultuur & Sport",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "01-04-1999",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK XVII Organisme der eilandgebieden)"
+  },
+  "content_sha256": "e426b96b799815a925f47b126a4da69675c8e111861529295bb7682b842eaf12",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Staats- en bestuursrecht",
+  "klapper_chapter": "XVII"
  },
  {
   "name": "Landsverordening kwijtschelding prestatiebeurs",
@@ -19230,6 +19901,27 @@
   "category": "Arbeid"
  },
  {
+  "name": "Landsverordening motorrijtuigbelasting en eindverwerkingsheffing autowrakken",
+  "slug": "pb-2026-125",
+  "citation": "P.B. 2026, no. 125 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-motorrijtuigbelasting-en-eindverwerkingsheffing-autowrakken/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/125-GT.-Lv-motorrijtuigbelasting-en-eindverwerkingsheffing-autowrakken-1.pdf",
+  "article_count": 36,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 125 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "11-05-2026",
+   "Datum inwerktreding": "08-02-1972",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK IV Belastingen )"
+  },
+  "content_sha256": "f0d03b5da8fc1b501e09d3ebdd11b3bb4498c4f3cd3c6ebad57fff20b5801d9f",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
+ },
+ {
   "slug": "pb-2020-163",
   "name": "Landsverordening nadere wijziging Boek 2 BW",
   "source": "https://gobiernu.cw/wp-content/uploads/2011/12/163.-Landsverordening-nadere-wijziging-Boek-2-BW.pdf",
@@ -19439,6 +20131,27 @@
   "category": "Bestuur en recht"
  },
  {
+  "name": "Landsverordening op de justitiële documentatie en op de verklaringen omtrent het gedrag.",
+  "slug": "pb-2026-128",
+  "citation": "P.B. 2026, no. 128 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-op-de-justitiele-documentatie-en-op-de-verklaringen-omtrent-het-gedrag/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/128-GT.-Lvo-justitiele-documentatie-en-vog.pdf",
+  "article_count": 35,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 128 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Justitie",
+   "Datum ondertekening": "28-05-2026",
+   "Datum inwerktreding": "16-09-1973",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XV Justitie )"
+  },
+  "content_sha256": "1f1dc0d08c540827c849a4572cf2b0a2e73fe04073904cb87bb33f4a544be563",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Justitie",
+  "klapper_chapter": "XV"
+ },
+ {
   "name": "Landsverordening op de Kamers van Koophandel en Nijverheid",
   "slug": "pb-2025-149",
   "citation": "P.B. 2025, no. 149 (GT)",
@@ -19478,6 +20191,27 @@
   "sha256": "a72de718491bceb2a9e1f948ef87e16a11937e784740d3d4d3215baea271f1ec",
   "article_count": 45,
   "category": "Belastingen"
+ },
+ {
+  "name": "Landsverordening op de Loonbelasting 1976",
+  "slug": "pb-2026-138",
+  "citation": "P.B. 2026, no. 138 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-op-de-loonbelasting-1976/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/138-GT.-Lvo-op-de-Loonbelasting-1976.pdf",
+  "article_count": 39,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 138 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "28-05-2026",
+   "Datum inwerktreding": "01-01-1976",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IV Belastingen )"
+  },
+  "content_sha256": "ed2ad41b70628a38d17f1947cb8e33ab54677817724efc76f4040b9996f5e1a3",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
  },
  {
   "name": "Landsverordening op de Scheepstonnagebelasting2007",
@@ -19555,6 +20289,27 @@
   "category": "Financiën en economie"
  },
  {
+  "name": "Landsverordening op Distilleerderijen",
+  "slug": "pb-2026-141",
+  "citation": "P.B. 2026, no. 141 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-op-distilleerderijen/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/141-GT.-Landsverordening-op-Distilleerderijen.pdf",
+  "article_count": 19,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 141 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "01-11-1948",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "db08a12d02caff1ac7fa57b7c62242c04ab8585b35843280e6f2b098dc4e4730",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ {
   "name": "Landsverordening op het beroep in belastingzaken 1940",
   "official_title": "Landsverordening op het beroep in belastingzaken 1940",
   "slug": "cvdr143545-1",
@@ -19610,6 +20365,27 @@
   "sha256": "f15fb300942c87924dcc8da5fdace00a80fbe3e8a5f62204e99bc83c24de94d4",
   "article_count": 19,
   "category": "Arbeid"
+ },
+ {
+  "name": "Landsverordening op het Testamentenregister",
+  "slug": "pb-2026-142",
+  "citation": "P.B. 2026, no. 142 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-op-het-testamentenregister/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/142-GT.-Landsverordening-op-het-Testamentenregister.pdf",
+  "article_count": 7,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 142 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "01-01-1920",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK I Recht)"
+  },
+  "content_sha256": "52b77a827ef981daf20464c471eecf4cbd5e5df71b354eddc151ad45e54784fe",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Bestuur en recht",
+  "klapper_chapter": "I"
  },
  {
   "name": "Landsverordening openbaarheid van bestuur",
@@ -19773,6 +20549,27 @@
   "sha256": "9dc26f4151acac779137161db2e6d1a87b2e7b436e97999c4654ee3474b47a76",
   "article_count": 7,
   "category": "Financiën en economie"
+ },
+ {
+  "name": "Landsverordening Privatiseringsfonds",
+  "slug": "pb-2026-137",
+  "citation": "P.B. 2026, no. 137 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-privatiseringsfonds/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/137-GT.-Landsverordening-Privatiseringsfonds.pdf",
+  "article_count": 6,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 137 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "27-04-2001",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK XVII Organisme der eilandgebieden)"
+  },
+  "content_sha256": "a4fbe3efd06fd1012717b74c333638e88091ee64ad31d9a10574bb73a97d4983",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Staats- en bestuursrecht",
+  "klapper_chapter": "XVII"
  },
  {
   "name": "Landsverordening raden voor de volksgezondheid",
@@ -20135,6 +20932,27 @@
   "category": "Financiën en economie"
  },
  {
+  "name": "Landsverordening Speelvergunningsrecht Hazardspelen 1957.",
+  "slug": "pb-2026-136",
+  "citation": "P.B. 2026, no. 136 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-speelvergunningsrecht-hazardspelen-1957/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/136-GT.-Lv.-Speelvergunningsrecht-Hazardspelen-1957.pdf",
+  "article_count": 9,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 136 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "28-05-2026",
+   "Datum inwerktreding": "10-05-1958",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "b645efe02da50820881382b851b5bdbaf5c548a366cb08535ee664965001f17c",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ {
   "name": "Landsverordening strafbaarstelling witwassen van geld",
   "official_title": "LANDSVERORDENING van de 24ste mei 1993 tot strafbaarstelling van het witwassen van geld (Landsverordening strafbaarstelling witwassen van geld)",
   "slug": "cvdr144044-1",
@@ -20163,6 +20981,27 @@
   "sha256": "db299fa6c9ac0fca8a129ff9ad88f1d89bb68ac49d14f22bd24728b9fda721d6",
   "article_count": 170,
   "category": "Belastingen"
+ },
+ {
+  "name": "Landsverordening tarief van invoerrechten",
+  "slug": "pb-2026-70",
+  "citation": "P.B. 2026, no. 70 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-tarief-van-invoerrechten/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/04/70-GT.-Lvo.-tarief-van-invoerrechten.pdf",
+  "article_count": 175,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 70 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "18-11-2025",
+   "Datum inwerktreding": "01-01-2003",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IV Belastingen )"
+  },
+  "content_sha256": "612aa577ef41c367cfd4c67900bbfd1d278a5557ec9764f015154a5341a6bc16",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
  },
  {
   "name": "Landsverordening ter bevordering van bedrijfsvestiging en hotelbouw",
@@ -20514,6 +21353,27 @@
   "sha256": "c101653948f9912ac615e6622f305c7eb13b02ab123dfd9015d1ec912630c1d7",
   "article_count": 35,
   "category": "Financiën en economie"
+ },
+ {
+  "name": "Landsverordening uitvoerrecht op delfstoffen",
+  "slug": "pb-2026-140",
+  "citation": "P.B. 2026, no. 140 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsverordening-uitvoerrecht-op-delfstoffen/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/140-GT.-Lvo.-uitvoerrecht-op-delfstoffen.pdf",
+  "article_count": 36,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 140 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "20-06-1970",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IV Belastingen )"
+  },
+  "content_sha256": "ad7be8cb3cb009810fc38fd6434efbcaea844979a42926a3fb587a67fa09ff4c",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
  },
  {
   "name": "Landsverordening Universiteit Nederlandse Antillen",
@@ -22673,6 +23533,27 @@
   "sha256": "c2e8afeb9d542400edbe5ec4043fe4d8d972cb76806fac65bd489ee4a7e4eaaf",
   "article_count": 22,
   "category": "Ruimtelijke ordening, verkeer en vervoer"
+ },
+ {
+  "name": "Loodsdienst- en loodsgeldenverordening Curaçao",
+  "slug": "pb-2026-94",
+  "citation": "P.B. 2026, no. 94 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/loodsdienst-en-loodsgeldenverordening-curacao/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/94-GT.-Loodsdienst-en-loodsgeldenverordening-Curacao.pdf",
+  "article_count": 30,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 94 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Verkeer, Vervoer & Ruimtelijke Planning",
+   "Datum ondertekening": "26-03-2026",
+   "Datum inwerktreding": "15-12-1969",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK IX Verkeer en vervoer )"
+  },
+  "content_sha256": "d6e323c2635e97d8fd1b12bda53b68057c47904d1f907f74ef5a1a658b60bbb1",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Financiën en economie",
+  "klapper_chapter": "IX"
  },
  {
   "name": "Loodsenlandsverordening 2001",
@@ -25927,6 +26808,27 @@
   "content_sha256": "a0a124a3b5ebf49d5c5d4955e2f16429b3ccab98a7220ff159bb46b3fd610574"
  },
  {
+  "name": "Ministeriële regeling ter uitvoering van artikel 2 sub c van het landsbesluit houdende algemene maatregelen van de 26ste juli 1960 ter uitvoering van artikel 5 leden 3 en 4 van de Landsverordening Algemene Ouderdomsvoorziening",
+  "slug": "pb-2026-91",
+  "citation": "P.B. 2026, no. 91 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/ministeriele-regeling-ter-uitvoering-van-artikel-2-sub-c-van-het-landsbesluit-houdende-algemene-maatregelen-van-de-26ste-juli-1960-ter-uitvoering-van-artikel-5-leden-3-en-4-van-de-landsverordening-alg/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/91-GT.-Mr-tuv-art-2-sub-c-lbham-tuv-art-5-lid-3-en-4-Lvo-AOV.pdf",
+  "article_count": 2,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 91 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Ministeriële regeling met algemene werking",
+   "Ministerie": "Sociale Ontwikkeling, Arbeid & Welzijn",
+   "Datum ondertekening": "23-04-2026",
+   "Datum inwerktreding": "21-06-1965",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XII Maatschappelijke zorg; verzekeringswezen)"
+  },
+  "content_sha256": "cf857cc4a5dc287331ab60b480c7914dff6e60242a51176a5152d00d94b37422",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Maatschappelijke zorg en welzijn",
+  "klapper_chapter": "XII"
+ },
+ {
   "slug": "pb-2022-134",
   "name": "Ministeriële regeling ter uitvoering van artikel 9 van de Landsverordening minimumlonen",
   "source": "https://gobiernu.cw/wp-content/uploads/2022/12/134.-MRMAW-tuv-art.-9-lid-7-L.-minimumlonen.pdf",
@@ -27040,6 +27942,27 @@
   "category": "Financiën en economie"
  },
  {
+  "name": "Postlandsverordening 1998",
+  "slug": "pb-2026-77",
+  "citation": "P.B. 2026, no. 77 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/postlandsverordening-1998/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/04/77-GT.-Postlandsverordening-1998.pdf",
+  "article_count": 29,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 77 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Verkeer, Vervoer & Ruimtelijke Planning",
+   "Datum ondertekening": "13-11-2025",
+   "Datum inwerktreding": "17-07-1998",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IX Verkeer en vervoer )"
+  },
+  "content_sha256": "04056d6b1d765958a160964601f9ece96c7189573c226d8b42cc61ec2962c87a",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Ruimtelijke ordening, verkeer en vervoer",
+  "klapper_chapter": "IX"
+ },
+ {
   "name": "Postspaarbankverordening 1958",
   "official_title": "LANDSVERORDENING van de 12de mei 1958, houdende regelen betreffende de Postspaarbank",
   "slug": "cvdr143701-1",
@@ -27205,6 +28128,27 @@
   "sha256": "e38567dee48b82ce4a062d31563c17154f8e7f8e903d842bb08bbd2956f6c760",
   "article_count": 50,
   "category": "Maatschappelijke zorg en welzijn"
+ },
+ {
+  "name": "Quarantaine-verordening",
+  "slug": "pb-2026-123",
+  "citation": "P.B. 2026, no. 123 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/quarantaine-verordening/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/123-GT.-Quarantaine-landsverordening-1.pdf",
+  "article_count": 47,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 123 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Gezondheid, Milieu & Natuur",
+   "Datum ondertekening": "11-05-2026",
+   "Datum inwerktreding": "01-01-1918",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VII Openbare gezondheid )"
+  },
+  "content_sha256": "ba5da97f9366a8ee7c24ba56eb60647b3e5b496fc8b995457e78f1320c4ed34c",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare gezondheid",
+  "klapper_chapter": "VII"
  },
  {
   "name": "Rechtspositieregeling Vrijwilligers Brandweer Curaçao",
@@ -27456,6 +28400,27 @@
   "content_sha256": "2ee428b9508441fee948acca095a8a6a1a2a9d7f82e8aaafb077422f1145a5d2"
  },
  {
+  "name": "Regeling kinder- en kostwinnerstoelagen landsdienaren ten kabinette van de Gevolmachtigde Minister van Curaçao in Nederland",
+  "slug": "pb-2026-111",
+  "citation": "P.B. 2026, no. 111 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/regeling-kinder-en-kostwinnerstoelagen-landsdienaren-ten-kabinette-van-de-gevolmachtigde-minister-van-curacao-in-nederland/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/06/111-GT.-Regeling-kinder-en-kostwinnerstoelagen-kab.-Gev.Min_-1.pdf",
+  "article_count": 14,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 111 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Bestuur, Planning & Dienstverlening",
+   "Datum ondertekening": "06-05-2026",
+   "Datum inwerktreding": "10-03-1966",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XIX Personeel)"
+  },
+  "content_sha256": "ea53d0be2cf11789fd9901c0c27135ef09bde2c4b8d16ad40ec7228ce4521215",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Personeel en organisatie",
+  "klapper_chapter": "XIX"
+ },
+ {
   "name": "Regeling kinder- en kostwinnerstoelagen landsdienaren ten kabinette van de Gevolmachtigde Minister van de Nederlandse Antillen in Nederland",
   "official_title": "LANDSBESLUIT HOUDENDE ALGEMENE MAATREGELEN van de 22ste februari 1966 ter uitvoering van artikel 5 van de landsverordening van de 8ste december 1964 houdende regelen betreffende de rechtstoestand van de landsdienaren ten kabinette van de Gevolmachtigde Minister van de Nederlandse Antillen in Nederland (P.B. 1964, no. 160) juncto de artikelen 29, 30 en 33 van de Landsverordening Materieel Ambtenarenrecht (P.B. 1964, no. 159).",
   "slug": "cvdr144844-1",
@@ -27611,6 +28576,27 @@
   "klapper_chapter": "XIII"
  },
  {
+  "name": "Regeling openbare registers",
+  "slug": "pb-2026-86",
+  "citation": "P.B. 2026, no. 86 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/beschikking-openbare-registers/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/86-GT.-Regeling-openbare-registers.pdf",
+  "article_count": 57,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 86 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Ministeriële regeling met algemene werking",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "23-04-2026",
+   "Datum inwerktreding": "25-08-2007",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK II Eigendom)"
+  },
+  "content_sha256": "12114729d2f071c5ee4054599af9d0ab7b2a0d589562c22d85915dcf055f5fbf",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Eigendom",
+  "klapper_chapter": "II"
+ },
+ {
   "name": "Regeling opschorting loonperiodieken",
   "official_title": "LANDSVERORDENING van de 6de juli 1990 tot opschorting van de toekenning van periodieke verhogingen aan overheidsdienaren voor een periode van vier jaar (Regeling opschorting loonperiodieken)",
   "slug": "cvdr144822-1",
@@ -27636,6 +28622,48 @@
   "status": "Publicatieversie. Controleer latere wijzigingen en inwerkingtreding."
  },
  {
+  "name": "Regeling regels toelating apotheken.",
+  "slug": "pb-2026-92",
+  "citation": "P.B. 2026, no. 92 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/regeling-regels-toelating-apotheken/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/92-GT.-Regeling-regels-toelating-apotheken.pdf",
+  "article_count": 5,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 92 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Ministeriële regeling met algemene werking",
+   "Ministerie": "Gezondheid, Milieu & Natuur",
+   "Datum ondertekening": "29-04-2026",
+   "Datum inwerktreding": "29-08-2009",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VII Openbare gezondheid )"
+  },
+  "content_sha256": "70638cb64d291568349bce760d47e7e5034c383c2d41578c266b614444fde688",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare gezondheid",
+  "klapper_chapter": "VII"
+ },
+ {
+  "name": "Regeling registratie koeriersdiensten",
+  "slug": "pb-2026-104",
+  "citation": "P.B. 2026, no. 104 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/regeling-registratie-koeriersdiensten/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/06/104-GT.-Regeling-registratie-koeriersdiensten.pdf",
+  "article_count": 12,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 104 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Ministeriële regeling met algemene werking",
+   "Ministerie": "Verkeer, Vervoer & Ruimtelijke Planning",
+   "Datum ondertekening": "23-04-2026",
+   "Datum inwerktreding": "02-10-2004",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IX Verkeer en vervoer )"
+  },
+  "content_sha256": "09b5738f6d70f75c718a8a65a9ff535aae44bcec8c186e0425269b8d2d5561dc",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Ruimtelijke ordening, verkeer en vervoer",
+  "klapper_chapter": "IX"
+ },
+ {
   "name": "Regeling schadeloosstelling leden der Staten 1990",
   "official_title": "LANDSVERORDENING van de 4de juli 1990 houdende regelen met betrekking tot de schadeloosstelling van de leden der Staten",
   "slug": "cvdr144858-1",
@@ -27649,6 +28677,27 @@
   "sha256": "211d57a5f8f6aba3465bcd67c7a588ff4ef781210b3f445fb8677bbe6305b992",
   "article_count": 14,
   "category": "Personeel en organisatie"
+ },
+ {
+  "name": "Regeling tarieven meting zeeschepen (1969)",
+  "slug": "pb-2026-88",
+  "citation": "P.B. 2026, no. 88 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/regeling-tarieven-meting-zeeschepen-1969/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/88-GT.-Regeling-tarieven-meting-zeeschepen-1969.pdf",
+  "article_count": 10,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 88 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Ministeriële regeling met algemene werking",
+   "Ministerie": "Verkeer, Vervoer & Ruimtelijke Planning",
+   "Datum ondertekening": "23-04-2026",
+   "Datum inwerktreding": "01-12-1993",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IX Verkeer en vervoer )"
+  },
+  "content_sha256": "0e95934d367db30093470e9d6c7c82bcda746b233caeb5e1bee3bd96663860aa",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Ruimtelijke ordening, verkeer en vervoer",
+  "klapper_chapter": "IX"
  },
  {
   "name": "Regeling tegemoetkoming ziektekosten overheidsgepensioneerden",
@@ -27936,6 +28985,27 @@
   "sha256": "179acff7e982396e6cf2a2eaa68120dd28e93af3be09ec046852419a54b3a8e6",
   "article_count": 16,
   "category": "Onderwijs en erediensten"
+ },
+ {
+  "name": "Reglement maritieme radiocommunicatie examens",
+  "slug": "pb-2026-89",
+  "citation": "P.B. 2026, no. 89 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/reglement-maritieme-radiocommunicatie-examens/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/89GT.-Reglement-maritieme-radiocommunicatie-examens.pdf",
+  "article_count": 19,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 89 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Ministeriële regeling met algemene werking",
+   "Ministerie": "Verkeer, Vervoer & Ruimtelijke Planning",
+   "Datum ondertekening": "10-04-2026",
+   "Datum inwerktreding": "15-04-2000",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IX Verkeer en vervoer )"
+  },
+  "content_sha256": "2732d763db228fb59aba09560fbe6e53df15988a014fb3147f57e0824cc50a26",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Ruimtelijke ordening, verkeer en vervoer",
+  "klapper_chapter": "IX"
  },
  {
   "name": "Reglement op de maten, gewichten, meet- en weegwerktuigen",
@@ -28543,6 +29613,27 @@
   "category": "Belastingen"
  },
  {
+  "name": "Successiebelastingverordening 1908",
+  "slug": "pb-2026-85",
+  "citation": "P.B. 2026, no. 85 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/successiebelastingverordening-1908/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/85-GT.-Successiebelastingverordening-1908.pdf",
+  "article_count": 77,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 85 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "01-04-2026",
+   "Datum inwerktreding": "01-01-1909",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IV Belastingen )"
+  },
+  "content_sha256": "f65f74c7ca71b6cc06f75965cf3238b3f44d2e901e2588f45628f6b57f6aa5c3",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
+ },
+ {
   "name": "tankbelasting",
   "slug": "pb-2023-23",
   "citation": "P.B. 2023, no. 23 (GT)",
@@ -28581,6 +29672,27 @@
   "sha256": "c083ca1d6aa2ab9ba8233e1b7787677b84f07d86b9502d178a1b5e4739a005d1",
   "article_count": 21,
   "category": "Financiën en economie"
+ },
+ {
+  "name": "Televisie-landsverordening.",
+  "slug": "pb-2026-100",
+  "citation": "P.B. 2026, no. 100 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/televisie-landsverordening/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/100-GT.-Televisie-landsverordening.pdf",
+  "article_count": 22,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 100 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Verkeer, Vervoer & Ruimtelijke Planning",
+   "Datum ondertekening": "20-03-2026",
+   "Datum inwerktreding": "01-01-1973",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IX Verkeer en vervoer )"
+  },
+  "content_sha256": "be2f8b32c8054e1bbb07684e39665b7595f0bc425afcb63b2dcb6eb3ceb728eb",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Ruimtelijke ordening, verkeer en vervoer",
+  "klapper_chapter": "IX"
  },
  {
   "name": "Tijdelijk havenbeveiligingsbesluit",
@@ -28868,6 +29980,27 @@
   "category": "Personeel en organisatie"
  },
  {
+  "name": "Uitvoeringsbesluit aansprakelijkheidsverzekering motorrijtuigen 1983",
+  "slug": "pb-2026-114",
+  "citation": "P.B. 2026, no. 114 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/uitvoeringsbesluit-aansprakelijkheidsverzekering-motorrijtuigen-1983/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/06/114-GT.-Uitvoeringsbesluit-aansprakelijkheidsverzekering-motorrijtuigen.pdf",
+  "article_count": 15,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 114 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "26-03-2026",
+   "Datum inwerktreding": "03-09-1983",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK XII Maatschappelijke zorg; verzekeringswezen)"
+  },
+  "content_sha256": "97b3044a8b18279d5702a6cf37ad71e16bd096b9682c79c0f8929e852450c43a",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Maatschappelijke zorg en welzijn",
+  "klapper_chapter": "XII"
+ },
+ {
   "name": "Uitvoeringsbesluit aanwijzing instantie plaatsing verkeerstekens",
   "slug": "pb-2023-3",
   "citation": "P.B. 2023, no. 3 (GT)",
@@ -29053,6 +30186,27 @@
   "sha256": "6f1efaa710b9c48b6d390dbadad9f8d4bd85839b97246c7286d61381fbd46af5",
   "article_count": 19,
   "category": "Openbare orde en veiligheid"
+ },
+ {
+  "name": "Uitvoeringsregeling openbare registers",
+  "slug": "pb-2026-87",
+  "citation": "P.B. 2026, no. 87 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/uitvoeringsregeling-openbare-registers/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/87-GT.-Uitvoeringsregeling-openbare-registers.pdf",
+  "article_count": 12,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 87 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Ministeriële regeling met algemene werking",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "23-04-2026",
+   "Datum inwerktreding": "25-08-2007",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK II Eigendom)"
+  },
+  "content_sha256": "da78a20cb6fa2a9584beb22cfa38bb386f87cc5b89aa9641c1c9a007201258b2",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Eigendom",
+  "klapper_chapter": "II"
  },
  {
   "name": "Vaartuigenverordening 1930",
@@ -29292,6 +30446,48 @@
   "sha256": "72d918646881c7cb2f25aea265c074adc182190abefc90a3047fc4f2c46e9a94",
   "article_count": 20,
   "category": "Financiën en economie"
+ },
+ {
+  "name": "Verordening betreffende het tegengaan van rookverspreiding en roetblazen in het eerste of stadsdistrict en de haven op het eiland Curaçao",
+  "slug": "pb-2026-75",
+  "citation": "P.B. 2026, no. 75 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/verordening-betreffende-het-tegengaan-van-rookverspreiding-en-roetblazen-in-het-eerste-of-stadsdistrict-en-de-haven-op-het-eiland-curacao/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/04/75-GT.-Verord.-betreffende-tegengaan-rookverspreiding-en-roetblazen.pdf",
+  "article_count": 7,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 75 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Gezondheid, Milieu & Natuur",
+   "Datum ondertekening": "13-11-2025",
+   "Datum inwerktreding": "16-11-1932",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VII Openbare gezondheid )"
+  },
+  "content_sha256": "aa2a568a60f212ae31854d6b7895f176dea92e61ecd71415e7c70d6870cb0fa7",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Ruimtelijke ordening, verkeer en vervoer",
+  "klapper_chapter": "VII"
+ },
+ {
+  "name": "Verordening houdende bepalingen volgens welke de Gezagvoerders van schepen, die op Curaçao op particuliere gronden stranden, het recht erlangen om daar de aan boord aanwezige goederen aan wal te brengen en over die gronden te vervoeren",
+  "slug": "pb-2026-132",
+  "citation": "P.B. 2026, no. 132 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/verordening-houdende-bepalingen-volgens-welke-de-gezagvoerders-van-schepen-die-op-curacao-op-particuliere-gronden-stranden-het-recht-erlangen-om-daar-de-aan-boord-aanwezige-goederen-aan-wal-te-breng/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/07/132-GT.-Vo.-Gezagv.-op-particuliere-gronden-goederen-te-vervoeren.pdf",
+  "article_count": 9,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 132 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsverordening",
+   "Ministerie": "Justitie",
+   "Datum ondertekening": "07-05-2026",
+   "Datum inwerktreding": "08-06-1907",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK V Openbare orde )"
+  },
+  "content_sha256": "d4b01baf1258590e8eb4445f19fff1c3338669963b1b5852a6b87b68524112af",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Ruimtelijke ordening, verkeer en vervoer",
+  "klapper_chapter": "V"
  },
  {
   "name": "Verordening houdende regeling van het gebruik van stoomketels in Curaçao",
@@ -30081,6 +31277,27 @@
   "sha256": "ad6c1955d069fc3eeb8aed77abbe07b8a52b361119d9b17a94e7fe9a488a77d3",
   "article_count": 5,
   "category": "Algemeen"
+ },
+ {
+  "name": "Vrijstellingsregeling",
+  "slug": "pb-2026-99",
+  "citation": "P.B. 2026, no. 99 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/vrijstellingsregeling/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/99GT.-Vrijstellingsregeling.pdf",
+  "article_count": 6,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 99 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Ministeriële regeling met algemene werking",
+   "Ministerie": "Verkeer, Vervoer & Ruimtelijke Planning",
+   "Datum ondertekening": "26-01-2026",
+   "Datum inwerktreding": "01-07-2003",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IX Verkeer en vervoer )"
+  },
+  "content_sha256": "6deba64d5a0c76b3ee89763c8d7fb067045c2bd09704b59188b7964cb03902e2",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Ruimtelijke ordening, verkeer en vervoer",
+  "klapper_chapter": "IX"
  },
  {
   "name": "Vuurwapenbesluit 1930",

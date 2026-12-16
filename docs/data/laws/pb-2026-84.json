@@ -1,0 +1,97 @@
+{
+ "law_info": {
+  "name": "Landsbesluit Inzamelgebied afvalstoffenbelasting",
+  "slug": "pb-2026-84",
+  "citation": "P.B. 2026, no. 84 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-inzamelgebied-afvalstoffenbelasting/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/05/84-GT.-Lb-Inzamelgebied-afvalstoffenbelasting.pdf",
+  "article_count": 9,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 84 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Financiën",
+   "Datum ondertekening": "18-11-2025",
+   "Datum inwerktreding": "01-01-1996",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK IV Belastingen )"
+  },
+  "content_sha256": "a15b8ab90479834d10fe4f0a8c624f0d2cc5c7d124339999bd65041e099ec777",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Belastingen",
+  "klapper_chapter": "IV"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-84-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n01 januari 1996 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 84 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-84-r2",
+   "title": "Artikel 1",
+   "text": "Als inzamelgebied, bedoeld in artikel 5, eerste lid, van de Landsverordening afvalstoffenbelasting en reinigingsrechten, worden aangewezen de gebieden vermeld op de bij dit landsbesluit behorende bijlagen A t/m F.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-84-r3",
+   "title": "Artikel 2",
+   "text": "1. Dit landsbesluit wordt aangehaald als: Landsbesluit Inzamelgebied afvalstoffenbelasting.\n2. (vervallen)",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  },
+  {
+   "id": "pb-2026-84-r4",
+   "title": "Bijlage A",
+   "text": "Druk hier",
+   "path": [],
+   "number": "",
+   "anchor": "4"
+  },
+  {
+   "id": "pb-2026-84-r5",
+   "title": "Bijlage B",
+   "text": "Druk hier",
+   "path": [],
+   "number": "",
+   "anchor": "5"
+  },
+  {
+   "id": "pb-2026-84-r6",
+   "title": "Bijlage C",
+   "text": "Druk hier",
+   "path": [],
+   "number": "",
+   "anchor": "6"
+  },
+  {
+   "id": "pb-2026-84-r7",
+   "title": "Bijlage D",
+   "text": "Druk hier",
+   "path": [],
+   "number": "",
+   "anchor": "7"
+  },
+  {
+   "id": "pb-2026-84-r8",
+   "title": "Bijlage E",
+   "text": "Druk hier",
+   "path": [],
+   "number": "",
+   "anchor": "8"
+  },
+  {
+   "id": "pb-2026-84-r9",
+   "title": "Bijlage F",
+   "text": "Druk hier",
+   "path": [],
+   "number": "",
+   "anchor": "9"
+  }
+ ]
+}
