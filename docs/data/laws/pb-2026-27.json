@@ -1,0 +1,49 @@
+{
+ "law_info": {
+  "name": "Landsbesluit minimumtarieven koeriersdiensten",
+  "slug": "pb-2026-27",
+  "citation": "P.B. 2026, no. 27 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-minimumtarieven-koeriersdiensten/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/03/27-GT.-Lb-mintarieven-koeriersdiensten.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 27 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Verkeer, Vervoer & Ruimtelijke Planning",
+   "Datum ondertekening": "01-10-2025",
+   "Datum inwerktreding": "22-01-2005",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK IX Verkeer en vervoer )"
+  },
+  "content_sha256": "17b13cf1bc25f1e7378279bdb99077b04ed55e38277ffe144e2259f52e3064c5",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Ruimtelijke ordening, verkeer en vervoer",
+  "klapper_chapter": "IX"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-27-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n22-01-2005 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 27 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-27-r2",
+   "title": "Artikel 1",
+   "text": "1. Het tarief, bedoeld in artikel 12, tweede lid, onder a, 1°, van de Postlandsverordening 1998 , bedraagt per brief ten minste:",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-27-r3",
+   "title": "Artikel 2",
+   "text": "(vervallen)",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  }
+ ]
+}

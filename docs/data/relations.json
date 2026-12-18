@@ -8441,6 +8441,22 @@
     "article": "pb-2011-49-144"
    },
    {
+    "slug": "pb-2026-1",
+    "role": "Latere consolidatie",
+    "proof": "P.B. 2011, no. 49 · Artikel CXL",
+    "evidence": "pb-2011-49",
+    "review": true,
+    "article": "pb-2011-49-146"
+   },
+   {
+    "slug": "pb-2025-225",
+    "role": "Latere consolidatie",
+    "proof": "P.B. 2011, no. 49 · Artikel CXLVI",
+    "evidence": "pb-2011-49",
+    "review": true,
+    "article": "pb-2011-49-152"
+   },
+   {
     "slug": "pb-2024-28",
     "role": "Latere consolidatie",
     "proof": "P.B. 2011, no. 49 · Artikel CL",
@@ -11438,6 +11454,34 @@
   "effective": "1971-07-16",
   "date_source": "Register · regeling"
  },
+ "pb-2025-174": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2001-06-15",
+  "date_source": "Register · regeling"
+ },
+ "pb-2025-175": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2000-05-25",
+  "date_source": "Register · regeling"
+ },
+ "pb-2025-176": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1999-01-01",
+  "date_source": "Register · regeling"
+ },
+ "pb-2025-196": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2009-02-01",
+  "date_source": "Register · regeling"
+ },
  "pb-2025-200": {
   "kind": "Publicatie",
   "links": [
@@ -11453,10 +11497,59 @@
   "effective": "2025-12-11",
   "date_source": "Register · regeling"
  },
+ "pb-2025-208": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2002-01-01",
+  "date_source": "Register · regeling"
+ },
+ "pb-2025-209": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1958-04-10",
+  "date_source": "Register · regeling"
+ },
  "pb-2025-21": {
   "kind": "Officiële consolidatie",
   "links": [],
   "alerts": []
+ },
+ "pb-2025-210": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1943-01-01",
+  "date_source": "Register · regeling"
+ },
+ "pb-2025-211": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1993-01-31",
+  "date_source": "Register · regeling"
+ },
+ "pb-2025-212": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2025-12-10",
+  "date_source": "Register · regeling"
+ },
+ "pb-2025-217": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2008-11-20",
+  "date_source": "Register · regeling"
+ },
+ "pb-2025-219": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1953-01-01",
+  "date_source": "Register · regeling"
  },
  "pb-2025-22": {
   "kind": "Officiële consolidatie",
@@ -11472,15 +11565,75 @@
   ],
   "alerts": []
  },
+ "pb-2025-221": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1966-03-01",
+  "date_source": "Register · regeling"
+ },
+ "pb-2025-223": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1987-10-17",
+  "date_source": "Register · regeling"
+ },
  "pb-2025-224": {
   "kind": "Officiële consolidatie",
   "links": [],
   "alerts": []
  },
+ "pb-2025-225": {
+  "kind": "Officiële consolidatie",
+  "links": [
+   {
+    "slug": "pb-2011-49",
+    "role": "Eerdere wijziging · controle nodig",
+    "proof": "P.B. 2011, no. 49 · Artikel CXLVI",
+    "evidence": "pb-2011-49",
+    "review": true,
+    "article": "pb-2011-49-152"
+   }
+  ],
+  "alerts": [
+   "Controleer de gemarkeerde verwijzingen in de bron. De gevolgen zijn niet vastgesteld."
+  ],
+  "effective": "2002-05-23",
+  "date_source": "Register · regeling"
+ },
+ "pb-2025-228": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1985-10-01",
+  "date_source": "Register · regeling"
+ },
  "pb-2025-23": {
   "kind": "Officiële consolidatie",
   "links": [],
   "alerts": []
+ },
+ "pb-2025-230": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2000-04-15",
+  "date_source": "Register · regeling"
+ },
+ "pb-2025-231": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2010-10-08",
+  "date_source": "Register · regeling"
+ },
+ "pb-2025-232": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2010-10-09",
+  "date_source": "Register · regeling"
  },
  "pb-2025-236": {
   "kind": "Publicatie",
@@ -12012,6 +12165,31 @@
   "effective": "2025-07-09",
   "date_source": "Register · regeling"
  },
+ "pb-2026-1": {
+  "kind": "Officiële consolidatie",
+  "links": [
+   {
+    "slug": "pb-2011-49",
+    "role": "Eerdere wijziging · controle nodig",
+    "proof": "P.B. 2011, no. 49 · Artikel CXL",
+    "evidence": "pb-2011-49",
+    "review": true,
+    "article": "pb-2011-49-146"
+   }
+  ],
+  "alerts": [
+   "Controleer de gemarkeerde verwijzingen in de bron. De gevolgen zijn niet vastgesteld."
+  ],
+  "effective": "2001-12-01",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-10": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1909-09-15",
+  "date_source": "Register · regeling"
+ },
  "pb-2026-100": {
   "kind": "Officiële consolidatie",
   "links": [],
@@ -12061,6 +12239,13 @@
   "effective": "1956-10-01",
   "date_source": "Register · regeling"
  },
+ "pb-2026-11": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1964-10-08",
+  "date_source": "Register · regeling"
+ },
  "pb-2026-110": {
   "kind": "Officiële consolidatie",
   "links": [],
@@ -12098,6 +12283,13 @@
   "links": [],
   "alerts": [],
   "effective": "1983-09-03",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-12": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2003-07-19",
   "date_source": "Register · regeling"
  },
  "pb-2026-121": {
@@ -12147,6 +12339,13 @@
   "links": [],
   "alerts": [],
   "effective": "1932-07-01",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-13": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2005-01-29",
   "date_source": "Register · regeling"
  },
  "pb-2026-130": {
@@ -12230,6 +12429,13 @@
   "effective": "1971-02-01",
   "date_source": "Register · regeling"
  },
+ "pb-2026-14": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1965-10-01",
+  "date_source": "Register · regeling"
+ },
  "pb-2026-140": {
   "kind": "Officiële consolidatie",
   "links": [],
@@ -12297,6 +12503,13 @@
   "effective": "1957-08-15",
   "date_source": "Register · regeling"
  },
+ "pb-2026-15": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1965-10-01",
+  "date_source": "Register · regeling"
+ },
  "pb-2026-150": {
   "kind": "Officiële consolidatie",
   "links": [],
@@ -12353,11 +12566,25 @@
   "effective": "1960-01-01",
   "date_source": "Register · regeling"
  },
+ "pb-2026-16": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2000-07-29",
+  "date_source": "Register · regeling"
+ },
  "pb-2026-167": {
   "kind": "Officiële consolidatie",
   "links": [],
   "alerts": [],
   "effective": "1946-04-14",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-17": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1956-10-28",
   "date_source": "Register · regeling"
  },
  "pb-2026-170": {
@@ -12611,6 +12838,13 @@
   "effective": "1911-01-30",
   "date_source": "Register · regeling"
  },
+ "pb-2026-2": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1982-02-15",
+  "date_source": "Register · regeling"
+ },
  "pb-2026-200": {
   "kind": "Officiële consolidatie",
   "links": [],
@@ -12765,6 +12999,13 @@
   "effective": "1942-03-30",
   "date_source": "Register · regeling"
  },
+ "pb-2026-23": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1977-04-14",
+  "date_source": "Register · regeling"
+ },
  "pb-2026-232": {
   "kind": "Officiële consolidatie",
   "links": [],
@@ -12816,6 +13057,13 @@
   "links": [],
   "alerts": [],
   "effective": "1974-08-01",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-24": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1926-02-27",
   "date_source": "Register · regeling"
  },
  "pb-2026-240": {
@@ -12966,6 +13214,13 @@
   "effective": "1994-12-29",
   "date_source": "Register · regeling"
  },
+ "pb-2026-26": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1999-08-15",
+  "date_source": "Register · regeling"
+ },
  "pb-2026-260": {
   "kind": "Officiële consolidatie",
   "links": [],
@@ -13022,6 +13277,13 @@
   "effective": "1991-03-01",
   "date_source": "Register · regeling"
  },
+ "pb-2026-27": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2005-01-22",
+  "date_source": "Register · regeling"
+ },
  "pb-2026-270": {
   "kind": "Officiële consolidatie",
   "links": [
@@ -13038,6 +13300,69 @@
    "Controleer de gemarkeerde verwijzingen in de bron. De gevolgen zijn niet vastgesteld."
   ],
   "effective": "2002-04-13",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-28": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2010-04-10",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-29": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2003-06-14",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-3": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1983-10-03",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-30": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1979-12-18",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-36": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1951-05-05",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-37": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1966-02-05",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-38": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1998-08-01",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-4": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1997-05-23",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-45": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2010-09-28",
   "date_source": "Register · regeling"
  },
  "pb-2026-46": {
@@ -13117,6 +13442,97 @@
   "effective": "1985-04-13",
   "date_source": "Register · regeling"
  },
+ "pb-2026-5": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1995-06-10",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-50": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1996-04-20",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-51": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1930-06-13",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-52": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2008-04-26",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-53": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1991-10-03",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-54": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1996-06-21",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-55": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1934-08-07",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-56": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1987-08-22",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-57": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2009-09-05",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-58": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1983-06-18",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-59": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1961-04-04",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-6": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1962-05-08",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-60": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1956-10-04",
+  "date_source": "Register · regeling"
+ },
  "pb-2026-61": {
   "kind": "Officiële consolidatie",
   "links": [
@@ -13130,6 +13546,13 @@
   ],
   "alerts": [],
   "effective": "1997-04-08",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-62": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2010-04-22",
   "date_source": "Register · regeling"
  },
  "pb-2026-63": {
@@ -13154,6 +13577,13 @@
   "effective": "1983-12-05",
   "date_source": "Register · regeling"
  },
+ "pb-2026-64": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1985-12-28",
+  "date_source": "Register · regeling"
+ },
  "pb-2026-65": {
   "kind": "Officiële consolidatie",
   "links": [
@@ -13174,6 +13604,34 @@
   "links": [],
   "alerts": [],
   "effective": "1960-01-15",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-67": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "2001-07-26",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-68": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1926-03-01",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-69": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1909-01-01",
+  "date_source": "Register · regeling"
+ },
+ "pb-2026-7": {
+  "kind": "Officiële consolidatie",
+  "links": [],
+  "alerts": [],
+  "effective": "1978-08-15",
   "date_source": "Register · regeling"
  },
  "pb-2026-70": {

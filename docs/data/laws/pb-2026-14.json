@@ -1,0 +1,49 @@
+{
+ "law_info": {
+  "name": "Landsbesluit houdende algemene maatregelen t.u.v. de artikelen 1, lid 4 en 6 lid 1 van de Landsverordening Elektriciteitsconcessies",
+  "slug": "pb-2026-14",
+  "citation": "P.B. 2026, no. 14 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-t-u-v-de-artikelen-1-lid-4-en-6-lid-1-van-de-landsverordening-elektriciteitsconcessies/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/03/14-GT.-Lbham-tuv-artt.-1-lid-4-en-6-lid-1-Lv-Elektriciteitsconcessies.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 14 (Geconsolideerde Tekst)",
+   "Categorie": "Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Economische Ontwikkeling",
+   "Datum ondertekening": "15-10-2025",
+   "Datum inwerktreding": "01-10-1965",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK X Economische aangelegenheden)"
+  },
+  "content_sha256": "8c085ffaaf1f2dad8f9979aba02b6d4d1f789d57331c4903148bab3170dfcd65",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Financiën en economie",
+  "klapper_chapter": "X"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-14-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n1 oktober 1965 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 14 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-14-r2",
+   "title": "Artikel 1",
+   "text": "De aanvraag tot het verkrijgen van een vergunning moet worden gericht aan de Gouverneur en vergezeld gaan van een uitgewerkt ontwerp in tweevoud, waarin behalve een opgave van stroomsoort en spanning, alles vermeld wordt wat ter beoordeling van het doel en de werking van de te maken inrichting met leidingnetten nodig is. Het ontwerp zal mede vermelden binnen welk tijdsverloop de inrichtingen of geleidingen in gebruik zullen worden genomen.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-14-r3",
+   "title": "Artikel 2",
+   "text": "(vervallen)",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  }
+ ]
+}

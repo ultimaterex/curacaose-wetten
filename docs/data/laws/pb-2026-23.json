@@ -1,0 +1,57 @@
+{
+ "law_info": {
+  "name": "Vergunningslandsbesluit",
+  "slug": "pb-2026-23",
+  "citation": "P.B. 2026, no. 23 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/vergunningslandsbesluit/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/03/23-GT.-Vergunningslandsbesluit1.pdf",
+  "article_count": 4,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 23 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Economische Ontwikkeling",
+   "Datum ondertekening": "15-10-2025",
+   "Datum inwerktreding": "14-04-1977",
+   "Geregistreerd in": "Klapper Publicatieblad ( HOOFDSTUK VI Openbare zedelijkheid)"
+  },
+  "content_sha256": "b63ae45210af148a2224b0e93e77d3060b2eecdd56ade5d5bf5a38596af40edf",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-23-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n14 april 1977 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 23 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-23-r2",
+   "title": "Artikel 1",
+   "text": "Het door de houders van logementen en hotels te houden register is ingericht volgens het bij dit landsbesluit gevoegde model.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-23-r3",
+   "title": "Artikel 2",
+   "text": "Dit landsbesluit, houdende algemene maatregelen, wordt aangehaald als: Vergunningslandsbesluit.",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  },
+  {
+   "id": "pb-2026-23-r4",
+   "title": "Model",
+   "text": "Model behorende bij het Vergunningslandsbesluit\nDruk hier",
+   "path": [],
+   "number": "",
+   "anchor": "4"
+  }
+ ]
+}

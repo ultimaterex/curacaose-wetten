@@ -1,5 +1,21 @@
 [
  {
+  "pb": "pb-2026-276",
+  "name": "Ministeriële regeling met algemene werking tot wijziging van de Prijzenregeling basis-, brandstof- en consumententarieven (januari 2027)",
+  "url": "https://gobiernu.cw/nl/laws/ministeriele-regeling-met-algemene-werking-tot-wijziging-van-de-prijzenregeling-basis-brandstof-en-consumententarieven-januari-2027/",
+  "ref": "P.B. 2026, no. 276",
+  "gt": false,
+  "local": false
+ },
+ {
+  "pb": "pb-2026-275",
+  "name": "Ministeriële regeling met algemene werking tot wijziging van de Prijzenbeschikking aardolieproducten Curaçao mei 1982 (januari 2027).",
+  "url": "https://gobiernu.cw/nl/laws/ministeriele-regeling-met-algemene-werking-tot-wijziging-van-de-prijzenbeschikking-aardolieproducten-curacao-mei-1982-januari-2027/",
+  "ref": "P.B. 2026, no. 275",
+  "gt": false,
+  "local": false
+ },
+ {
   "pb": "pb-2026-274",
   "name": "Ministeriële regeling vaststelling loonbelastingtabellen 2027",
   "url": "https://gobiernu.cw/nl/laws/ministeriele-regeling-vaststelling-loonbelastingtabellen-2027/",
@@ -1653,7 +1669,7 @@
   "url": "https://gobiernu.cw/nl/laws/algemene-verordening-i-u-en-d-1908/",
   "ref": "P.B. 2026, no. 69",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-68",
@@ -1661,7 +1677,7 @@
   "url": "https://gobiernu.cw/nl/laws/besluit-ter-uitvoering-van-de-verordening-houdende-regeling-van-het-gebruik-van-stoomketels-in-de-kolonie-curacao/",
   "ref": "P.B. 2026, no. 68",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-67",
@@ -1669,7 +1685,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-vergoedingen-en-verrichtingen-hypotheekbewaarders/",
   "ref": "P.B. 2026, no. 67",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-65",
@@ -1685,7 +1701,7 @@
   "url": "https://gobiernu.cw/nl/laws/besluit-hulpverlening-betaling-elektriciteitsrekeningen-van-onvermogenden/",
   "ref": "P.B. 2026, no. 64",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-63",
@@ -1701,7 +1717,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-2-sub-k-artikel-10-tweede-lid-artikel-17-en-artikel-31-derde-lid-van-de-landsverordening-verlening-bijstand-curacao-2008/",
   "ref": "P.B. 2026, no. 62",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-61",
@@ -1717,7 +1733,7 @@
   "url": "https://gobiernu.cw/nl/laws/zegelverordening-1908/",
   "ref": "P.B. 2026, no. 60",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-59",
@@ -1725,7 +1741,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-de-artikelen-1-lid-2-5-10-lid-1-19-lid-3-en-21-lid-1-van-de-verordening-van-de-21ste-oktober-1921-tot-regeling-van-het-toezicht-op-kran/",
   "ref": "P.B. 2026, no. 59",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-58",
@@ -1733,7 +1749,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-32-van-de-landsverordening-op-de-geneesmiddelenvoorziening/",
   "ref": "P.B. 2026, no. 58",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-57",
@@ -1741,7 +1757,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-vergoeding-kosten-geneesmiddelen/",
   "ref": "P.B. 2026, no. 57",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-56",
@@ -1749,7 +1765,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-1-onder-b-van-de-landsverordening-bevoegdheid-apothekers-en-apothekersassistenten/",
   "ref": "P.B. 2026, no. 56",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-55",
@@ -1757,7 +1773,7 @@
   "url": "https://gobiernu.cw/nl/laws/verordening-regelende-de-praktijk-als-vroedvrouw/",
   "ref": "P.B. 2026, no. 55",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-54",
@@ -1765,7 +1781,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-bescherming-zeeschildpadden/",
   "ref": "P.B. 2026, no. 54",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-53",
@@ -1773,7 +1789,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-artikelen-95-tot-en-met-97-en-121-van-de-wegenverkeersverordening-curacao/",
   "ref": "P.B. 2026, no. 53",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-52",
@@ -1781,7 +1797,7 @@
   "url": "https://gobiernu.cw/nl/laws/archiefbesluit/",
   "ref": "P.B. 2026, no. 52",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-51",
@@ -1789,7 +1805,7 @@
   "url": "https://gobiernu.cw/nl/laws/verordening-houdende-bepalingen-omtrent-beeedigde-vertalers/",
   "ref": "P.B. 2026, no. 51",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-48",
@@ -1821,7 +1837,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-73-tweede-lid-van-de-algemene-verordening-i-u-en-d-1908/",
   "ref": "P.B. 2026, no. 50",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-71",
@@ -1845,7 +1861,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-douane/",
   "ref": "P.B. 2026, no. 45",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-44",
@@ -1869,7 +1885,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-opleidingen-ambtenaren-der-immigratie/",
   "ref": "P.B. 2026, no. 38",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-39",
@@ -1885,7 +1901,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-nopens-het-in-bepaalde-gevallen-aan-ambtenaren-buiten-diensttijd-overkomen-ongevallen-aanmerken-als-in-diensttijd-overkomen-ongevallen/",
   "ref": "P.B. 2026, no. 37",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-36",
@@ -1893,7 +1909,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-t-u-v-artikel-16-van-de-landsverordening-op-distilleerderijen/",
   "ref": "P.B. 2026, no. 36",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-41",
@@ -1925,7 +1941,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-economische-zone-koningsplein-2022/",
   "ref": "P.B. 2026, no. 30",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-25",
@@ -1941,7 +1957,7 @@
   "url": "https://gobiernu.cw/nl/laws/absintverordening-1925/",
   "ref": "P.B. 2026, no. 24",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-23",
@@ -1949,7 +1965,7 @@
   "url": "https://gobiernu.cw/nl/laws/vergunningslandsbesluit/",
   "ref": "P.B. 2026, no. 23",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-35",
@@ -1973,7 +1989,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-minimumtarieven-koeriersdiensten/",
   "ref": "P.B. 2026, no. 27",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-26",
@@ -1981,7 +1997,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-certificaatkosten-en-vaststelling-rente/",
   "ref": "P.B. 2026, no. 26",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-16",
@@ -1989,7 +2005,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-televisiereclame-voor-geneesmiddelen-2000/",
   "ref": "P.B. 2026, no. 16",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-14",
@@ -1997,7 +2013,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-t-u-v-de-artikelen-1-lid-4-en-6-lid-1-van-de-landsverordening-elektriciteitsconcessies/",
   "ref": "P.B. 2026, no. 14",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-33",
@@ -2029,7 +2045,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-financiele-staten-verzekeringsbedrijf/",
   "ref": "P.B. 2026, no. 28",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-22",
@@ -2053,7 +2069,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-meteorologische-dienst/",
   "ref": "P.B. 2026, no. 29",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-15",
@@ -2061,7 +2077,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-t-u-v-van-de-artikelen-1-lid-4-en-11-lid-1-van-de-landsverordening-elektriciteitsconcessies/",
   "ref": "P.B. 2026, no. 15",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-20",
@@ -2101,7 +2117,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-voorschriften-op-het-inhouden-van-de-inkomstenbelasting-op-de-inkomsten-door-ambtenaren-en-pensioengenietenden-als-zodanig-genoten/",
   "ref": "P.B. 2026, no. 17",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-8",
@@ -2117,7 +2133,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-3-lid-3-van-de-loterijverordening-1909/",
   "ref": "P.B. 2026, no. 11",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-10",
@@ -2125,7 +2141,7 @@
   "url": "https://gobiernu.cw/nl/laws/loterijverordening-1909/",
   "ref": "P.B. 2026, no. 10",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-13",
@@ -2133,7 +2149,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-etikettering-van-levensmiddelen/",
   "ref": "P.B. 2026, no. 13",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-4",
@@ -2141,7 +2157,7 @@
   "url": "https://gobiernu.cw/nl/laws/eilandelijk-ontwikkelingsplan-curacao/",
   "ref": "P.B. 2026, no. 4",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-12",
@@ -2149,7 +2165,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-ter-uitvoering-van-artikel-23-tweede-lid-van-de-warenlandsverordening/",
   "ref": "P.B. 2026, no. 12",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-7",
@@ -2157,7 +2173,7 @@
   "url": "https://gobiernu.cw/nl/laws/hulpverlening-betaling-waterrekeningen-van-on-en-minvermogenden/",
   "ref": "P.B. 2026, no. 7",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-6",
@@ -2165,7 +2181,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-eigendomsverkrijging-volkswoningen-curacao/",
   "ref": "P.B. 2026, no. 6",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-5",
@@ -2173,7 +2189,7 @@
   "url": "https://gobiernu.cw/nl/laws/meetbrievenlandsbesluit/",
   "ref": "P.B. 2026, no. 5",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-3",
@@ -2181,7 +2197,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-ruimtelijke-ontwikkelingsplanning-curacao/",
   "ref": "P.B. 2026, no. 3",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-2",
@@ -2189,7 +2205,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-grondslagen-ruimtelijke-ontwikkelingsplanning/",
   "ref": "P.B. 2026, no. 2",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-1",
@@ -2197,7 +2213,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-administratieve-rechtspraak/",
   "ref": "P.B. 2026, no. 1",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2026-144",
@@ -2389,7 +2405,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-op-de-scheepstonnagebelasting-2007/",
   "ref": "P.B. 2025, no. 223",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-229",
@@ -2413,7 +2429,7 @@
   "url": "https://gobiernu.cw/nl/laws/loodsenlandsverordening-2001/",
   "ref": "P.B. 2025, no. 232",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-231",
@@ -2421,7 +2437,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-tuchtrechtspraak-in-de-zeevaart/",
   "ref": "P.B. 2025, no. 231",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-230",
@@ -2429,7 +2445,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-telecommunicatie-scheepvaart/",
   "ref": "P.B. 2025, no. 230",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-227",
@@ -2453,7 +2469,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-identificatieplicht/",
   "ref": "P.B. 2025, no. 225",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-219",
@@ -2461,7 +2477,7 @@
   "url": "https://gobiernu.cw/nl/laws/invorderingsverordening-1954-2/",
   "ref": "P.B. 2025, no. 219",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-217",
@@ -2469,7 +2485,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-bebouwde-kom/",
   "ref": "P.B. 2025, no. 217",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-221",
@@ -2477,7 +2493,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-luchtvervoer/",
   "ref": "P.B. 2025, no. 221",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-228",
@@ -2485,7 +2501,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-luchtvaartfaciliteitengelden/",
   "ref": "P.B. 2025, no. 228",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-210",
@@ -2493,7 +2509,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-op-de-invordering-van-directe-belastingen/",
   "ref": "P.B. 2025, no. 210",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-216",
@@ -2509,7 +2525,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-rechtspositie-kustwacht-2002/",
   "ref": "P.B. 2025, no. 208",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-215",
@@ -2541,7 +2557,7 @@
   "url": "https://gobiernu.cw/nl/laws/zegelbesluit/",
   "ref": "P.B. 2025, no. 209",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-212",
@@ -2549,7 +2565,7 @@
   "url": "https://gobiernu.cw/nl/laws/bezoldigingsregeling-onderwijspersoneel-curacao-2008/",
   "ref": "P.B. 2025, no. 212",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-211",
@@ -2557,7 +2573,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-houdende-algemene-maatregelen-t-u-v-artikel-16-van-de-landsverordening-zeggenschap-in-ter-beurze-genoteerde-vennootschappen/",
   "ref": "P.B. 2025, no. 211",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-176",
@@ -2565,7 +2581,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsverordening-sociaal-statuut-verzelfstandiging-overheidsdiensten/",
   "ref": "P.B. 2025, no. 176",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-175",
@@ -2573,7 +2589,7 @@
   "url": "https://gobiernu.cw/nl/laws/besluit-vereiste-rijbewijscategorie-werktuigen/",
   "ref": "P.B. 2025, no. 175",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-174",
@@ -2581,7 +2597,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-vaststelling-nieuw-model-rijbewijs/",
   "ref": "P.B. 2025, no. 174",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-196",
@@ -2589,7 +2605,7 @@
   "url": "https://gobiernu.cw/nl/laws/landsbesluit-schrijfwijze-papiamentu-en-nederlands/",
   "ref": "P.B. 2025, no. 196",
   "gt": true,
-  "local": false
+  "local": true
  },
  {
   "pb": "pb-2025-224",

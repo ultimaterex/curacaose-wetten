@@ -1,0 +1,49 @@
+{
+ "law_info": {
+  "name": "Landsbesluit bescherming zeeschildpadden",
+  "slug": "pb-2026-54",
+  "citation": "P.B. 2026, no. 54 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-bescherming-zeeschildpadden/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2026/04/54-GT.-Lb-bescherming-zeeschildpadden.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2026, no. 54 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Gezondheid, Milieu & Natuur",
+   "Datum ondertekening": "03-11-2025",
+   "Datum inwerktreding": "21-06-1996",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK VI Openbare Zedelijkheid)"
+  },
+  "content_sha256": "92d5648cc69f15f3933483f3d6802f7f095c859a5711d4f03ebadcc8ed34645d",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Openbare zedelijkheid",
+  "klapper_chapter": "VI"
+ },
+ "articles": [
+  {
+   "id": "pb-2026-54-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n21 juni 1996 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2026, no. 54 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2026-54-r2",
+   "title": "Artikel 1",
+   "text": "1. Als zeedieren waarop het verbod, als bedoeld in artikel 3, eerste lid, van de Rifbeheerverordening Curaçao van toepassing is, worden aangewezen zeeschildpadden.",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2026-54-r3",
+   "title": "Artikel 2",
+   "text": "1. Dit landsbesluit, houdende algemene maatregelen, wordt aangehaald als: Landsbesluit bescherming zeeschildpadden.\n2. (vervallen)",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  }
+ ]
+}

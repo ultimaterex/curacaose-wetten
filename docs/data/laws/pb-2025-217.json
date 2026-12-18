@@ -1,0 +1,49 @@
+{
+ "law_info": {
+  "name": "Landsbesluit bebouwde kom",
+  "slug": "pb-2025-217",
+  "citation": "P.B. 2025, no. 217 (GT)",
+  "source": "https://gobiernu.cw/nl/laws/landsbesluit-bebouwde-kom/",
+  "portal": true,
+  "pdf": "https://gobiernu.cw/wp-content/uploads/2025/12/Doc.-GT-Lb-bebouwde-kom-met-onbewerkte-bijlagen.pdf",
+  "article_count": 3,
+  "register_info": {
+   "Publicatienummer": "P.B. 2025, no. 217 (Geconsolideerde Tekst)",
+   "Categorie": "Geconsolideerde Tekst Landsbesluit, houdende algemene maatregelen",
+   "Ministerie": "Verkeer, Vervoer & Ruimtelijke Planning",
+   "Datum ondertekening": "15-10-2025",
+   "Datum inwerktreding": "20-11-2008",
+   "Geregistreerd in": "Klapper Publicatieblad ( ) Klapper Afkondigingsblad ( HOOFDSTUK IX Verkeer en vervoer )"
+  },
+  "content_sha256": "9ff971442c3a5d16b360fad6a2bade43862bdbd9f5f708afd0cd3ed05a870b53",
+  "status": "Registertekst. Controleer de oorspronkelijke publicatie en latere wijzigingen.",
+  "category": "Ruimtelijke ordening, verkeer en vervoer",
+  "klapper_chapter": "IX"
+ },
+ "articles": [
+  {
+   "id": "pb-2025-217-r1",
+   "title": "Versiegeschiedenis",
+   "text": "Datum inwerkingtreding | Terugwerkende kracht tot en met | Datum ingetrokken | Betreft | Vindplaats | Zittingsjaar\n28-11-2008 | n.v.t. | n.v.t. | Geconsolideerde tekst | P.B. 2025, no. 217 (GT) | n.v.t.",
+   "path": [],
+   "number": "",
+   "anchor": "1"
+  },
+  {
+   "id": "pb-2025-217-r2",
+   "title": "Artikel 1",
+   "text": "Voor de toepassing van de Wegenverkeersverordening Curaçao 2000 worden onder bebouwde kommen verstaan de hierna volgende gedeelten van Curaçao:",
+   "path": [],
+   "number": "1",
+   "anchor": "2"
+  },
+  {
+   "id": "pb-2025-217-r3",
+   "title": "Artikel 2",
+   "text": "Dit landsbesluit, houdende algemene maatregelen, wordt aangehaald als: Landsbesluit bebouwde kom.",
+   "path": [],
+   "number": "2",
+   "anchor": "3"
+  }
+ ]
+}
